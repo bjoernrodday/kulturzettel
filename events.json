@@ -955,9 +955,17 @@
 {
 "name": "Das Zentrum – Familie",
 "url": "https://www.das-zentrum.de/veranstaltungen/kategorie/familie/"
+},
+{
+"name": "Epiphaniaskirche Laineck – Veranstaltungen",
+"url": "https://www.epiphaniaskirche.de/veranstaltungen"
+},
+{
+"name": "Volksbühne Bayreuth e.V.",
+"url": "https://www.volksbuehne-bayreuth.de/"
 }
 ],
-"updated": "2026-11-28T01:02+01:00",
+"updated": "2026-11-29T01:10+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1373,32 +1381,9 @@
 "id": "caa49a7d3f"
 },
 {
-"title": "Forum Waldkontroversen 2026: Windräder im Wald – viel Wind um nichts?",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "09:00",
-"venue": "Universität Bayreuth – Tagungsbereich Studentenwerk Oberfranken",
-"organizer": "Universität Bayreuth (BayCEER)",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Wald",
-"Windenergie",
-"Podium"
-],
-"description": "Das Diskussionsforum bringt Forstwirtschaft, Holzwirtschaft, Naturschutz und Wissenschaft zusammen; Thema sind Windkraftanlagen im Wald. Am Freitag Vorträge und Diskussion (Registrierung ab 12 Uhr, Beginn 13 Uhr), am Samstag ganztägige Exkursion. Anmeldung bis 15. November.",
-"price": null,
-"url": "https://www.bayceer.uni-bayreuth.de/waldkontroversen/",
-"sources": [
-"Universität Bayreuth (BayCEER)"
-],
-"house": "Universität",
-"id": "62ddc87699"
-},
-{
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-11-28",
+"date": "2026-11-29",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1421,13 +1406,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "bc50c53857",
+"id": "adcddb29a5",
 "termine": [
-{
-"date": "2026-11-28",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-11-29",
 "time": "10:30",
@@ -1614,1051 +1594,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Vorlesestunden für Kinder ab 4 Jahren",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": "2027-01-20",
-"time": "11:00",
-"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Kinder & Familie",
-"tags": [
-"Vorlesen",
-"Kinder ab 4",
-"Bibliothek"
-],
-"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
-"price": "frei",
-"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "6a92cf4dee",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "16:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": "2026-12-05",
-"time": "11:00",
-"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
-"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Weltliteratur",
-"Matinee"
-],
-"description": "Wechselnde Vorlesende tragen ausgewählte Texte klassischer Autorinnen und Autoren der Weltliteratur vor; begleitet von Dr. Dieter Putz und Rolf Geilenkirchen.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/literarische-matinee-bayreuth-meisterstuecke-der-weltliteratur-3/",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "11:00",
-"hinweis": null
-}
-],
-"sources": [
-"Evangelisches Bildungswerk Oberfranken-Mitte"
-],
-"house": "Weitere Orte",
-"id": "a58e5f0e3c"
-},
-{
-"title": "Musikalische Vorlesestunde: Geraldine und die Mauseflöte",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "11:00",
-"venue": "RW21 Stadtbibliothek – Black Box (UG), Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Kinder & Familie",
-"tags": [
-"Vorlesen",
-"Musik",
-"ab 4 Jahren"
-],
-"description": "Eine Vorlesepatin liest Leo Lionnis Geschichte von der Maus Geraldine, begleitet von Live-Musik; für Kinder ab 4 Jahren.",
-"price": "frei",
-"url": "https://region-bayreuth.de/veranstaltung/musikalische-vorlesestunde-bayreuth-95444-gufv0g",
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "0c5bf9f363"
-},
-{
-"title": "Blut und Herz – mit Blick auf »De motu cordis« von Thomas von Aquin",
-"subtitle": "Vortrag von Prof. Dr. Bettina Pfannmüller",
-"date": "2026-11-28",
-"end_date": null,
-"time": "11:30",
-"venue": "Rudolf Steiner Haus, Zeppelinstraße 18",
-"organizer": "Anthroposophische Gesellschaft Bayreuth (Medizinisch-Pharmazeutische Arbeitsgruppe)",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Medizin",
-"Philosophie",
-"Anthroposophie"
-],
-"description": "Die Herzchirurgin Bettina Pfannmüller spricht über Blut und Herz und bezieht sich dabei auf eine Schrift des Thomas von Aquin; Teil des Vortragswochenendes nach dem Vorabendvortrag „Blut ist ein besonderer Saft“.",
-"price": "Unkostenbeitrag",
-"url": "https://anthroposophie-bayreuth.de/?page_id=3880",
-"sources": [
-"Anthroposophische Gesellschaft Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "1dccb925bd"
-},
-{
-"title": "Orgelmusik zum Christkindlesmarkt",
-"subtitle": "Halbstündige Orgelmusiken an den Adventssamstagen",
-"date": "2026-11-28",
-"end_date": "2026-12-19",
-"time": "12:00",
-"venue": "Katholische Schlosskirche, Schlossberglein 3",
-"organizer": "Schlosskirchenmusik e. V.",
-"category": "Klassik",
-"tags": [
-"Orgel",
-"Advent",
-"Kirchenmusik",
-"Mittagsmusik"
-],
-"description": "Halbstündige Orgelmusiken zur Mittagszeit während des Christkindlesmarkts: Regionalkantor Sebastian Ruf eröffnet die Reihe (Karg-Elert, Bruhns, Bach, Brahms), es folgen Alena Hartmann aus Leipzig („Magnificat“), Marie Esslová aus Budweis („Ariosa“) und Frederik Kranemann aus Freiburg mit französischer Weihnachtsmusik („Noel“).",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://schlosskirchenmusik-bayreuth.de/veranstaltungen/konzerte/",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "12:00",
-"hinweis": "Sebastian Ruf"
-},
-{
-"date": "2026-12-05",
-"time": "12:00",
-"hinweis": "Alena Hartmann"
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"hinweis": "Marie Esslová"
-},
-{
-"date": "2026-12-19",
-"time": "12:00",
-"hinweis": "Frederik Kranemann"
-}
-],
-"sources": [
-"Schlosskirchenmusik Bayreuth",
-"Katholische Schlosskirche Bayreuth (Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "a2ed06a0ba"
-},
-{
-"title": "Band Herzblatt-Musik",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "13:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Christkindlesmarkt"
-],
-"description": "Live-Auftritt der Band Herzblatt-Musik auf der Aktionsbühne am Stadtparkett.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/auftritt-band-herzblatt-musik-bayreuth-95444-qgzbr5",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)",
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "e95dae6865"
-},
-{
-"title": "Die Bremer Stadtmusikanten",
-"subtitle": "Märchen nach den Brüdern Grimm",
-"date": "2026-11-28",
-"end_date": "2027-01-06",
-"time": "14:00",
-"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
-"organizer": "Brandenburger Kulturstadl",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Kindertheater",
-"Grimm"
-],
-"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
-"price": null,
-"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
-"sources": [
-"Brandenburger Kulturstadl"
-],
-"house": "Brandenburger Kulturstadl",
-"id": "a657b112d6",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-11-28",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-11-29",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-24",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "H2O im HM – Thema Wasser im Historischen Museum",
-"subtitle": "Kinderführung ab 8 Jahren",
-"date": "2026-11-28",
-"end_date": null,
-"time": "14:00",
-"venue": "Historisches Museum Bayreuth, Kirchplatz 4",
-"organizer": "Evang. Familien-Bildungsstätte Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Kinderführung",
-"Museum",
-"Wasser"
-],
-"description": "Kinder ab acht Jahren erkunden im Historischen Museum, wie Menschen früher mit Wasser umgingen, als es nicht einfach aus der Leitung kam, und welche Spuren das in Kultur und Sprache hinterlassen hat.",
-"price": "2 € Museumseintritt + 1 € pro Person (bar vor Ort), Anmeldung erforderlich",
-"url": "https://www.evangelische-termine.de/d-8066649",
-"sources": [
-"Evang. Familien-Bildungsstätte Bayreuth"
-],
-"house": "Historisches Museum",
-"id": "45f148edcf"
-},
-{
-"title": "Salon Orange – Für ein besseres Miteinander von Männern und Frauen",
-"subtitle": "Impulse aus Kunst – Kultur – Zivilgesellschaft",
-"date": "2026-11-28",
-"end_date": null,
-"time": "14:00",
-"venue": "Friedrichsforum – Balkonsaal",
-"organizer": "Friedrichsforum",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Gleichstellung",
-"Theater",
-"Impulsvorträge",
-"Tanz"
-],
-"description": "Nachmittag mit Theaterszenen der Studiobühne, Performance, Tanz und Kunst sowie Impulsvorträgen, u. a. zum Elisabeth-Selbert-Jahr 2026; dazu Infostände von Avalon, vhs und Wundersam anders.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261128-salon-orange-fuer-ein-besseres-miteinander-von-maennern-und-frauen",
-"termine": null,
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "33bc0a04a7"
-},
-{
-"title": "mirabellisch – cosy Day-Rave",
-"subtitle": "mit FLINTA*-DJ-Workshop ab 11 Uhr",
-"date": "2026-11-28",
-"end_date": null,
-"time": "15:00",
-"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
-"organizer": "Schoko e. V.",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Day-Rave",
-"FLINTA*"
-],
-"description": "Nachmittags-Rave für alle; vorher findet ab 11 Uhr ein DJ-Workshop für FLINTA*-Personen statt (Anmeldung bis 24.11.).",
-"price": "Eintritt gegen Spende",
-"url": "https://www.schoko-bayreuth.de/event/mirabellisch-flinta-dj-workshop-cosy-day-rave/",
-"termine": null,
-"sources": [
-"Schokofabrik Bayreuth"
-],
-"house": "Clubs",
-"id": "fb43cb7626"
-},
-{
-"title": "Adventliches Chorkonzert",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "15:00",
-"venue": "Rudolf Steiner Haus – Vortragssaal",
-"organizer": "Anthroposophische Gesellschaft Bayreuth",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Advent",
-"Gesangverein"
-],
-"description": "Der Weidenberger Gesangverein unter Leitung von Dr. Walter Schütz singt ein adventliches Programm. Karten an der Kasse.",
-"price": null,
-"url": "https://anthroposophie-bayreuth.de/?page_id=3880",
-"sources": [
-"Anthroposophische Gesellschaft Bayreuth",
-"Anthroposophische Gesellschaft Bayreuth – Programm Sept.–Dez. 2026"
-],
-"house": "Weitere Orte",
-"id": "a0715157cc"
-},
-{
-"title": "Marcel Benker – Live im Dorf",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "15:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf GmbH",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Winterdorf",
-"Hüttenabend"
-],
-"description": "Marcel Benker spielt im Winterdorf am Alten Schloss von 15 bis 19 Uhr handgemachte Volksmusik und bekannte Schlager, oft mit Gästen; anschließend legt DJ Maze bei der Dorf-Gaudi auf.",
-"price": null,
-"url": "https://winterdorf-bayreuth.de/events/marcel-benker-3-846-577/",
-"termine": null,
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "4e3eeb8179"
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-11-28",
-"end_date": "2027-01-23",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-11-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-04",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-11",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "5e98accb56"
-},
-{
-"title": "Ein Geschenk für alle – Adventsaktion von Stadtmission und Jean Paul Art Space",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "16:00",
-"venue": "Jean Paul Art Space, Friedrichstraße 5, und Stadtmission, Sophienstraße 23",
-"organizer": "Jean Paul Kulturverein / Stadtmission Bayreuth",
-"category": "Ausstellung",
-"tags": [
-"Galerie",
-"Live-Musik",
-"Advent"
-],
-"description": "Zum ersten Advent laden der Jean Paul Art Space und die Stadtmission von 16 bis 22 Uhr zu Ausstellung und handgemachter Live-Musik an beiden Orten ein; wer beide besucht, bekommt eine kleine Weihnachtsüberraschung.",
-"price": null,
-"url": "https://jean-paul-kulturverein.de/portfolio-items/die-stadtmission-jean-paul-artspace-aktion-ein-geschenk-fuer-alle-am-samstag-28-11-2026/",
-"termine": null,
-"sources": [
-"Jean Paul Kulturverein"
-],
-"house": "Weitere Orte",
-"id": "13187539af"
-},
-{
-"title": "Henrik und Diana Vorbröker – Bandauftritt",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "17:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Christkindlesmarkt"
-],
-"description": "Abendlicher Bandauftritt von Henrik und Diana Vorbröker auf der Bühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/bandauftritt-henrik-diana-vorbroeker-bayreuth-95444-j8p3bq",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "4fbf5dd6ed"
-},
-{
-"title": "Nachtwächterführung Innenstadt",
-"subtitle": "28.11., 5.12., 12.12., 19.12. jeweils um 18 Uhr",
-"date": "2026-11-28",
-"end_date": "2026-12-19",
-"time": "18:00",
-"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
-"organizer": "Bayreuth Marketing & Tourismus GmbH",
-"category": "Führung",
-"tags": [
-"Kostümführung",
-"Nachtwächter",
-"Innenstadt",
-"Abendrundgang"
-],
-"description": "Abendlicher Rundgang mit dem Nachtwächter durch die Innenstadt; Termine 28.11., 5.12., 12.12. und 19.12. (je 18 Uhr). Tickets nur im Vorverkauf.",
-"price": "12 € / erm. 6 €",
-"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/nachtwaechter-fuehrung/",
-"sources": [
-"Bayreuth Tourismus"
-],
-"house": "Stadtführungen",
-"id": "f6e32a0cc3",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "18:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "November Pain",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "19:00",
-"venue": "BSV-Saal (BSV-Sportheim), Äußere Badstraße 7",
-"organizer": "BayRock Oberfranken e.V.",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Rock",
-"Punk",
-"Metal",
-"regionale Bands"
-],
-"description": "Zweitägiges Herbstfestival mit regionalen Bands: am Freitag Skillful Seven, Pantsdown und Drainbugs, am Samstag Jumpin Juice, die Judas-Priest-Tributeband Just for Priest und Mon Coeur.",
-"price": null,
-"url": "https://bayrock.de/novemberpain26",
-"sources": [
-"BayRock Oberfranken e.V."
-],
-"house": "Weitere Orte",
-"id": "66917be427"
-},
-{
-"title": "Adventskonzert: Chor der Schlosskirche & Junges Vokalensemble",
-"subtitle": "Saint-Saëns: Oratorio de Noël u. a.",
-"date": "2026-11-28",
-"end_date": "2026-11-29",
-"time": "19:00",
-"venue": "Schlosskirche Bayreuth, Schlossberglein 3",
-"organizer": "Kath. Pfarrei Unsere Liebe Frau – Schlosskirchenmusik",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Advent",
-"Oratorium",
-"Saint-Saëns"
-],
-"description": "Chor der Schlosskirche und Junges Vokalensemble singen unter Sebastian Ruf Saint-Saëns' Oratorio de Noël, Vaughan Williams' Fantasia on Christmas Carols und Teile aus Brittens A Ceremony of Carols, begleitet von Streichern, Harfe und Orgel.",
-"price": "23 € VVK / 25 € AK, Mitglieder 18/20 €, Schüler/Studierende 10 €",
-"url": "https://schlosskirchenmusik-bayreuth.de/veranstaltungen/alle-termine/veranstaltung/Adventskonzert-2026.11.28/?instancedate=1795888800000",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-11-29",
-"time": "15:00",
-"hinweis": null
-}
-],
-"sources": [
-"Schlosskirchenmusik Bayreuth"
-],
-"house": "Kirchen",
-"id": "0813c6ff75"
-},
-{
-"title": "Cabaret",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": "2027-01-15",
-"time": "20:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Oper & Musiktheater",
-"tags": [
-"Musical",
-"Kander/Ebb",
-"Berlin 1930er"
-],
-"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
-"price": "15–45 €",
-"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "b339a1870e",
-"termine": [
-{
-"date": "2026-11-28",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Dance Masters! Best of Irish Dance",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "20:00",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": "Friedrichsforum",
-"category": "Tanz",
-"tags": [
-"Irish Dance",
-"Show",
-"Tanzshow",
-"Stepptanz",
-"Live-Musik"
-],
-"description": "Tanzshow mit irischem Stepptanz und Livemusik.",
-"price": "45,90–72,90 €",
-"url": "https://www.friedrichsforum.de/veranstaltung/20261128-dance-masters-best-of-irish-dance",
-"sources": [
-"Friedrichsforum",
-"Friedrichsforum Bayreuth",
-"eventfinder.de"
-],
-"house": "Friedrichsforum",
-"id": "00dbf8f96a"
-},
-{
-"title": "Kesivan and The Lights",
-"subtitle": "Clubkonzert",
-"date": "2026-11-28",
-"end_date": null,
-"time": "20:00",
-"venue": "Gaststätte Becher – Bechersaal",
-"organizer": "Jazzforum Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Jazz",
-"Konzert",
-"Südafrika",
-"Schlagzeug",
-"Quintett"
-],
-"description": "Clubkonzert mit der Band des südafrikanischen Schlagzeugers Kesivan Naidoo.",
-"price": "12–24 €",
-"url": "https://www.jazz-bayreuth.de/konzerte/kesivan-and-the-lights/",
-"sources": [
-"Jazzforum Bayreuth",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Becher Bräu",
-"id": "ef7481eae1"
-},
-{
-"title": "WAP Duality",
-"subtitle": "Dramatic Beats aus Berlin",
-"date": "2026-11-28",
-"end_date": null,
-"time": "20:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e. V.",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Konzert",
-"Elektronik",
-"Pop-Rock",
-"Duo"
-],
-"description": "Das Berliner Duo um Lana Mari (Piano, Keyboard) und Jonathan Boudevin verbindet Pop-Rock, Broken Beats, klassische Gesangselemente und Elektronik.",
-"price": "VVK 10 € (erm. 8 €), AK 12 € (erm. 10 €)",
-"url": "https://www.neuneinhalb.org/veranstaltungen/wap-duality/edate/2026-11-28",
-"sources": [
-"Neuneinhalb"
-],
-"house": "Neuneinhalb",
-"id": "59684d25ef"
-},
-{
-"title": "Forever Young Party",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "21:00",
-"venue": "Tanzbar, Bernecker Straße 79",
-"organizer": null,
-"category": "Club & Party",
-"tags": [
-"Party",
-"Themenabend"
-],
-"description": "Themen-Partyabend in der Tanzbar.",
-"price": null,
-"url": "https://www.tanzbar-bayreuth.de/veranstaltungen/",
-"termine": null,
-"sources": [
-"Hinweis: bayreuth4U"
-],
-"house": "Clubs",
-"id": "71503a7197"
-},
-{
-"title": "One Night in Moscow x Frisco",
-"subtitle": null,
-"date": "2026-11-28",
-"end_date": null,
-"time": "22:30",
-"venue": "Club Frisco, Bamberger Straße 27",
-"organizer": null,
-"category": "Club & Party",
-"tags": [
-"Party",
-"Russische Musik",
-"Club"
-],
-"description": "Clubnacht mit russischsprachiger Party-Musik im Club Frisco.",
-"price": null,
-"url": "https://veranstaltungen.meinestadt.de/bayreuth/partys-feiern/alle",
-"termine": null,
-"sources": [
-"Hinweis: meinestadt"
-],
-"house": "Clubs",
-"id": "9a0deee847"
-},
-{
-"title": "Weihnachtsmarkt-Konzerte am Kulturkiosk",
-"subtitle": "Christmas Soul, Bowtie-Band, Marina-Seidel-Trio, The Real Bookstones und Mundart-Lesungen",
-"date": "2026-11-28",
-"end_date": "2026-12-13",
-"time": null,
-"venue": "Wilhelminenaue – Kulturkiosk an der Seebühne",
-"organizer": "Kulturkiosk zur Seebühne",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Weihnachten",
-"Open Air",
-"Mundart"
-],
-"description": "Am kleinen Weihnachtsmarkt am Kulturkiosk in der Wilhelminenaue spielen an zwei Adventswochenenden regionale Bands: TANQUORAY mit Christmas Soul (28.11.), Henrik Vorbröker & Freunde und das Marina-Seidel-Trio (29.11.), dazu am 12. und 13.12. weihnachtliche Mundart-Lesungen mit Reinhold „Heiner“ Hartmann sowie Henrik Vorbröker & Freunde bzw. The Real Bookstones. Genaue Uhrzeiten nennt der Kiosk noch nicht; der Markt ist jeweils 12–18 Uhr geöffnet.",
-"price": "Eintritt frei",
-"url": "https://kulturkiosk-zur-seebuhne.webnode.page/",
-"termine": [
-{
-"date": "2026-11-28",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-11-29",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": null,
-"hinweis": null
-}
-],
-"sources": [
-"Kulturkiosk zur Seebühne"
-],
-"house": "Weitere Orte",
-"id": "429d5ea7e2"
 },
 {
 "title": "Gesamtkunstwerk Markgräfliches Opernhaus – Führung in Deutscher Gebärdensprache",
@@ -2938,6 +1873,30 @@
 ]
 },
 {
+"title": "Adventskonzert: Chor der Schlosskirche & Junges Vokalensemble",
+"subtitle": "Saint-Saëns: Oratorio de Noël u. a.",
+"date": "2026-11-29",
+"end_date": null,
+"time": "15:00",
+"venue": "Schlosskirche Bayreuth, Schlossberglein 3",
+"organizer": "Kath. Pfarrei Unsere Liebe Frau – Schlosskirchenmusik",
+"category": "Klassik",
+"tags": [
+"Chor",
+"Advent",
+"Oratorium",
+"Saint-Saëns"
+],
+"description": "Chor der Schlosskirche und Junges Vokalensemble singen unter Sebastian Ruf Saint-Saëns' Oratorio de Noël, Vaughan Williams' Fantasia on Christmas Carols und Teile aus Brittens A Ceremony of Carols, begleitet von Streichern, Harfe und Orgel.",
+"price": "23 € VVK / 25 € AK, Mitglieder 18/20 €, Schüler/Studierende 10 €",
+"url": "https://schlosskirchenmusik-bayreuth.de/veranstaltungen/alle-termine/veranstaltung/Adventskonzert-2026.11.28/?instancedate=1795888800000",
+"sources": [
+"Schlosskirchenmusik Bayreuth"
+],
+"house": "Kirchen",
+"id": "3946ef181a"
+},
+{
 "title": "Drei Nüsse für Aschenbrödel",
 "subtitle": null,
 "date": "2026-11-29",
@@ -3057,7 +2016,7 @@
 {
 "date": "2026-12-13",
 "time": "17:00",
-"hinweis": null
+"hinweis": "Zusatzvorstellung"
 },
 {
 "date": "2026-12-20",
@@ -3067,7 +2026,7 @@
 {
 "date": "2026-12-20",
 "time": "17:00",
-"hinweis": null
+"hinweis": "Zusatzvorstellung"
 },
 {
 "date": "2026-12-27",
@@ -3131,6 +2090,152 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-11-29",
+"end_date": "2027-01-23",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-11-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-04",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-11",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-18",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "698fd6a2ce"
 },
 {
 "subtitle": "Puppentheater der Fröhlichen Kinderbühne",
@@ -3202,6 +2307,141 @@
 ],
 "house": "Friedrichsforum",
 "id": "354aa43a48"
+},
+{
+"title": "Die Bremer Stadtmusikanten",
+"subtitle": "Märchen nach den Brüdern Grimm",
+"date": "2026-11-29",
+"end_date": "2027-01-06",
+"time": "16:30",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Kindertheater",
+"Grimm"
+],
+"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
+"price": null,
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
+"sources": [
+"Brandenburger Kulturstadl"
+],
+"house": "Brandenburger Kulturstadl",
+"id": "4147eddea9",
+"termine": [
+{
+"date": "2026-11-29",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-24",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
 },
 {
 "title": "Jeeps",
@@ -3375,6 +2615,47 @@
 ],
 "house": "Kirchen",
 "id": "3470b7142b"
+},
+{
+"title": "Weihnachtsmarkt-Konzerte am Kulturkiosk",
+"subtitle": "Christmas Soul, Bowtie-Band, Marina-Seidel-Trio, The Real Bookstones und Mundart-Lesungen",
+"date": "2026-11-29",
+"end_date": "2026-12-13",
+"time": null,
+"venue": "Wilhelminenaue – Kulturkiosk an der Seebühne",
+"organizer": "Kulturkiosk zur Seebühne",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Weihnachten",
+"Open Air",
+"Mundart"
+],
+"description": "Am kleinen Weihnachtsmarkt am Kulturkiosk in der Wilhelminenaue spielen an zwei Adventswochenenden regionale Bands: TANQUORAY mit Christmas Soul (28.11.), Henrik Vorbröker & Freunde und das Marina-Seidel-Trio (29.11.), dazu am 12. und 13.12. weihnachtliche Mundart-Lesungen mit Reinhold „Heiner“ Hartmann sowie Henrik Vorbröker & Freunde bzw. The Real Bookstones. Genaue Uhrzeiten nennt der Kiosk noch nicht; der Markt ist jeweils 12–18 Uhr geöffnet.",
+"price": "Eintritt frei",
+"url": "https://kulturkiosk-zur-seebuhne.webnode.page/",
+"termine": [
+{
+"date": "2026-11-29",
+"time": null,
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": null,
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": null,
+"hinweis": null
+}
+],
+"sources": [
+"Kulturkiosk zur Seebühne"
+],
+"house": "Weitere Orte",
+"id": "9285973504"
 },
 {
 "title": "Themenführung: Gesteine – Zeugen der Erdgeschichte Oberfrankens",
@@ -4227,6 +3508,81 @@
 "id": "49124455cc"
 },
 {
+"title": "Vorlesestunden für Kinder ab 4 Jahren",
+"subtitle": null,
+"date": "2026-12-02",
+"end_date": "2027-01-20",
+"time": "16:00",
+"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Kinder & Familie",
+"tags": [
+"Vorlesen",
+"Kinder ab 4",
+"Bibliothek"
+],
+"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
+"price": "frei",
+"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "6100b1b6f5",
+"termine": [
+{
+"date": "2026-12-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "16:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Bayreuther Stadtgespräche: Künstliche Intelligenz im Alltag",
 "subtitle": null,
 "date": "2026-12-02",
@@ -4733,6 +4089,30 @@
 "id": "43bbf48c2c"
 },
 {
+"title": "Party & Excess",
+"subtitle": null,
+"date": "2026-12-03",
+"end_date": null,
+"time": "22:00",
+"venue": "Glashaus",
+"organizer": "P&E Förderverein",
+"category": "Club & Party",
+"tags": [
+"Party",
+"DJ-Sets",
+"Campus"
+],
+"description": "Tanznacht im Glashaus auf dem Uni-Campus mit DJ-Sets von Marathon Maks, lila, Finuf, TheGreatTangoman und Spielmacher.",
+"price": "4 € (Abendkasse)",
+"url": "https://www.glashaus.org/programm/partyexcess",
+"termine": null,
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "3bb0b1a38c"
+},
+{
 "title": "Pat and the Pissers",
 "subtitle": null,
 "date": "2026-12-03",
@@ -4886,43 +4266,6 @@
 "id": "38f39aaf1b"
 },
 {
-"title": "LOVEBEATZ im Liebesbier",
-"subtitle": "Bar-DJing",
-"date": "2026-12-04",
-"end_date": "2026-12-18",
-"time": "18:00",
-"venue": "Liebesbier (Maisel & Friends) – Barbereich, Andreas-Maisel-Weg 1",
-"organizer": "Liebesbier",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Bar",
-"Afterwork",
-"Bar-DJ"
-],
-"description": "DJ-Sets im Barbereich des Liebesbier an drei Freitagabenden im November und Dezember.",
-"price": null,
-"url": "https://www.liebesbier.de/de/events/sunset-im-liebesbier-201126-5244/",
-"sources": [
-"Maisel & Friends / Liebesbier",
-"Hinweis: regioactive"
-],
-"house": "Liebesbier",
-"id": "432a94a8ea",
-"termine": [
-{
-"date": "2026-12-04",
-"time": "18:00",
-"hinweis": "DJ FLX"
-},
-{
-"date": "2026-12-18",
-"time": "18:00",
-"hinweis": "DJ Yanwave"
-}
-]
-},
-{
 "title": "Nachtwächterführung in St. Georgen",
 "subtitle": "4.12. um 18 Uhr",
 "date": "2026-12-04",
@@ -5040,6 +4383,43 @@
 ],
 "house": "Friedrichsforum",
 "id": "c2fc4a6def"
+},
+{
+"title": "LOVEBEATZ im Liebesbier",
+"subtitle": "Bar-DJing",
+"date": "2026-12-04",
+"end_date": "2026-12-18",
+"time": "20:00",
+"venue": "Liebesbier (Maisel & Friends) – Barbereich, Andreas-Maisel-Weg 1",
+"organizer": "Liebesbier",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Bar",
+"Afterwork",
+"Bar-DJ"
+],
+"description": "DJ-Sets im Barbereich des Liebesbier an zwei Freitagabenden im Dezember.",
+"price": null,
+"url": "https://www.liebesbier.de/de/events/sunset-im-liebesbier-041226-5245/",
+"sources": [
+"Maisel & Friends / Liebesbier",
+"Hinweis: regioactive"
+],
+"house": "Liebesbier",
+"id": "432a94a8ea",
+"termine": [
+{
+"date": "2026-12-04",
+"time": "20:00",
+"hinweis": "DJ FLX"
+},
+{
+"date": "2026-12-18",
+"time": "20:00",
+"hinweis": "DJ Yanwave"
+}
+]
 },
 {
 "title": "Der Messias",
@@ -5179,9 +4559,10 @@
 "tags": [
 "Rilke",
 "Advent",
-"Lyrik"
+"Lesung",
+"Gitarre"
 ],
-"description": "Adventlicher Abend mit Texten von Rainer Maria Rilke in der Stadtkirche.",
+"description": "Musikalische Lesung: Der Rilke-Biograf und Theologe Uwe Birnstein stellt Weihnachtstexte von Rainer Maria Rilke vor, dazu Gitarrenmusik und Weihnachtslieder; Auftakt zum Advent im Gassenviertel.",
 "price": null,
 "url": "https://kircheneck.buchkatalog.de/Veranstaltungenaktuell",
 "sources": [
@@ -5325,6 +4706,29 @@
 "id": "bb2a3ce8b7"
 },
 {
+"title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
+"subtitle": null,
+"date": "2026-12-05",
+"end_date": null,
+"time": "11:00",
+"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Weltliteratur",
+"Matinee"
+],
+"description": "Wechselnde Vorlesende tragen ausgewählte Texte klassischer Autorinnen und Autoren der Weltliteratur vor; begleitet von Dr. Dieter Putz und Rolf Geilenkirchen.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/literarische-matinee-bayreuth-meisterstuecke-der-weltliteratur-3/",
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Weitere Orte",
+"id": "b3746d7403"
+},
+{
 "title": "Budenzauber mit Puderzucker",
 "subtitle": "Orgelkonzert für die ganze Familie",
 "date": "2026-12-05",
@@ -5372,6 +4776,48 @@
 ],
 "house": "RW21",
 "id": "d0527ccd31"
+},
+{
+"title": "Orgelmusik zum Christkindlesmarkt",
+"subtitle": "Halbstündige Orgelmusiken an den Adventssamstagen",
+"date": "2026-12-05",
+"end_date": "2026-12-19",
+"time": "12:00",
+"venue": "Katholische Schlosskirche, Schlossberglein 3",
+"organizer": "Schlosskirchenmusik e. V.",
+"category": "Klassik",
+"tags": [
+"Orgel",
+"Advent",
+"Kirchenmusik",
+"Mittagsmusik"
+],
+"description": "Halbstündige Orgelmusiken zur Mittagszeit während des Christkindlesmarkts: Regionalkantor Sebastian Ruf eröffnet die Reihe (Karg-Elert, Bruhns, Bach, Brahms), es folgen Alena Hartmann aus Leipzig („Magnificat“), Marie Esslová aus Budweis („Ariosa“) und Frederik Kranemann aus Freiburg mit französischer Weihnachtsmusik („Noel“).",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://schlosskirchenmusik-bayreuth.de/veranstaltungen/konzerte/",
+"termine": [
+{
+"date": "2026-12-05",
+"time": "12:00",
+"hinweis": "Alena Hartmann"
+},
+{
+"date": "2026-12-12",
+"time": "12:00",
+"hinweis": "Marie Esslová"
+},
+{
+"date": "2026-12-19",
+"time": "12:00",
+"hinweis": "Frederik Kranemann"
+}
+],
+"sources": [
+"Schlosskirchenmusik Bayreuth",
+"Katholische Schlosskirche Bayreuth (Stadt, Land, Leben)"
+],
+"house": "Kirchen",
+"id": "7a2370152f"
 },
 {
 "title": "Weihnachtliches Basteln mit dem Stadtjugendring Bayreuth",
@@ -5663,6 +5109,47 @@
 "id": "07597c5ea4"
 },
 {
+"title": "Nachtwächterführung Innenstadt",
+"subtitle": "28.11., 5.12., 12.12., 19.12. jeweils um 18 Uhr",
+"date": "2026-12-05",
+"end_date": "2026-12-19",
+"time": "18:00",
+"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
+"organizer": "Bayreuth Marketing & Tourismus GmbH",
+"category": "Führung",
+"tags": [
+"Kostümführung",
+"Nachtwächter",
+"Innenstadt",
+"Abendrundgang"
+],
+"description": "Abendlicher Rundgang mit dem Nachtwächter durch die Innenstadt; Termine 28.11., 5.12., 12.12. und 19.12. (je 18 Uhr). Tickets nur im Vorverkauf.",
+"price": "12 € / erm. 6 €",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/nachtwaechter-fuehrung/",
+"sources": [
+"Bayreuth Tourismus"
+],
+"house": "Stadtführungen",
+"id": "e24ee64de9",
+"termine": [
+{
+"date": "2026-12-05",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "18:00",
+"hinweis": null
+}
+]
+},
+{
 "subtitle": null,
 "end_date": null,
 "time": "18:00",
@@ -5737,6 +5224,30 @@
 "id": "e4f01b7e73"
 },
 {
+"title": "Katizi Music – Weihnachtskonzert",
+"subtitle": "Musikalische Weihnachtsreise um die Welt",
+"date": "2026-12-05",
+"end_date": null,
+"time": "19:00",
+"venue": "Epiphaniaskirche, Bayreuth-Laineck",
+"organizer": "Ev.-Luth. Kirchengemeinde Laineck (Epiphaniaskirche)",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Weihnachten",
+"Konzert",
+"Laineck"
+],
+"description": "Weihnachtskonzert von Katizi Music in der Lainecker Epiphaniaskirche mit weihnachtlicher Musik aus verschiedenen Ländern.",
+"price": "Eintritt frei (Spenden erbeten)",
+"url": "https://www.epiphaniaskirche.de/veranstaltungen",
+"termine": null,
+"sources": [
+"Epiphaniaskirche Laineck"
+],
+"house": "Kirchen",
+"id": "1cc1a9bba2"
+},
+{
 "title": "Sangeslust 2026: Bayreuther A Cappella Nacht",
 "subtitle": "INVIVAS, River, Rock4",
 "date": "2026-12-05",
@@ -5783,6 +5294,77 @@
 ],
 "house": "Das Zentrum",
 "id": "9ce36d0d72"
+},
+{
+"title": "Cabaret",
+"subtitle": null,
+"date": "2026-12-05",
+"end_date": "2027-01-15",
+"time": "20:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Oper & Musiktheater",
+"tags": [
+"Musical",
+"Kander/Ebb",
+"Berlin 1930er"
+],
+"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
+"price": "15–45 €",
+"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "60cf538e21",
+"termine": [
+{
+"date": "2026-12-05",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Pippo Pollina & Quartetto Acustico",
@@ -7580,29 +7162,6 @@
 ]
 },
 {
-"title": "Unichor Bayreuth",
-"subtitle": "Weihnachtslieder auf der Aktionsbühne",
-"date": "2026-12-15",
-"end_date": null,
-"time": "18:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Unichor Bayreuth",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Weihnachtslieder",
-"Christkindlesmarkt"
-],
-"description": "Der Unichor Bayreuth singt eine halbe Stunde lang traditionelle Weihnachtslieder auf der Bühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://unichor-bayreuth.de/termine/",
-"sources": [
-"Unichor Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "9f30643056"
-},
-{
 "title": "True Crime live in Bayreuth – Philipp Möller",
 "subtitle": "mit Dr. Tino Grosche",
 "date": "2026-12-15",
@@ -7648,6 +7207,29 @@
 ],
 "house": "Kirchen",
 "id": "3611e469ad"
+},
+{
+"title": "Unichor Bayreuth",
+"subtitle": "Weihnachtslieder auf der Aktionsbühne",
+"date": "2026-12-15",
+"end_date": null,
+"time": null,
+"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
+"organizer": "Unichor Bayreuth",
+"category": "Klassik",
+"tags": [
+"Chor",
+"Weihnachtslieder",
+"Christkindlesmarkt"
+],
+"description": "Der Unichor Bayreuth singt eine halbe Stunde lang traditionelle Weihnachtslieder auf der Bühne des Christkindlesmarkts.",
+"price": "Eintritt frei",
+"url": "https://unichor-bayreuth.de/termine/",
+"sources": [
+"Unichor Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "9f30643056"
 },
 {
 "title": "Chor der Alexander-von-Humboldt-Realschule",
@@ -8051,7 +7633,7 @@
 "title": "Die Verwirrungen des Zöglings Törless",
 "subtitle": null,
 "date": "2026-12-18",
-"end_date": "2027-01-24",
+"end_date": "2027-01-28",
 "time": "20:00",
 "venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
 "organizer": "Studiobühne Bayreuth e.V.",
@@ -8104,6 +7686,11 @@
 {
 "date": "2027-01-24",
 "time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-28",
+"time": "20:00",
 "hinweis": null
 }
 ]
@@ -10732,6 +10319,54 @@
 ],
 "house": "RW21",
 "id": "8da8b9261e"
+},
+{
+"title": "Frida Kahlo – Die mexikanische Legende",
+"subtitle": "vhs-Vortrag (I6019)",
+"date": "2027-01-29",
+"end_date": null,
+"time": "17:30",
+"venue": "RW21 Volkshochschule – Seminarraum 1, Richard-Wagner-Straße 21",
+"organizer": "Volkshochschule Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Kunstgeschichte",
+"Malerei",
+"Mexiko"
+],
+"description": "Vortrag der Volkshochschule über Leben und Werk der mexikanischen Malerin Frida Kahlo; Anmeldung über die vhs.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Frida-Kahlo-Die-mexikanische-Legende/I6019#inhalt",
+"termine": null,
+"sources": [
+"Volkshochschule Bayreuth"
+],
+"house": "RW21",
+"id": "e0884c100f"
+},
+{
+"title": "Vietnam – Eindrücke aus einem asiatischen Tigerstaat",
+"subtitle": "vhs-Vortrag (I6020)",
+"date": "2027-01-29",
+"end_date": null,
+"time": "17:30",
+"venue": "RW21 Volkshochschule – Seminarraum 3, Richard-Wagner-Straße 21",
+"organizer": "Volkshochschule Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Reisevortrag",
+"Vietnam",
+"Asien"
+],
+"description": "Vortrag der Volkshochschule mit Eindrücken aus Vietnam und seiner wirtschaftlichen Entwicklung; Anmeldung über die vhs.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Vietnam-Eindruecke-aus-einem-asiatischen-Tigerstaat/I6020#inhalt",
+"termine": null,
+"sources": [
+"Volkshochschule Bayreuth"
+],
+"house": "RW21",
+"id": "5797e148b5"
 }
 ]
 }
