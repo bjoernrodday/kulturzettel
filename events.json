@@ -963,9 +963,13 @@
 {
 "name": "Volksbühne Bayreuth e.V.",
 "url": "https://www.volksbuehne-bayreuth.de/"
+},
+{
+"name": "Kinderschutzbund Bayreuth (Benefizkonzerte)",
+"url": "https://www.kinderschutzbund-bayreuth.de/aktuelles/news/"
 }
 ],
-"updated": "2026-11-29T01:10+01:00",
+"updated": "2026-11-30T01:00+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1357,33 +1361,34 @@
 "id": "ceb33ba6ab"
 },
 {
-"title": "FEST.SPIEL|ART.LAB-Galerieverkauf: Alles muss raus",
-"subtitle": null,
-"date": "2026-11-27",
-"end_date": "2026-11-29",
-"time": "16:00",
-"venue": "Jean Paul Art Space, Friedrichstraße 5",
-"organizer": "Jean-Paul-Kulturverein Bayreuth",
+"title": "Johannes Schreiber – Leergut oder der Geist der Flasche",
+"subtitle": "128. Kabinettausstellung",
+"date": "2026-11-29",
+"end_date": "2027-01-27",
+"time": "11:00",
+"venue": "Kunstkabinett im Kunstmuseum Bayreuth, Maximilianstraße 33",
+"organizer": "Kunstverein Bayreuth e.V.",
 "category": "Ausstellung",
 "tags": [
-"Druckgrafik",
-"Fotografie",
-"Galerieverkauf"
+"Kunstverein",
+"Kabinettausstellung",
+"Vernissage",
+"Gegenwartskunst",
+"Kabinett"
 ],
-"description": "Zum Abschluss des FEST.SPIEL|ART.LAB zeigt und verkauft der Jean Paul Art Space Risografien, Camera-obscura-Fotografien, Objekte, Zeichnungen, Bücher und CDs von rund 50 Beteiligten; täglich 16 bis 22 Uhr. Am 28.11. gemeinsame Aktion „Ein Geschenk für alle…“ mit der Stadtmission (Sophienstraße 23) mit Livemusik.",
+"description": "128. Kabinettausstellung des Kunstvereins; Eröffnung am Sonntag, 29. November, um 11 Uhr.",
 "price": null,
-"url": "https://jean-paul-kulturverein.de/portfolio-items/der-fest-spielart-lab-galerieverkauf-alles-muss-raus-vom-27-bis-29-11-16-bis-22-uhr/",
-"termine": null,
+"url": "https://kunstverein-bayreuth.de/johannes-schreiber/",
 "sources": [
-"Jean-Paul-Kulturverein Bayreuth"
+"Kunstverein Bayreuth"
 ],
-"house": "Weitere Orte",
-"id": "caa49a7d3f"
+"house": "Kunstmuseum",
+"id": "d65287fc13"
 },
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-11-29",
+"date": "2026-11-30",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1406,13 +1411,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "adcddb29a5",
+"id": "3e2ee5dc47",
 "termine": [
-{
-"date": "2026-11-29",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-11-30",
 "time": "10:30",
@@ -1594,1092 +1594,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Gesamtkunstwerk Markgräfliches Opernhaus – Führung in Deutscher Gebärdensprache",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "10:30",
-"venue": "Markgräfliches Opernhaus, Opernstraße 14 (Foyer des Museums)",
-"organizer": "Bayerische Schlösserverwaltung – Schloss- und Gartenverwaltung Bayreuth-Eremitage",
-"category": "Führung",
-"tags": [
-"Barocktheater",
-"Gebärdensprache",
-"Inklusion"
-],
-"description": "Inklusive Führung in Deutscher Gebärdensprache durch das Markgräfliche Opernhaus, in Zusammenarbeit mit dem Gehörlosenverein; Dauer etwa 60 Minuten, Anmeldung über den Gehörlosenverein.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=1&optArt=999999&optOrt=14&optMonat=11",
-"sources": [
-"Bayerische Schlösserverwaltung – Schloss- und Gartenverwaltung Bayreuth-Eremitage"
-],
-"house": "Markgräfliches Opernhaus",
-"id": "0ccea12f71"
-},
-{
-"title": "CineArt: Heimsuchung – Eine Jahrhundertgeschichte",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": "2026-12-01",
-"time": "10:45",
-"venue": "Cineplex Bayreuth",
-"organizer": "Cineplex Bayreuth",
-"category": "Film",
-"tags": [
-"CineArt",
-"Arthouse",
-"Drama"
-],
-"description": "Spielfilm in der Arthouse-Reihe CineArt. Vorstellungen laut Kinoprogramm: Do 26.11. 17:30, So 29.11. 10:45, Di 01.12. 20:00.",
-"price": null,
-"url": "https://www.cineplex.de/bayreuth/programm",
-"sources": [
-"Cineplex Bayreuth"
-],
-"house": "Kino",
-"id": "839007669e",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "10:45",
-"hinweis": null
-},
-{
-"date": "2026-12-01",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Music as Worldmaking: Improvised Connections",
-"subtitle": "Live-Konzert mit Gespräch",
-"date": "2026-11-29",
-"end_date": null,
-"time": "11:00",
-"venue": "Iwalewahaus, Wölfelstraße 2 – Foyer",
-"organizer": "Iwalewahaus, Universität Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Improvisation",
-"Jazz",
-"Gespräch"
-],
-"description": "Improvisationskonzert mit Kesivan Naidoo, Joan Codina, Fabio Gouvêa, Charley Rose, Wes Georgiev und Gündalein, anschließend Gespräch mit Joschka Philipps und Julia Büchele.",
-"price": null,
-"url": "https://www.iwalewahaus.uni-bayreuth.de/de/Events/2026-10-22-Beyond-the-Sweet-and-Obvious/PRINT-Inner-pages-A5_V3.pdf",
-"termine": null,
-"sources": [
-"Iwalewahaus"
-],
-"house": "Iwalewahaus",
-"id": "aeadcb4c35"
-},
-{
-"title": "Öffentliche Führungen durch die Ausstellung A. D. Trantenroth",
-"subtitle": "Auch zweisprachig",
-"date": "2026-11-29",
-"end_date": "2027-01-09",
-"time": "11:00",
-"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
-"organizer": "Kunstmuseum Bayreuth",
-"category": "Führung",
-"tags": [
-"Kunstmuseum",
-"Führung",
-"mehrsprachig"
-],
-"description": "Führungen durch die Nachlass-Ausstellung: 29.11., 11 Uhr mit Dr. Beatrice Trost (5 €); 2.12., 15 Uhr Russisch/Deutsch; 19.12., 11 Uhr Ukrainisch/Deutsch und 20.12., 11 Uhr Französisch/Deutsch (frei); 9.1., 11 Uhr (5 €) und 14 Uhr Russisch/Deutsch mit Museumswerkstatt.",
-"price": "5 € bzw. frei",
-"url": "https://www.kunstmuseum-bayreuth.de/fileadmin/2026/Ausstellungen/Trantenroth/10seiter_trantenroth_09_26.pdf",
-"sources": [
-"Kunstmuseum Bayreuth"
-],
-"house": "Kunstmuseum",
-"id": "9b82387a3a",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "14:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Johannes Schreiber – Leergut oder der Geist der Flasche",
-"subtitle": "128. Kabinettausstellung",
-"date": "2026-11-29",
-"end_date": "2027-01-27",
-"time": "11:00",
-"venue": "Kunstkabinett im Kunstmuseum Bayreuth, Maximilianstraße 33",
-"organizer": "Kunstverein Bayreuth e.V.",
-"category": "Ausstellung",
-"tags": [
-"Kunstverein",
-"Kabinettausstellung",
-"Vernissage",
-"Gegenwartskunst",
-"Kabinett"
-],
-"description": "128. Kabinettausstellung des Kunstvereins; Eröffnung am Sonntag, 29. November, um 11 Uhr.",
-"price": null,
-"url": "https://kunstverein-bayreuth.de/johannes-schreiber/",
-"sources": [
-"Kunstverein Bayreuth"
-],
-"house": "Kunstmuseum",
-"id": "d65287fc13"
-},
-{
-"title": "Bastelspaß-Kinderaktion",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "13:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Kinder",
-"Christkindlesmarkt"
-],
-"description": "Kinder basteln am ersten Adventssonntag auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/bastelspass-kinderaktion-bayreuth-95444-g48hnl",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "38fd8437d9"
-},
-{
-"title": "Museumsführung im Richard Wagner Museum",
-"subtitle": "sonntags 14 Uhr",
-"date": "2026-11-29",
-"end_date": "2026-12-27",
-"time": "14:00",
-"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
-"organizer": "Richard Wagner Museum",
-"category": "Führung",
-"tags": [
-"Wagner",
-"Haus Wahnfried",
-"Museum",
-"Festspielgeschichte",
-"Wahnfried"
-],
-"description": "Öffentliche Führung durch Haus Wahnfried und die Dauerausstellung, sonntags um 14 Uhr, Dauer etwa 90 Minuten; Treffpunkt Museumskasse im Neubau.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
-"sources": [
-"Richard Wagner Museum",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Richard Wagner Museum",
-"id": "ed3e0e0811",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Barocke Theaterillusion und moderne Formensprache",
-"subtitle": "Überblicksführung",
-"date": "2026-11-29",
-"end_date": "2026-12-30",
-"time": "14:30",
-"venue": "Markgräfliches Opernhaus, Opernstraße 14",
-"organizer": "Bayerische Schlösserverwaltung",
-"category": "Führung",
-"tags": [
-"Opernhaus",
-"UNESCO-Welterbe",
-"Barock",
-"Überblicksführung"
-],
-"description": "Überblicksführung durch das historische Opernhaus und die Ausstellung im Museum.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.schloesser.bayern.de/deutsch/aktuell/fuehrung/ergebnis.asp?PN=7&optRubrik=999999&optArt=999999&optOrt=14&optMonat=999999",
-"sources": [
-"Schlösserverwaltung Bayreuth",
-"Bayerische Schlösserverwaltung – Schloss- und Gartenverwaltung Bayreuth",
-"Bayerische Schlösserverwaltung (Bayreuth-Eremitage)",
-"Bayerische Schlösserverwaltung Bayreuth (Führungskalender Oktober)"
-],
-"house": "Markgräfliches Opernhaus",
-"id": "13cfd09337",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "10:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Adventskonzert: Chor der Schlosskirche & Junges Vokalensemble",
-"subtitle": "Saint-Saëns: Oratorio de Noël u. a.",
-"date": "2026-11-29",
-"end_date": null,
-"time": "15:00",
-"venue": "Schlosskirche Bayreuth, Schlossberglein 3",
-"organizer": "Kath. Pfarrei Unsere Liebe Frau – Schlosskirchenmusik",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Advent",
-"Oratorium",
-"Saint-Saëns"
-],
-"description": "Chor der Schlosskirche und Junges Vokalensemble singen unter Sebastian Ruf Saint-Saëns' Oratorio de Noël, Vaughan Williams' Fantasia on Christmas Carols und Teile aus Brittens A Ceremony of Carols, begleitet von Streichern, Harfe und Orgel.",
-"price": "23 € VVK / 25 € AK, Mitglieder 18/20 €, Schüler/Studierende 10 €",
-"url": "https://schlosskirchenmusik-bayreuth.de/veranstaltungen/alle-termine/veranstaltung/Adventskonzert-2026.11.28/?instancedate=1795888800000",
-"sources": [
-"Schlosskirchenmusik Bayreuth"
-],
-"house": "Kirchen",
-"id": "3946ef181a"
-},
-{
-"title": "Drei Nüsse für Aschenbrödel",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": "2027-01-09",
-"time": "15:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Familienstück",
-"Wintermärchen"
-],
-"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
-"price": "10–15 €",
-"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "f948296f12",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-03",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-10",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-17",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "15:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Hase und Igel",
-"subtitle": "von Peter Ensikat, ab 4 Jahren",
-"date": "2026-11-29",
-"end_date": "2026-12-27",
-"time": "15:00",
-"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Kindertheater",
-"Fabel",
-"Peter Ensikat"
-],
-"description": "Kinderstück nach dem Märchen vom Wettlauf zwischen Hase und Igel, sonntags um 15 Uhr auf der Hauptbühne; am 13. und 20. Dezember zusätzlich um 17 Uhr.",
-"price": "13 €, ermäßigt 7 €",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2165",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)",
-"Bayreuther Tagblatt (Studiobühne-Vorschau)",
-"Bayreuther Tagblatt"
-],
-"house": "Studiobühne",
-"id": "ffb415ae0b",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "17:00",
-"hinweis": "Zusatzvorstellung"
-},
-{
-"date": "2026-12-20",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"hinweis": "Zusatzvorstellung"
-},
-{
-"date": "2026-12-27",
-"time": "15:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Kinderzauberflöte",
-"subtitle": "Marionettentheater für Kinder",
-"date": "2026-11-29",
-"end_date": "2027-01-06",
-"time": "15:00",
-"venue": "Marionettentheater Operla, Sophienstraße 32",
-"organizer": "Marionettentheater Operla",
-"category": "Kinder & Familie",
-"tags": [
-"Marionetten",
-"Mozart",
-"ab 6 Jahren"
-],
-"description": "Kindgerechte Fassung von Mozarts Zauberflöte mit Marionetten im Operla-Theater; die Vorstellung am 22.12. ist ausverkauft.",
-"price": "15 €, Kinder bis 16 Jahre 12 € (nur 04.12. noch Karten, alle übrigen Termine ausverkauft)",
-"url": "https://www.operla.de/produkt/kinderzauberfloete/",
-"sources": [
-"Marionettentheater Operla",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Weitere Orte",
-"id": "6dabd4ccb6",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-04",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-11-29",
-"end_date": "2027-01-23",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-04",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-11",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "698fd6a2ce"
-},
-{
-"subtitle": "Puppentheater der Fröhlichen Kinderbühne",
-"end_date": null,
-"time": "16:00",
-"organizer": "Die Fröhliche Kinderbühne (Franziska Fröhlich)",
-"price": "7 €",
-"termine": null,
-"title": "Wie der Kaschber dem Richard half, die Harmonie zu finden",
-"date": "2026-11-29",
-"venue": "Lutherkirche Bayreuth, Bodenseering 95",
-"category": "Kinder & Familie",
-"tags": [
-"Puppentheater",
-"Kasperl",
-"Wagner"
-],
-"description": "Puppenspiel um das Jahr 1876: Kurz vor der Eröffnung des Festspielhauses sind Richards Notizen verschwunden, und der Kaschber hilft, die Aufführung zu retten. Dauer etwa 50 Minuten, Karten nur an der Tageskasse.",
-"url": "https://www.die-froehliche-kinderbuehne.de/termine-puppentheater.html",
-"sources": [
-"Die Fröhliche Kinderbühne"
-],
-"house": "Kirchen",
-"id": "f1a0a0e2bd"
-},
-{
-"title": "Adventskonzert der Sängergruppe des Gesangvereins Meyernberg",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "16:00",
-"venue": "Kath. Kirche St. Hedwig, Bayreuth",
-"organizer": "Gesangverein Bayreuth-Meyernberg 1919",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Advent",
-"Kirchenkonzert"
-],
-"description": "Die Sängergruppe des Meyernberger Gesangvereins singt zum ersten Advent in St. Hedwig.",
-"price": null,
-"url": "https://www.gesangverein-bayreuth-meyernberg.de/GVMtermine.htm",
-"sources": [
-"Gesangverein Bayreuth-Meyernberg"
-],
-"house": "Kirchen",
-"id": "5f1980f223"
-},
-{
-"title": "Tabaluga und Lilli",
-"subtitle": "Das Musical für die ganze Familie",
-"date": "2026-11-29",
-"end_date": null,
-"time": "16:00",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": "Friedrichsforum",
-"category": "Kinder & Familie",
-"tags": [
-"Musical",
-"Familie",
-"Tabaluga"
-],
-"description": "Familienmusical um den kleinen Drachen Tabaluga.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261129-tabaluga-und-lilli",
-"sources": [
-"Friedrichsforum",
-"Friedrichsforum Bayreuth"
-],
-"house": "Friedrichsforum",
-"id": "354aa43a48"
-},
-{
-"title": "Die Bremer Stadtmusikanten",
-"subtitle": "Märchen nach den Brüdern Grimm",
-"date": "2026-11-29",
-"end_date": "2027-01-06",
-"time": "16:30",
-"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
-"organizer": "Brandenburger Kulturstadl",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Kindertheater",
-"Grimm"
-],
-"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
-"price": null,
-"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
-"sources": [
-"Brandenburger Kulturstadl"
-],
-"house": "Brandenburger Kulturstadl",
-"id": "4147eddea9",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-05",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-06",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-24",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Jeeps",
-"subtitle": "Komödie von Nora Abdel-Maksoud",
-"date": "2026-11-29",
-"end_date": "2026-12-28",
-"time": "17:00",
-"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Erbschaft",
-"Gegenwartsdramatik",
-"Studiobühne"
-],
-"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
-"price": null,
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)",
-"Bayreuther Tagblatt / bayreuth4U"
-],
-"house": "Studiobühne",
-"id": "593bb86d22",
-"termine": [
-{
-"date": "2026-11-29",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-11",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-16",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "20:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Ö-Drei Band – Live im Dorf",
-"subtitle": "Austropop unplugged",
-"date": "2026-11-29",
-"end_date": null,
-"time": "17:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf GmbH",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Austropop",
-"Winterdorf"
-],
-"description": "Die Ö-Drei Band spielt von 17 bis 21 Uhr bekannte Austropop-Titel von Fendrich, STS, Ambros, Danzer und Peter Cornelius in kleiner Unplugged-Besetzung mit Gitarre, Klavier und Percussion.",
-"price": null,
-"url": "https://winterdorf-bayreuth.de/events/silvester-im-dorf-510-279-296/",
-"termine": null,
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "d615fb4a94"
-},
-{
-"title": "„Zwei Monate in Frankreich“ – Erfahrungsbericht vom Schüleraustausch",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "17:00",
-"venue": "Internationaler Zirkel, Schulstraße 5",
-"organizer": "Deutsch-Französische Gesellschaft Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Frankreich",
-"Austausch",
-"Jugend"
-],
-"description": "Eva Lindner berichtet von ihrem Aufenthalt in Lunéville über das BJR-Austauschprogramm; außerdem Informationen zu weiteren Programmen wie Brigitte Sauzay. Geeignet für Schülerinnen und Schüler der 8. bis 10. Klasse; Anmeldung bis 27.11. erbeten.",
-"price": null,
-"url": "https://www.dfg-bayreuth.de/details-registrierung/zwei-monate-in-frankreich-erfahrungsbericht-vom-individuellen-schuleraustausch",
-"sources": [
-"Deutsch-Französische Gesellschaft Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "a6ed7c3298"
-},
-{
-"title": "Wort und Musik zum 1. Advent",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "17:00",
-"venue": "Ordenskirche St. Georgen",
-"organizer": "Kirchenmusik St. Georgen (Michael Lippert)",
-"category": "Klassik",
-"tags": [
-"Advent",
-"Konzertlesung",
-"Kantorei",
-"Kirchenmusik",
-"Sternenmarkt"
-],
-"description": "Konzertlesung rund um Psalm 24 („Machet die Tore weit“) mit Texten, Liedern und Improvisationen; es singt die Kantorei St. Georgen unter Michael Lippert.",
-"price": "Eintritt frei",
-"url": "https://www.music-l.de",
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen",
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kirchen",
-"id": "b5cb12b9f9"
-},
-{
-"title": "Double Feature: I Play Rocky + Rocky",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": "18:00",
-"venue": "Cineplex Bayreuth",
-"organizer": "Cineplex Bayreuth",
-"category": "Film",
-"tags": [
-"Double Feature",
-"Rocky",
-"Filmklassiker"
-],
-"description": "Doppelvorstellung mit dem Film „I Play Rocky“ über die Entstehung des Boxerfilms und dem Original „Rocky“ von 1976. Laut Programmseite um 18 Uhr (Kino 8), im Franz & Gloria um 18:15 Uhr in Originalfassung.",
-"price": null,
-"url": "https://www.cineplex.de/bayreuth/previews-und-events",
-"sources": [
-"Cineplex Bayreuth"
-],
-"house": "Kino",
-"id": "804607fc69"
-},
-{
-"title": "Ein Abend im Advent",
-"subtitle": "Terzo Brass und Marimba",
-"date": "2026-11-29",
-"end_date": null,
-"time": "18:30",
-"venue": "Stadtkirche Bayreuth",
-"organizer": "Richard-Wagner-Verband Bayreuth",
-"category": "Klassik",
-"tags": [
-"Advent",
-"Blechbläser",
-"Marimba"
-],
-"description": "Adventskonzert des Richard-Wagner-Verbands mit Blechbläsern, Marimba und Orgel in der Stadtkirche. Bereits um 17 Uhr wird mit der Gemeinde der Herrnhuter Stern an der Kirche entzündet.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://www.rwv-bayreuth.de/userdata/filegallery/original/3_rwv-bt-folder-2026.pdf",
-"sources": [
-"Richard-Wagner-Verband Bayreuth, Jahresprogramm 2026"
-],
-"house": "Kirchen",
-"id": "3470b7142b"
-},
-{
-"title": "Weihnachtsmarkt-Konzerte am Kulturkiosk",
-"subtitle": "Christmas Soul, Bowtie-Band, Marina-Seidel-Trio, The Real Bookstones und Mundart-Lesungen",
-"date": "2026-11-29",
-"end_date": "2026-12-13",
-"time": null,
-"venue": "Wilhelminenaue – Kulturkiosk an der Seebühne",
-"organizer": "Kulturkiosk zur Seebühne",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Weihnachten",
-"Open Air",
-"Mundart"
-],
-"description": "Am kleinen Weihnachtsmarkt am Kulturkiosk in der Wilhelminenaue spielen an zwei Adventswochenenden regionale Bands: TANQUORAY mit Christmas Soul (28.11.), Henrik Vorbröker & Freunde und das Marina-Seidel-Trio (29.11.), dazu am 12. und 13.12. weihnachtliche Mundart-Lesungen mit Reinhold „Heiner“ Hartmann sowie Henrik Vorbröker & Freunde bzw. The Real Bookstones. Genaue Uhrzeiten nennt der Kiosk noch nicht; der Markt ist jeweils 12–18 Uhr geöffnet.",
-"price": "Eintritt frei",
-"url": "https://kulturkiosk-zur-seebuhne.webnode.page/",
-"termine": [
-{
-"date": "2026-11-29",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": null,
-"hinweis": null
-}
-],
-"sources": [
-"Kulturkiosk zur Seebühne"
-],
-"house": "Weitere Orte",
-"id": "9285973504"
-},
-{
-"title": "Themenführung: Gesteine – Zeugen der Erdgeschichte Oberfrankens",
-"subtitle": null,
-"date": "2026-11-29",
-"end_date": null,
-"time": null,
-"venue": "Urwelt-Museum Oberfranken, Kanzleistraße 1",
-"organizer": "Urwelt-Museum Oberfranken (SNSB)",
-"category": "Führung",
-"tags": [
-"Geologie",
-"Museum",
-"Erdgeschichte"
-],
-"description": "Themenführung durch das Urwelt-Museum zu den Gesteinen Oberfrankens als Zeugnissen der Erdgeschichte; für Museumsbesucher frei, höchstens 15 Personen.",
-"price": null,
-"url": "https://urwelt-museum.snsb.de/",
-"termine": null,
-"sources": [
-"Urwelt-Museum Oberfranken"
-],
-"house": "Urwelt-Museum",
-"id": "c7fab9c2a6"
 },
 {
 "title": "Escape Room Werkstatt",
@@ -3341,6 +2255,29 @@
 "id": "2fa4471f57"
 },
 {
+"title": "CineArt: Heimsuchung – Eine Jahrhundertgeschichte",
+"subtitle": null,
+"date": "2026-12-01",
+"end_date": null,
+"time": "20:00",
+"venue": "Cineplex Bayreuth",
+"organizer": "Cineplex Bayreuth",
+"category": "Film",
+"tags": [
+"CineArt",
+"Arthouse",
+"Drama"
+],
+"description": "Spielfilm in der Arthouse-Reihe CineArt. Vorstellungen laut Kinoprogramm: Do 26.11. 17:30, So 29.11. 10:45, Di 01.12. 20:00.",
+"price": null,
+"url": "https://www.cineplex.de/bayreuth/programm",
+"sources": [
+"Cineplex Bayreuth"
+],
+"house": "Kino",
+"id": "ca6a633f7e"
+},
+{
 "title": "Best of Cinema: Liebe braucht keine Ferien",
 "subtitle": "Filmklassiker auf der großen Leinwand",
 "date": "2026-12-01",
@@ -3483,6 +2420,56 @@
 ],
 "house": "RW21",
 "id": "eae165ce68"
+},
+{
+"title": "Öffentliche Führungen durch die Ausstellung A. D. Trantenroth",
+"subtitle": "Auch zweisprachig",
+"date": "2026-12-02",
+"end_date": "2027-01-09",
+"time": "15:00",
+"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "Kunstmuseum Bayreuth",
+"category": "Führung",
+"tags": [
+"Kunstmuseum",
+"Führung",
+"mehrsprachig"
+],
+"description": "Führungen durch die Nachlass-Ausstellung: 29.11., 11 Uhr mit Dr. Beatrice Trost (5 €); 2.12., 15 Uhr Russisch/Deutsch; 19.12., 11 Uhr Ukrainisch/Deutsch und 20.12., 11 Uhr Französisch/Deutsch (frei); 9.1., 11 Uhr (5 €) und 14 Uhr Russisch/Deutsch mit Museumswerkstatt.",
+"price": "5 € bzw. frei",
+"url": "https://www.kunstmuseum-bayreuth.de/fileadmin/2026/Ausstellungen/Trantenroth/10seiter_trantenroth_09_26.pdf",
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "efb51394e3",
+"termine": [
+{
+"date": "2026-12-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "14:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Plauderrunde: Pflanzen in der Adventszeit",
@@ -3886,6 +2873,77 @@
 "id": "eeb81f9504"
 },
 {
+"title": "Drei Nüsse für Aschenbrödel",
+"subtitle": null,
+"date": "2026-12-03",
+"end_date": "2027-01-09",
+"time": "10:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Familienstück",
+"Wintermärchen"
+],
+"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
+"price": "10–15 €",
+"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "bade147a11",
+"termine": [
+{
+"date": "2026-12-03",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-10",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-17",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Spieletreff",
 "subtitle": "Offene Runde für Karten- und Brettspiele",
 "date": "2026-12-03",
@@ -4184,6 +3242,147 @@
 "id": "5b8a08c673"
 },
 {
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-12-04",
+"end_date": "2027-01-23",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-12-04",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-11",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-18",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "b008f22871"
+},
+{
 "title": "Nachts im Schloss",
 "subtitle": "Abendführung für Kinder von 7 bis 10 Jahren",
 "date": "2026-12-04",
@@ -4217,6 +3416,57 @@
 ],
 "house": "Schlösser & Eremitage",
 "id": "23f5154256"
+},
+{
+"title": "Kinderzauberflöte",
+"subtitle": "Marionettentheater für Kinder",
+"date": "2026-12-04",
+"end_date": "2027-01-06",
+"time": "17:00",
+"venue": "Marionettentheater Operla, Sophienstraße 32",
+"organizer": "Marionettentheater Operla",
+"category": "Kinder & Familie",
+"tags": [
+"Marionetten",
+"Mozart",
+"ab 6 Jahren"
+],
+"description": "Kindgerechte Fassung von Mozarts Zauberflöte mit Marionetten im Operla-Theater; die Vorstellung am 22.12. ist ausverkauft.",
+"price": "15 €, Kinder bis 16 Jahre 12 € (nur 04.12. noch Karten, alle übrigen Termine ausverkauft)",
+"url": "https://www.operla.de/produkt/kinderzauberfloete/",
+"sources": [
+"Marionettentheater Operla",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Weitere Orte",
+"id": "d784dc3fc1",
+"termine": [
+{
+"date": "2026-12-04",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "17:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Zwangsarbeiter – die ersten Opfer des Kalten Krieges",
@@ -4855,6 +4105,136 @@
 ]
 },
 {
+"title": "Die Bremer Stadtmusikanten",
+"subtitle": "Märchen nach den Brüdern Grimm",
+"date": "2026-12-05",
+"end_date": "2027-01-06",
+"time": "14:00",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Kindertheater",
+"Grimm"
+],
+"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
+"price": null,
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
+"sources": [
+"Brandenburger Kulturstadl"
+],
+"house": "Brandenburger Kulturstadl",
+"id": "130fa0498b",
+"termine": [
+{
+"date": "2026-12-05",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-05",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-12",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-24",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
 "title": "Schatzkästchen St. Georgen",
 "subtitle": "Besichtigung des Festsaals im Prinzessinnenhaus und der Stiftskirche des Gravenreuther Stifts",
 "date": "2026-12-05",
@@ -5397,7 +4777,7 @@
 "title": "Tannöd – Ein Kriminalfall",
 "subtitle": "nach dem Roman von Andrea Maria Schenkel",
 "date": "2026-12-05",
-"end_date": "2027-01-23",
+"end_date": "2027-01-30",
 "time": "20:00",
 "venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
 "organizer": "Studiobühne Bayreuth",
@@ -5480,6 +4860,11 @@
 },
 {
 "date": "2027-01-23",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
 "time": "20:00",
 "hinweis": null
 }
@@ -5607,6 +4992,54 @@
 "id": "c4ae0f53d3"
 },
 {
+"title": "Museumsführung im Richard Wagner Museum",
+"subtitle": "sonntags 14 Uhr",
+"date": "2026-12-06",
+"end_date": "2026-12-27",
+"time": "14:00",
+"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
+"organizer": "Richard Wagner Museum",
+"category": "Führung",
+"tags": [
+"Wagner",
+"Haus Wahnfried",
+"Museum",
+"Festspielgeschichte",
+"Wahnfried"
+],
+"description": "Öffentliche Führung durch Haus Wahnfried und die Dauerausstellung, sonntags um 14 Uhr, Dauer etwa 90 Minuten; Treffpunkt Museumskasse im Neubau.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
+"sources": [
+"Richard Wagner Museum",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Richard Wagner Museum",
+"id": "f6c23acd2c",
+"termine": [
+{
+"date": "2026-12-06",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "14:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Führung durch Schloss Carolinenruhe",
 "subtitle": "Wohnräume der Sommerresidenz der Markgräfin Caroline",
 "date": "2026-12-06",
@@ -5638,6 +5071,64 @@
 "date": "2027-01-03",
 "time": "14:00",
 "hinweis": null
+}
+]
+},
+{
+"title": "Hase und Igel",
+"subtitle": "von Peter Ensikat, ab 4 Jahren",
+"date": "2026-12-06",
+"end_date": "2026-12-27",
+"time": "15:00",
+"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Kinder & Familie",
+"tags": [
+"Kindertheater",
+"Fabel",
+"Peter Ensikat"
+],
+"description": "Kinderstück nach dem Märchen vom Wettlauf zwischen Hase und Igel, sonntags um 15 Uhr auf der Hauptbühne; am 13. und 20. Dezember zusätzlich um 17 Uhr.",
+"price": "13 €, ermäßigt 7 €",
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2165",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)",
+"Bayreuther Tagblatt (Studiobühne-Vorschau)",
+"Bayreuther Tagblatt"
+],
+"house": "Studiobühne",
+"id": "eba4c5c652",
+"termine": [
+{
+"date": "2026-12-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "17:00",
+"hinweis": "Zusatzvorstellung"
+},
+{
+"date": "2026-12-20",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "17:00",
+"hinweis": "Zusatzvorstellung"
+},
+{
+"date": "2026-12-27",
+"time": "15:00",
+"hinweis": "Letzte Vorstellung"
 }
 ]
 },
@@ -6706,6 +6197,54 @@
 "id": "0ae9834845"
 },
 {
+"title": "Jeeps",
+"subtitle": "Komödie von Nora Abdel-Maksoud",
+"date": "2026-12-11",
+"end_date": "2026-12-28",
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Erbschaft",
+"Gegenwartsdramatik",
+"Studiobühne"
+],
+"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
+"price": null,
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)",
+"Bayreuther Tagblatt / bayreuth4U"
+],
+"house": "Studiobühne",
+"id": "395f41547e",
+"termine": [
+{
+"date": "2026-12-11",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-16",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "20:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
 "title": "Night of the Profs",
 "subtitle": "Die Professoren geben den Takt vor!",
 "date": "2026-12-11",
@@ -6867,6 +6406,42 @@
 ],
 "house": "Das Zentrum",
 "id": "30e1e7b936"
+},
+{
+"title": "Weihnachtsmarkt-Konzerte am Kulturkiosk",
+"subtitle": "Christmas Soul, Bowtie-Band, Marina-Seidel-Trio, The Real Bookstones und Mundart-Lesungen",
+"date": "2026-12-12",
+"end_date": "2026-12-13",
+"time": null,
+"venue": "Wilhelminenaue – Kulturkiosk an der Seebühne",
+"organizer": "Kulturkiosk zur Seebühne",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Weihnachten",
+"Open Air",
+"Mundart"
+],
+"description": "Am kleinen Weihnachtsmarkt am Kulturkiosk in der Wilhelminenaue spielen an zwei Adventswochenenden regionale Bands: TANQUORAY mit Christmas Soul (28.11.), Henrik Vorbröker & Freunde und das Marina-Seidel-Trio (29.11.), dazu am 12. und 13.12. weihnachtliche Mundart-Lesungen mit Reinhold „Heiner“ Hartmann sowie Henrik Vorbröker & Freunde bzw. The Real Bookstones. Genaue Uhrzeiten nennt der Kiosk noch nicht; der Markt ist jeweils 12–18 Uhr geöffnet.",
+"price": "Eintritt frei",
+"url": "https://kulturkiosk-zur-seebuhne.webnode.page/",
+"termine": [
+{
+"date": "2026-12-12",
+"time": null,
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": null,
+"hinweis": null
+}
+],
+"sources": [
+"Kulturkiosk zur Seebühne"
+],
+"house": "Weitere Orte",
+"id": "22f38f3fa4"
 },
 {
 "subtitle": "Special Guest: Lil Ma, mit Robin Stöhr und Izzy",
@@ -7362,7 +6937,7 @@
 "Weihnachten",
 "Posaunenchor"
 ],
-"description": "Weihnachtskonzert „TannenZauber“ des Robert-Eller-Chors unter Leitung von Robert Eller mit adventlichen und weihnachtlichen Liedern aus verschiedenen Ländern, auch zum Mitsingen; der Posaunenchor St. Georgen wirkt mit.",
+"description": "Weihnachtskonzert „TannenZauber“ des Robert-Eller-Chors unter Leitung von Robert Eller mit adventlichen und weihnachtlichen Liedern aus verschiedenen Ländern, auch zum Mitsingen; der Posaunenchor St. Georgen wirkt mit. Die Spenden kommen dem Kinderschutzbund Bayreuth zugute.",
 "price": "Eintritt frei (Spenden erbeten)",
 "url": "https://www.robert-eller-chor.de/nächste-auftritte/",
 "sources": [
@@ -8696,6 +8271,33 @@
 "id": "1e9a399268"
 },
 {
+"title": "Barocke Theaterillusion und moderne Formensprache",
+"subtitle": "Überblicksführung",
+"date": "2026-12-30",
+"end_date": null,
+"time": "10:30",
+"venue": "Markgräfliches Opernhaus, Opernstraße 14",
+"organizer": "Bayerische Schlösserverwaltung",
+"category": "Führung",
+"tags": [
+"Opernhaus",
+"UNESCO-Welterbe",
+"Barock",
+"Überblicksführung"
+],
+"description": "Überblicksführung durch das historische Opernhaus und die Ausstellung im Museum.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.schloesser.bayern.de/deutsch/aktuell/fuehrung/ergebnis.asp?PN=7&optRubrik=999999&optArt=999999&optOrt=14&optMonat=999999",
+"sources": [
+"Schlösserverwaltung Bayreuth",
+"Bayerische Schlösserverwaltung – Schloss- und Gartenverwaltung Bayreuth",
+"Bayerische Schlösserverwaltung (Bayreuth-Eremitage)",
+"Bayerische Schlösserverwaltung Bayreuth (Führungskalender Oktober)"
+],
+"house": "Markgräfliches Opernhaus",
+"id": "686ffcecec"
+},
+{
 "title": "Orgelkonzert zur Silvesternacht",
 "subtitle": null,
 "date": "2026-12-31",
@@ -8916,7 +8518,7 @@
 "title": "Historischer Stadtrundgang",
 "subtitle": null,
 "date": "2027-01-09",
-"end_date": "2027-01-23",
+"end_date": "2027-01-30",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22",
 "organizer": "Bayreuth Marketing & Tourismus",
@@ -8948,6 +8550,11 @@
 },
 {
 "date": "2027-01-23",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
 "time": "10:30",
 "hinweis": null
 }
@@ -10321,6 +9928,30 @@
 "id": "8da8b9261e"
 },
 {
+"title": "VR-Treff in der Game-o-thek",
+"subtitle": null,
+"date": "2027-01-29",
+"end_date": null,
+"time": "16:00",
+"venue": "RW21 Stadtbibliothek – freestyle (UG), Richard-Wagner-Straße 21, 95444 Bayreuth",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Games",
+"tags": [
+"Virtual Reality",
+"Gaming",
+"Bibliothek"
+],
+"description": "Die Stadtbibliothek stellt in der Game-o-thek VR-Brillen (PlayStation VR, Oculus Rift S, Oculus Quest) zum Ausprobieren bereit. Offen für alle Interessierten, bis 18 Uhr.",
+"price": null,
+"url": "https://region-bayreuth.de/veranstaltung/vr-treff-game-o-thek-bayreuth-95444-foom5e",
+"termine": null,
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "ed44fde4a5"
+},
+{
 "title": "Frida Kahlo – Die mexikanische Legende",
 "subtitle": "vhs-Vortrag (I6019)",
 "date": "2027-01-29",
@@ -10367,6 +9998,115 @@
 ],
 "house": "RW21",
 "id": "5797e148b5"
+},
+{
+"title": "Monika Gruber: Es huift ja nix",
+"subtitle": null,
+"date": "2027-01-29",
+"end_date": "2027-01-30",
+"time": "19:30",
+"venue": "Oberfrankenhalle, Am Sportpark 3",
+"organizer": null,
+"category": "Kabarett & Comedy",
+"tags": [
+"Kabarett",
+"Bayerisch",
+"Solo"
+],
+"description": "Die bayerische Kabarettistin Monika Gruber gastiert an zwei Abenden mit ihrem Programm „Es huift ja nix“ in der Oberfrankenhalle.",
+"price": null,
+"url": "https://www.universal-music.de/monika-gruber/termine",
+"termine": [
+{
+"date": "2027-01-29",
+"time": "19:30",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "19:30",
+"hinweis": null
+}
+],
+"sources": [
+"Monika Gruber (Künstlerseite bei Universal Music)"
+],
+"house": "Oberfrankenhalle",
+"id": "6a7c6bc055"
+},
+{
+"title": "Ashes over Bayreuth",
+"subtitle": "Askon, Unlicht, Emergenz",
+"date": "2027-01-30",
+"end_date": null,
+"time": "20:00",
+"venue": "Glashaus",
+"organizer": "Glashaus e.V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Black Metal",
+"Death Metal",
+"Live-Konzert",
+"Campus"
+],
+"description": "Metal-Abend mit drei Bands aus der Region: Askon aus Bayreuth (Blackened Death Metal), Unlicht aus Würzburg (Black Metal) und Emergenz aus Franken (melodischer Black/Death Metal). Einlass 19:30 Uhr.",
+"price": "8 € (VVK), 10 € (Abendkasse)",
+"url": "https://www.glashaus.org/programm/ashes-over-bayreuth",
+"termine": null,
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "53acf92c31"
+},
+{
+"title": "Olga Reznichenko Trio",
+"subtitle": "Clubkonzert des Jazzforums Bayreuth",
+"date": "2027-01-30",
+"end_date": null,
+"time": "20:00",
+"venue": "Gaststätte Becher – Bechersaal, St.-Nikolaus-Straße 25",
+"organizer": "Jazzforum Bayreuth",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Jazz",
+"Klaviertrio",
+"Clubkonzert"
+],
+"description": "Die Pianistin Olga Reznichenko, beim Deutschen Jazzpreis 2026 als Pianistin des Jahres ausgezeichnet, spielt mit Lorenz Heigenhuber (Kontrabass) und Max Stadtfeld (Schlagzeug) eigene Kompositionen in ungeraden Metren zwischen spätromantischer Harmonik und treibenden Rhythmen.",
+"price": "24 €, ermäßigt 12 €, unter 17 Jahren und Mitglieder 1 € (VVK) bzw. frei (AK)",
+"url": "https://www.jazz-bayreuth.de/konzerte/olga-reznichenko-trio/",
+"termine": null,
+"sources": [
+"Jazzforum Bayreuth"
+],
+"house": "Becher Bräu",
+"id": "6eaf02c0db"
+},
+{
+"title": "DANS LE NOIR – DarkDisco",
+"subtitle": "Live: Mylla Issues, danach DJ SX und DJ La Blonde",
+"date": "2027-01-30",
+"end_date": null,
+"time": "21:00",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "DAS ZENTRUM",
+"category": "Club & Party",
+"tags": [
+"Dark Wave",
+"EBM",
+"Industrial",
+"Schwarze Szene"
+],
+"description": "Abend der Reihe für die schwarze Szene: Konzert der Darkwave-Musikerin Mylla Issues aus Rom, ab etwa 22:15 Uhr Party mit DJ SX (Paris) und DJ La Blonde (EBM, Gothic, Wave, Industrial). Einlass 20:30 Uhr, ab 18 Jahren.",
+"price": "10 € (Abendkasse)",
+"url": "https://www.das-zentrum.de/veranstaltung/dans-le-noir-darkdisco/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM"
+],
+"house": "Das Zentrum",
+"id": "e7f7131925"
 }
 ]
 }

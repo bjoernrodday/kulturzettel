@@ -1,5 +1,34 @@
 {
- "date": "2026-11-29",
- "updated": "2026-11-29T01:11:04+01:00",
- "films": []
+ "date": "2026-11-30",
+ "updated": "2026-11-30T01:00:19+01:00",
+ "films": [
+  {
+   "title": "Was haben wir gelacht",
+   "venue": "Friedrichsforum – Kleiner Saal",
+   "runtime": 96,
+   "fsk": null,
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "genres_raw": [
+    "Dokumentarfilm"
+   ],
+   "badges": [
+    "Dokufilmreihe „Wirklichkeiten“"
+   ],
+   "week": null,
+   "shows": [
+    {
+     "time": "19:00",
+     "room": "Kleiner Saal",
+     "site": null,
+     "flags": []
+    }
+   ],
+   "more": false,
+   "note": "Dokumentarfilm von Eva Müller und Isabel Schneider (D 2026) über Sexismus und Humor im deutschen Unterhaltungsfernsehen der 1990er- und 2000er-Jahre. Einlass 18:00.",
+   "url": "https://www.friedrichsforum.de/veranstaltung/20261130-dokufilmreihe-wirklichkeiten-was-haben-wir-gelacht",
+   "source": "Friedrichsforum Bayreuth"
+  }
+ ]
 }
