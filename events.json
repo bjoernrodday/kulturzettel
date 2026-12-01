@@ -967,9 +967,13 @@
 {
 "name": "Kinderschutzbund Bayreuth (Benefizkonzerte)",
 "url": "https://www.kinderschutzbund-bayreuth.de/aktuelles/news/"
+},
+{
+"name": "Deutsches Schreibmaschinenmuseum Bayreuth",
+"url": "https://www.deutsches-schreibmaschinenmuseum.de/neuigkeiten.html"
 }
 ],
-"updated": "2026-11-30T01:00+01:00",
+"updated": "2026-12-01T01:05+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1289,30 +1293,6 @@
 "id": "4ccf9365f1"
 },
 {
-"subtitle": null,
-"end_date": "2026-11-30",
-"time": null,
-"organizer": "Künstlergruppe Art-Schmiede",
-"price": "Eintritt frei",
-"termine": null,
-"title": "Olga Rusu stellt in der Glenk-Passage aus",
-"date": "2026-11-09",
-"venue": "Glenk-Passage, Luitpoldplatz 4",
-"category": "Ausstellung",
-"tags": [
-"Malerei",
-"Künstlergruppe",
-"regional"
-],
-"description": "Die Malerin Olga Rusu, Mitglied der Bayreuther Künstlergruppe Art-Schmiede, zeigt im November eigene Werke in der Glenk-Passage.",
-"url": "https://region-bayreuth.de/veranstaltung/olga-rusu-stellt-im-november-glenk-passage-bayreuth-95444-egi31q",
-"sources": [
-"Art-Schmiede (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "f0c4c92418"
-},
-{
 "title": "Die »Schönsten Deutschen Bücher« 2026",
 "subtitle": "Ausstellung der Stiftung Buchkunst",
 "date": "2026-11-17",
@@ -1361,6 +1341,30 @@
 "id": "ceb33ba6ab"
 },
 {
+"title": "Drache, Schatz und Held – „Richard zieht ein“ im Neuen Rathaus",
+"subtitle": "Werke von Volker Wunderlich, Anna Hirt und Thomas Brix",
+"date": "2026-11-26",
+"end_date": "2027-04-30",
+"time": null,
+"venue": "Neues Rathaus – 2. Obergeschoss, Luitpoldplatz 13",
+"organizer": "Region Bayreuth (Projekt „RICHARD ZIEHT EIN – und Walhall wird lebendig“)",
+"category": "Ausstellung",
+"tags": [
+"Wagner",
+"Ring",
+"Gegenwartskunst"
+],
+"description": "Drei zeitgenössische Arbeiten greifen Motive aus Wagners Mythologie auf – Drache, Schatz und Held. Zu sehen bis April 2027, danach ziehen die Werke nach Wiesbaden weiter.",
+"price": null,
+"url": "https://www.bayreuth.de/drache-schatz-und-held-begegnen-sich-neuen-rathaus/",
+"termine": null,
+"sources": [
+"Stadt Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "35d7cd4cc0"
+},
+{
 "title": "Johannes Schreiber – Leergut oder der Geist der Flasche",
 "subtitle": "128. Kabinettausstellung",
 "date": "2026-11-29",
@@ -1388,7 +1392,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-11-30",
+"date": "2026-12-01",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1411,13 +1415,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "3e2ee5dc47",
+"id": "ec1b8a2c5a",
 "termine": [
-{
-"date": "2026-11-30",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-01",
 "time": "10:30",
@@ -1596,303 +1595,6 @@
 ]
 },
 {
-"title": "Escape Room Werkstatt",
-"subtitle": null,
-"date": "2026-11-30",
-"end_date": null,
-"time": "15:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Games",
-"tags": [
-"Escape Room",
-"Rätsel",
-"Spieldesign",
-"Werkstatt"
-],
-"description": "Offene Werkstatt, in der gemeinsam Rätsel und Escape-Room-Elemente gebaut werden; montags und mittwochs von 15 bis 21 Uhr.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)",
-"wundersam anders e. V."
-],
-"house": "Weitere Orte",
-"id": "22bdc20c84"
-},
-{
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-11-30",
-"end_date": "2026-12-22",
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-11-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "306f8beb16"
-},
-{
-"title": "Wundersame Kreativzeit",
-"subtitle": "im Vereinskalender als „Kunst & Krümel“",
-"date": "2026-11-30",
-"end_date": null,
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Kinder",
-"offenes Angebot"
-],
-"description": "Offene Kreativzeit für alle, ausdrücklich auch Eltern mit Kindern: Zeichnen, Schreiben, Basteln und Handarbeit, wöchentlich montags und dienstags von 16 bis 18:30 Uhr.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "017980c059"
-},
-{
-"title": "Historische Führung durch das Friedrichsforum",
-"subtitle": "Das Friedrichsforum als Spiegel der Stadtgeschichte",
-"date": "2026-11-30",
-"end_date": "2026-12-13",
-"time": "16:00",
-"venue": "Friedrichsforum",
-"organizer": "Friedrichsforum",
-"category": "Führung",
-"tags": [
-"Hausführung",
-"Stadtgeschichte",
-"NS-Zeit",
-"Architektur"
-],
-"description": "Etwa einstündige Führung zur Baugeschichte des Hauses: von der Reithalle Markgraf Friedrichs III. über die Ludwig-Siebert-Halle der NS-Zeit und den Neubau als Stadthalle in den 1960er-Jahren bis zum heutigen Kulturhaus.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261213-historische-fuehrung",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "d63dd59c6c",
-"termine": [
-{
-"date": "2026-11-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "10:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Frankreich und Franken – Berührungspunkte vom Mittelalter bis ins 20. Jahrhundert",
-"subtitle": "Vortrag von Prof. Dr. Günter Dippold",
-"date": "2026-11-30",
-"end_date": null,
-"time": "18:30",
-"venue": "RW21 Volkshochschule – Seminarraum 3, Richard-Wagner-Straße 21",
-"organizer": "vhs Bayreuth / Deutsch-Französische Gesellschaft Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Geschichte",
-"Frankreich",
-"Städtepartnerschaft",
-"Annecy"
-],
-"description": "Der Bezirksheimatpfleger zeichnet in einem Mosaik die Beziehungen zwischen Frankreich und Franken über die Jahrhunderte nach.",
-"price": "7,50 €",
-"url": "https://www.vhs-bayreuth.de/service/kurssuche/kurs/Frankreich-und-Franken-Beruehrungspunkte-vom-Mittelalter-bis-ins-20-Jahrhunder/I6011",
-"sources": [
-"vhs Bayreuth"
-],
-"house": "RW21",
-"id": "09703d3135"
-},
-{
-"title": "Brettspielabend 2.0 im Haus des Spiels",
-"subtitle": null,
-"date": "2026-11-30",
-"end_date": "2027-01-25",
-"time": "19:00",
-"venue": "Haus des Spiels, Berneckerstraße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"offener Treff"
-],
-"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
-"price": "frei",
-"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
-"sources": [
-"wundersam anders e. V.",
-"Wundersam anders e.V. (Haus des Spiels)",
-"wundersam anders e.V."
-],
-"house": "Weitere Orte",
-"id": "9efe9735b5",
-"termine": [
-{
-"date": "2026-11-30",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-07",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-04",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-11",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-18",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-25",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Dokufilmreihe „Wirklichkeiten“: Was haben wir gelacht",
-"subtitle": null,
-"date": "2026-11-30",
-"end_date": null,
-"time": "19:00",
-"venue": "Friedrichsforum – Kleiner Saal",
-"organizer": "Friedrichsforum",
-"category": "Film",
-"tags": [
-"Dokumentarfilm",
-"Fernsehen",
-"Humor",
-"Sexismus",
-"Gleichberechtigung"
-],
-"description": "Fünf Frauen schildern Erfahrungen mit Sexismus und Humor im deutschen Fernsehen.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261130-dokufilmreihe-wirklichkeiten-was-haben-wir-gelacht",
-"sources": [
-"Friedrichsforum",
-"Friedrichsforum Bayreuth"
-],
-"house": "Friedrichsforum",
-"id": "edd6e03ac6"
-},
-{
-"title": "Markgraf Georg Wilhelm – zum 300. Todestag",
-"subtitle": "Vortrag von Verena Hamman",
-"date": "2026-11-30",
-"end_date": null,
-"time": "19:00",
-"venue": "Gemeindesaal der Ordenskirche St. Georgen",
-"organizer": "Frankenbund Gruppe Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Markgrafen",
-"Stadtgeschichte",
-"St. Georgen",
-"Landesgeschichte",
-"Frankenbund"
-],
-"description": "Verena Hamman erinnert an Markgraf Georg Wilhelm, den Gründer von St. Georgen, der vor 300 Jahren starb. Eintritt frei, Spenden erbeten.",
-"price": "frei (Spende)",
-"url": "https://frankenbundbayreuth.jimdofree.com/n%C3%A4chste-veranstaltungen/",
-"sources": [
-"Frankenbund Bayreuth",
-"Frankenbund e.V., Gruppe Bayreuth"
-],
-"house": "Kirchen",
-"id": "f72af60622"
-},
-{
 "title": "Kuratorenführung im Richard Wagner Museum",
 "subtitle": "dienstags 14 Uhr",
 "date": "2026-12-01",
@@ -1938,6 +1640,66 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Kunst & Krümel",
+"subtitle": null,
+"date": "2026-12-01",
+"end_date": "2026-12-22",
+"time": "16:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Kinder & Familie",
+"tags": [
+"Basteln",
+"Familie",
+"offenes Angebot"
+],
+"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
+"price": null,
+"url": "https://wundersam-anders.de/kalender/",
+"termine": [
+{
+"date": "2026-12-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-07",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "c02122d041"
 },
 {
 "subtitle": "GIB Lecture Series – Prof. Julia Steinberger (Universität Lausanne)",
@@ -2568,6 +2330,31 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Artist Talk: Luka Mukhavele und Richie Musambasi",
+"subtitle": null,
+"date": "2026-12-02",
+"end_date": null,
+"time": "18:00",
+"venue": "Universität Bayreuth – FZA (Forschungszentrum Afrika), Lounge 1. OG, Universitätsstraße 30",
+"organizer": "Exzellenzcluster Africa Multiple, Universität Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Künstlergespräch",
+"Afrika",
+"Musik",
+"Universität"
+],
+"description": "Die Musiker Luka Mukhavele und Richie Musambasi sprechen im Forschungszentrum Afrika über ihre künstlerische Arbeit.",
+"price": null,
+"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2026-12-02_Artist-Talk/index.html",
+"termine": null,
+"sources": [
+"Africa Multiple (Universität Bayreuth)"
+],
+"house": "Universität",
+"id": "9ef15c52e2"
 },
 {
 "title": "Bayreuther Stadtgespräche: Künstliche Intelligenz im Alltag",
@@ -4877,7 +4664,7 @@
 "end_date": null,
 "time": "20:00",
 "venue": "Evang.-Luth. Kreuzkirche, Dr.-Martin-Luther-Straße 18",
-"organizer": "okticket – Kreuzkirche",
+"organizer": "Bachsolisten-Ensemble-Bayreuth e.V.",
 "category": "Klassik",
 "tags": [
 "Bach",
@@ -4889,9 +4676,7 @@
 "price": "10–25 €",
 "url": "https://okticket.de/tickets-johann-sebastian-bach-das-weihnachtsoratorium-i-bayreuth-kreuzkirche-2026-12-05-e57449",
 "sources": [
-"okticket – Kreuzkirche",
-"okticket Kreuzkirche",
-"Bachsolisten-Ensemble-Bayreuth (okticket)"
+"Bachsolisten-Ensemble-Bayreuth e.V. (Ticketpartner okticket)"
 ],
 "house": "Kirchen",
 "id": "56b9a5531f"
@@ -5392,6 +5177,73 @@
 ]
 },
 {
+"title": "Brettspielabend 2.0 im Haus des Spiels",
+"subtitle": null,
+"date": "2026-12-07",
+"end_date": "2027-01-25",
+"time": "19:00",
+"venue": "Haus des Spiels, Berneckerstraße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"offener Treff"
+],
+"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
+"price": "frei",
+"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
+"sources": [
+"wundersam anders e. V.",
+"Wundersam anders e.V. (Haus des Spiels)",
+"wundersam anders e.V."
+],
+"house": "Weitere Orte",
+"id": "53312d9edc",
+"termine": [
+{
+"date": "2026-12-07",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-14",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-04",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Die legendäre Glashaus Jamsession",
 "subtitle": null,
 "date": "2026-12-07",
@@ -5737,6 +5589,41 @@
 "id": "e736c90fdc"
 },
 {
+"title": "Frauen reden über Frauen",
+"subtitle": "Vortragsreihe mit Dr. Irene Mildenberger",
+"date": "2026-12-09",
+"end_date": "2027-01-13",
+"time": "19:00",
+"venue": "Haus der Begegnung, Eubener Straße 7",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Bibel",
+"Frauen",
+"Vortrag"
+],
+"description": "Die Theologin Irene Mildenberger stellt Frauengestalten vor: im Dezember Witwen, im Januar die Königin von Saba. Eintritt frei, Spenden erwünscht.",
+"price": "Eintritt frei",
+"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
+"termine": [
+{
+"date": "2026-12-09",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "19:00",
+"hinweis": null
+}
+],
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Weitere Orte",
+"id": "9744e41f05"
+},
+{
 "title": "Weihnachtskonzert mit dem Chor Musica Vocalis",
 "subtitle": null,
 "date": "2026-12-09",
@@ -6030,6 +5917,30 @@
 "id": "b4589fb342"
 },
 {
+"title": "Schreibmaschinenkunst LIVE mit Keira Rathbone",
+"subtitle": "Zum Abschluss der Ausstellung „Die Meister-Tipper“",
+"date": "2026-12-11",
+"end_date": null,
+"time": "11:00",
+"venue": "RW21 Stadtbibliothek, Richard-Wagner-Straße 21",
+"organizer": "Deutsches Schreibmaschinenmuseum Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Schreibmaschine",
+"Live-Kunst",
+"Keira Rathbone"
+],
+"description": "Die britische Künstlerin Keira Rathbone tippt zwischen 11 und 17 Uhr in der Bibliothek Bilder mit der Schreibmaschine, die das Geschehen um sie herum festhalten. Die Aktion beschließt die Ausstellung „Die Meister-Tipper“ des Schreibmaschinenmuseums.",
+"price": null,
+"url": "https://www.deutsches-schreibmaschinenmuseum.de/neuigkeit-anzeigen/schreibmaschinenkunst-live-zum-abschluss-der-ausstellung-die-meister-tipper.html",
+"termine": null,
+"sources": [
+"Deutsches Schreibmaschinenmuseum"
+],
+"house": "RW21",
+"id": "e19ff69915"
+},
+{
 "title": "Mobile Kinderkerzenwerkstatt",
 "subtitle": null,
 "date": "2026-12-11",
@@ -6269,6 +6180,42 @@
 "id": "24cb183849"
 },
 {
+"title": "Schreibmaschinenkunst LIVE und Museumsführung",
+"subtitle": "Porträts mit Keira Rathbone zum Abschluss der Ausstellung „Die Meister-Tipper“",
+"date": "2026-12-12",
+"end_date": "2026-12-13",
+"time": "11:00",
+"venue": "Deutsches Schreibmaschinenmuseum, Oberthiergärtner Straße 36a",
+"organizer": "Deutsches Schreibmaschinenmuseum Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Schreibmaschine",
+"Porträt",
+"Museumsführung",
+"Keira Rathbone"
+],
+"description": "Keira Rathbone porträtiert Besucherinnen und Besucher an der Schreibmaschine und zeigt Drucke und Originale; das Museum ist an beiden Tagen von 11 bis 17 Uhr geöffnet. Führungen beginnen jeweils um 11:30 und 14:30 Uhr.",
+"price": null,
+"url": "https://www.deutsches-schreibmaschinenmuseum.de/neuigkeit-anzeigen/schreibmaschinenkunst-live-zum-abschluss-der-ausstellung-die-meister-tipper.html",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "11:00",
+"hinweis": null
+}
+],
+"sources": [
+"Deutsches Schreibmaschinenmuseum"
+],
+"house": "Weitere Orte",
+"id": "77b015d88b"
+},
+{
 "title": "Oberfränkische Nachwuchskonzerte",
 "subtitle": "Junge Musikerinnen und Musiker, Leitung Lisa Wellisch; 14.11. Jubiläumskonzert",
 "date": "2026-12-12",
@@ -6466,6 +6413,30 @@
 ],
 "house": "Clubs",
 "id": "2a0f424283"
+},
+{
+"title": "Historische Führung durch das Friedrichsforum",
+"subtitle": "Das Friedrichsforum als Spiegel der Stadtgeschichte",
+"date": "2026-12-13",
+"end_date": null,
+"time": "10:00",
+"venue": "Friedrichsforum",
+"organizer": "Friedrichsforum",
+"category": "Führung",
+"tags": [
+"Hausführung",
+"Stadtgeschichte",
+"NS-Zeit",
+"Architektur"
+],
+"description": "Etwa einstündige Führung zur Baugeschichte des Hauses: von der Reithalle Markgraf Friedrichs III. über die Ludwig-Siebert-Halle der NS-Zeit und den Neubau als Stadthalle in den 1960er-Jahren bis zum heutigen Kulturhaus.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20261213-historische-fuehrung",
+"sources": [
+"Friedrichsforum"
+],
+"house": "Friedrichsforum",
+"id": "3a6e857ed5"
 },
 {
 "title": "Strickkino: Drei Haselnüsse für Aschenbrödel",
@@ -6922,6 +6893,31 @@
 ],
 "house": "Weitere Orte",
 "id": "97eb662346"
+},
+{
+"title": "Gesprächskonzert: Richie Musambasi – Tambo",
+"subtitle": null,
+"date": "2026-12-17",
+"end_date": null,
+"time": "18:00",
+"venue": "Iwalewahaus, Wölfelstraße 2",
+"organizer": "Exzellenzcluster Africa Multiple, Universität Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Gesprächskonzert",
+"Afrika",
+"Musik",
+"Universität"
+],
+"description": "Lecture Concert des Musikers Richie Musambasi unter dem Titel „Tambo“ im Iwalewahaus, veranstaltet vom Exzellenzcluster Africa Multiple.",
+"price": null,
+"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2026-12-17_Concert/index.html",
+"termine": null,
+"sources": [
+"Africa Multiple (Universität Bayreuth)"
+],
+"house": "Iwalewahaus",
+"id": "42c5630993"
 },
 {
 "title": "Weihnachtskonzert des Robert-Eller-Chors",
@@ -7467,7 +7463,7 @@
 ],
 "description": "Weihnachtskonzert des oberfränkischen Gospelchors Joy in Belief im Reichshof.",
 "price": null,
-"url": "https://okticket.de/tickets-weihnachtskonzert-in-bayreuth-bayreuth-reichshof-2026-12-19-e60354",
+"url": "https://www.joyinbelief.de/termine",
 "termine": null,
 "sources": [
 "JOY IN BELIEF Gospelchoir"
@@ -9521,7 +9517,7 @@
 "end_date": null,
 "time": "20:00",
 "venue": "Aula des Markgräfin-Wilhelmine-Gymnasiums, Königsallee 17",
-"organizer": null,
+"organizer": "Bachsolisten-Ensemble-Bayreuth e.V.",
 "category": "Kabarett & Comedy",
 "tags": [
 "Kabarett",
@@ -9533,7 +9529,7 @@
 "url": "https://okticket.de/tickets-toni-lauerer-aelter-werden-die-andern-bayreuth-aula-des-markgraefin-wilhelmine-gymnasiums-2027-01-23-e60489",
 "termine": null,
 "sources": [
-"okticket (Ticketshop)"
+"Bachsolisten-Ensemble-Bayreuth e.V. (Ticketpartner okticket)"
 ],
 "house": "Weitere Orte",
 "id": "2de2fbf854"
@@ -10107,6 +10103,54 @@
 ],
 "house": "Das Zentrum",
 "id": "e7f7131925"
+},
+{
+"title": "Frankorigines: Mir welln doch bluß spilln…",
+"subtitle": null,
+"date": "2027-01-31",
+"end_date": null,
+"time": "18:00",
+"venue": "Gaststätte Becher – Bechersaal, St.-Nikolaus-Straße 25",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Coverband",
+"Rock & Pop",
+"handgemacht"
+],
+"description": "Vier Musiker aus Nordostoberfranken spielen Rock- und Popsongs vom Klassiker bis zum fast vergessenen Stück, frei interpretiert statt originalgetreu nachgespielt. Der Bechersaal ist nicht barrierefrei.",
+"price": null,
+"url": "https://www.motion-kommunikation.de/event/frankorigines-mir-welln-doch-bluss-spilln/",
+"termine": null,
+"sources": [
+"Motion Kommunikation"
+],
+"house": "Becher Bräu",
+"id": "339e3af7dc"
+},
+{
+"title": "Jüdisches Leben in Franken: Der lange Weg zur Emanzipation",
+"subtitle": null,
+"date": "2027-02-01",
+"end_date": null,
+"time": "18:30",
+"venue": "RW21 Volkshochschule – Seminarraum 3, Richard-Wagner-Straße 21",
+"organizer": "vhs Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Judentum",
+"Geschichte",
+"Franken"
+],
+"description": "Fortsetzung der vhs-Vortragsreihe zur jüdischen Geschichte in Franken, diesmal über den Weg zur rechtlichen Gleichstellung (Kursnummer I6021); Anmeldung über die vhs.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Juedisches-Leben-in-Franken-Der-lange-Weg-zur-Emanzipation/I6021",
+"termine": null,
+"sources": [
+"vhs Bayreuth"
+],
+"house": "RW21",
+"id": "4fc5f3837e"
 }
 ]
 }
