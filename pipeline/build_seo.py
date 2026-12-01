@@ -238,7 +238,7 @@ def main():
     index_src = open("index.html", encoding="utf-8").read()
     # Suchbegriff „Kultur Bayreuth“ (Björns Wunsch vom 01.12.2026) vorn in Titel, Beschreibung und sichtbarem Einleitungssatz
     intro_home = "Kultur in Bayreuth: Konzerte, Theater, Ausstellungen, Lesungen, Kino und mehr in den kommenden zwei Monaten. Täglich aktualisiert aus den Programmen der Bayreuther Kulturhäuser."
-    home_title = "Kultur in Bayreuth – Veranstaltungskalender | Kulturzettel"
+    home_title = "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel"
     site_ld = {"@type": "WebSite", "@id": SITE + "#website", "name": "Kulturzettel Bayreuth", "alternateName": "Kulturzettel",
                "url": SITE, "inLanguage": "de-DE",
                "description": "Kulturkalender für Bayreuth: Veranstaltungen der kommenden zwei Monate aus den Programmen der Bayreuther Kulturhäuser."}
