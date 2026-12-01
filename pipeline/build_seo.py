@@ -159,11 +159,11 @@ def ld_event(e):
     return ev
 
 
-def ld_block(evs, limit=None):
+def ld_block(evs, limit=None, extra=None):
     evs = sorted(evs, key=lambda e: (e["date"], e.get("time") or "99"))
     if limit:
         evs = evs[:limit]
-    graph = [ld_event(e) for e in evs]
+    graph = list(extra or []) + [ld_event(e) for e in evs]
     if not graph:
         return ""
     txt = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
@@ -236,8 +236,19 @@ def main():
     written = {}
 
     index_src = open("index.html", encoding="utf-8").read()
-    intro_home = "Kulturveranstaltungen in Bayreuth für die kommenden zwei Monate: Konzerte, Theater, Ausstellungen, Lesungen, Kino und mehr. Täglich aktualisiert aus den Programmen der Häuser."
-    home_title = "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen"
+    # Suchbegriff „Kultur Bayreuth“ (Björns Wunsch vom 01.12.2026) vorn in Titel, Beschreibung und sichtbarem Einleitungssatz
+    intro_home = "Kultur in Bayreuth: Konzerte, Theater, Ausstellungen, Lesungen, Kino und mehr in den kommenden zwei Monaten. Täglich aktualisiert aus den Programmen der Bayreuther Kulturhäuser."
+    home_title = "Kultur in Bayreuth – Veranstaltungskalender | Kulturzettel"
+    site_ld = {"@type": "WebSite", "@id": SITE + "#website", "name": "Kulturzettel Bayreuth", "alternateName": "Kulturzettel",
+               "url": SITE, "inLanguage": "de-DE",
+               "description": "Kulturkalender für Bayreuth: Veranstaltungen der kommenden zwei Monate aus den Programmen der Bayreuther Kulturhäuser."}
+    home_ld = {"@type": "CollectionPage", "@id": SITE + "#seite", "url": SITE, "name": home_title, "inLanguage": "de-DE",
+               "isPartOf": {"@id": SITE + "#website"},
+               "about": {"@type": "City", "name": "Bayreuth", "sameAs": "https://de.wikipedia.org/wiki/Bayreuth"}}
+    def crumbs(path, name):
+        return {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Kultur in Bayreuth", "item": SITE},
+            {"@type": "ListItem", "position": 2, "name": name, "item": SITE + path}]}
 
     # Unterseiten aus der Startseite ableiten
     sub = []  # (pfad, titel, beschreibung, überschrift, preset, events)
@@ -255,6 +266,7 @@ def main():
 
     os.makedirs("sparte", exist_ok=True); os.makedirs("ort", exist_ok=True)
     tmpl = index_src
+    heads = {}
     for path, title, desc, head, preset, evs, lead in sub:
         s = put(tmpl, "seo", seo_head(title, desc, path, base=True) +
                 "<script>window.KZ_PRESET=" + json.dumps(preset, ensure_ascii=False) + "</script>")
@@ -262,6 +274,7 @@ def main():
                 f'<p>{esc(lead)}</p>')
         s = put(s, "ld", "")
         written[path] = (s, evs)
+        heads[path] = head
 
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
@@ -283,13 +296,13 @@ def main():
         prog_ready = "document.querySelector('#prog .load')===null"
         # Startseite
         s = put(index_src, "seo", seo_head(home_title, intro_home, ""))
-        s = put(s, "pagehead", "<p>Kulturveranstaltungen in Bayreuth für die kommenden zwei Monate – auf Bühnen, in Sälen, Museen und Clubs. Täglich aktualisiert aus den veröffentlichten Programmen der Häuser.</p>")
+        s = put(s, "pagehead", "<p>Kultur in Bayreuth: Veranstaltungen der kommenden zwei Monate – auf Bühnen, in Sälen, Museen und Clubs. Täglich aktualisiert aus den veröffentlichten Programmen der Häuser.</p>")
         soon = [e for e in EVENTS if e["date"] <= (TODAY + dt.timedelta(days=14)).isoformat()]
-        out = render("index.html", s, prog_ready, ld_block(soon, limit=300))
+        out = render("index.html", s, prog_ready, ld_block(soon, limit=300, extra=[site_ld, home_ld]))
         save("index.html", out, changed, "")
         # Unterseiten
         for path, (src, evs) in written.items():
-            out = render(path, src, prog_ready, ld_block(evs))
+            out = render(path, src, prog_ready, ld_block(evs, extra=[crumbs(path, heads[path])]))
             save(path, out, changed, path)
         # alte Ortsseiten entfernen, die keine Termine mehr haben
         keep = {os.path.basename(x) for x in written if x.startswith("ort/")}
