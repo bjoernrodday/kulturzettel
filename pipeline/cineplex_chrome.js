@@ -4,9 +4,20 @@
 // Rückgabe: Anzahl Zeichen und Teile. Danach Teile mit window.__kp.slice(i*900,(i+1)*900) (höchstens 900 Zeichen je Abruf, sonst kürzt das Werkzeug die Ausgabe) abholen.
 // Weiterverarbeitung: python3 pipeline/kinopuffer.py <datei mit dem zusammengesetzten JSON>
 (() => {
-  const raw = (self.__next_f || []).filter(x => x[0] === 1).map(x => x[1]).join('');
-  const M = {};
-  raw.split('\n').forEach(l => { const m = l.match(/^([0-9a-f]+):(.*)$/); if (m) M[m[1]] = m[2]; });
+  // RSC-Daten: früher in self.__next_f, seit Ende Nov. 2026 nach dem Laden geleert -> dann aus den Inline-Skripten lesen
+  let parts = (self.__next_f || []).filter(x => x[0] === 1).map(x => x[1]);
+  if (!parts.length) parts = [...document.querySelectorAll('script:not([src])')].map(s => { const m = s.textContent.match(/^\s*self\.__next_f\.push\((\[[\s\S]*\])\)\s*;?\s*$/); if (!m) return null; try { return JSON.parse(m[1]); } catch (e) { return null; } }).filter(x => x && x[0] === 1).map(x => x[1]);
+  // Zeilen zerlegen: "id:JSON\n" oder Textzeilen "id:T<hexlänge in Bytes>,<text>" ohne Zeilenumbruch danach
+  const B = new TextEncoder().encode(parts.join('')), dec = new TextDecoder();
+  const M = {}; let p = 0;
+  while (p < B.length) {
+    let q = p; while (q < B.length && B[q] !== 58 && B[q] !== 10) q++;
+    if (q >= B.length) break;
+    if (B[q] === 10) { p = q + 1; continue; }
+    const id = dec.decode(B.slice(p, q)); p = q + 1;
+    if (B[p] === 84) { let c = p + 1; while (c < B.length && B[c] !== 44) c++; const n = parseInt(dec.decode(B.slice(p + 1, c)), 16); M[id] = JSON.stringify(dec.decode(B.slice(c + 1, c + 1 + n))); p = c + 1 + n; }
+    else { let e = p; while (e < B.length && B[e] !== 10) e++; M[id] = dec.decode(B.slice(p, e)); p = e + 1; }
+  }
   const cache = {};
   const R = (x, d) => {
     if (d > 40) return null;
