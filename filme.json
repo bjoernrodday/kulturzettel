@@ -1,36 +1,35 @@
 {
- "date": "2026-12-01",
- "updated": "2026-12-01T01:05:08+01:00",
+ "date": "2026-12-02",
+ "updated": "2026-12-02T01:03:02+01:00",
  "films": [
   {
-   "title": "European Outdoor Film Tour 26/27",
-   "venue": "Das Zentrum – Europasaal",
-   "runtime": 120,
-   "fsk": 0,
+   "title": "Kino Jenseits: Trickfilmpionierinnen",
+   "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+   "runtime": null,
+   "fsk": null,
    "genres": [
-    "Dokumentarfilm"
+    "Animation"
    ],
    "genres_raw": [
-    "Outdoor",
-    "Dokumentarfilm",
-    "Abenteuer"
+    "Kurzfilmprogramm",
+    "Animation"
    ],
    "badges": [
-    "Filmtour"
+    "Eintritt frei"
    ],
    "week": null,
    "shows": [
     {
-     "time": "19:30",
-     "room": "Europasaal",
+     "time": "20:00",
+     "room": null,
      "site": null,
      "flags": []
     }
    ],
    "more": false,
-   "note": "Kurzfilme über Klettern, Highline, Kajak und Freeride, zusammen etwa 120 Minuten; mit Pause und Moderation rund 2,5 bis 3 Stunden, Einlass 19:00.",
-   "url": "https://de.eoft.eu/de/tickets/european-outdoor-film-tour-2026-das-zentrum-2026-12-01-19-30",
-   "source": "European Outdoor Film Tour (E.O.F.T.)"
+   "note": "Moderation Lorenz Goger; Filmtitel werden vorab nicht genannt; Spende erbeten.",
+   "url": "https://www.neuneinhalb.org/veranstaltungen/kino-jenseits-trickfilmpionierinnen/edate/2026-12-02",
+   "source": "Neuneinhalb / Kino Jenseits"
   }
  ]
 }

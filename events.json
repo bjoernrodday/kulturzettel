@@ -971,9 +971,17 @@
 {
 "name": "Deutsches Schreibmaschinenmuseum Bayreuth",
 "url": "https://www.deutsches-schreibmaschinenmuseum.de/neuigkeiten.html"
+},
+{
+"name": "Kath. Pfarrei Heilig Kreuz Bayreuth – Veranstaltungen",
+"url": "https://heiligkreuz-bayreuth.de/aktuelles/veranstaltungen-und-termine"
+},
+{
+"name": "Sängerkreis Bayreuth – Termine",
+"url": "https://saengerkreis-bayreuth.com/termine/"
 }
 ],
-"updated": "2026-12-01T01:05+01:00",
+"updated": "2026-12-02T01:02+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -997,31 +1005,6 @@
 ],
 "house": "Urwelt-Museum",
 "id": "53c6237526"
-},
-{
-"title": "Vladimir Kiseljov: Die Mysterien – Richard Wagner in Bildern",
-"subtitle": null,
-"date": "2026-08-01",
-"end_date": "2026-12-31",
-"time": "11:00",
-"venue": "Jean Paul Art Space, Friedrichstraße 5",
-"organizer": "Jean-Paul-Kulturverein Bayreuth",
-"category": "Ausstellung",
-"tags": [
-"Malerei",
-"Richard Wagner",
-"Eintritt frei"
-],
-"description": "Der Künstler Vladimir Kiseljov zeigt Bilder zu Motiven aus Richard Wagners Werken. Die Ausstellung ist täglich ab 11 Uhr geöffnet.",
-"price": "Eintritt frei",
-"url": "https://www.bayreuth-news.de/veranstaltungen/ausstellungen/vladimir-kiseljov-die-mysterien-richard-wagner-in-bildern-26072708014423",
-"termine": null,
-"sources": [
-"Hinweis: bayreuth-news",
-"Hinweis: bayreuth-news.de"
-],
-"house": "Weitere Orte",
-"id": "e4721e2d23"
 },
 {
 "title": "Festspielhaus-Führung",
@@ -1390,9 +1373,33 @@
 "id": "d65287fc13"
 },
 {
+"title": "Mensch ist Mensch – Ich zeige dir, wer ich wirklich bin",
+"subtitle": "Inklusives Fotoprojekt des BegegnungsCampus Immenreuth",
+"date": "2026-12-01",
+"end_date": "2027-01-28",
+"time": null,
+"venue": "RW21 Stadtbibliothek – Galerie (1. OG), Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek mit dem BegegnungsCampus Immenreuth",
+"category": "Ausstellung",
+"tags": [
+"Fotografie",
+"Porträt",
+"Inklusion"
+],
+"description": "Wanderausstellung mit Porträts von Menschen mit Beeinträchtigungen und Menschen mit Ausgrenzungserfahrungen, jeweils ergänzt um ihre persönliche Geschichte. Zu sehen zu den Öffnungszeiten der Bibliothek.",
+"price": null,
+"url": "https://region-bayreuth.de/veranstaltung/mensch-zeige-dir-bayreuth-95444-ouzx3q",
+"termine": null,
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "b4774085bb"
+},
+{
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-01",
+"date": "2026-12-02",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1415,13 +1422,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "ec1b8a2c5a",
+"id": "be488e197a",
 "termine": [
-{
-"date": "2026-12-01",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-02",
 "time": "10:30",
@@ -1593,546 +1595,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Kuratorenführung im Richard Wagner Museum",
-"subtitle": "dienstags 14 Uhr",
-"date": "2026-12-01",
-"end_date": "2026-12-22",
-"time": "14:00",
-"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
-"organizer": "Richard Wagner Museum",
-"category": "Führung",
-"tags": [
-"Wagner",
-"Kuratoren",
-"Museum",
-"Kurator",
-"dienstags"
-],
-"description": "Führung mit dem Kurator durch die drei Häuser des Museums, dienstags um 14 Uhr, Dauer etwa 90 Minuten; 5 bis 20 Personen, Anmeldung bis Sonntag 17 Uhr.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
-"sources": [
-"Richard Wagner Museum"
-],
-"house": "Richard Wagner Museum",
-"id": "a4409d6960",
-"termine": [
-{
-"date": "2026-12-01",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-08",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "14:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": "2026-12-22",
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-12-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "c02122d041"
-},
-{
-"subtitle": "GIB Lecture Series – Prof. Julia Steinberger (Universität Lausanne)",
-"end_date": null,
-"time": "16:00",
-"organizer": "Geographisches Institut der Universität Bayreuth",
-"price": null,
-"termine": null,
-"title": "Science, Advocacy and Activism: How Do We Navigate Where We Stand?",
-"date": "2026-12-01",
-"venue": "Universität Bayreuth – Gebäude GEO I, Hörsaal H6, Universitätsstraße 30",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Wissenschaft",
-"Klima",
-"Aktivismus",
-"englisch"
-],
-"description": "Vortrag im Geographischen Kolloquium über das Verhältnis von Forschung, Interessenvertretung und Aktivismus. Auch online (hybrid).",
-"url": "https://www.geographie.uni-bayreuth.de/pool/dokumente/sonstiges/kolloquien/Kolloquium-WS26_27/2026-27-Wintersemester-Geogr_-Kolloquium-A0-aktualisiert-_1_.pdf",
-"sources": [
-"Geographisches Institut der Universität Bayreuth"
-],
-"house": "Universität",
-"id": "3ceade701a"
-},
-{
-"title": "Pub&Go Spieleabend",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": "2026-12-15",
-"time": "17:00",
-"venue": "Pub&Go Bayreuth, Sophienstraße 4",
-"organizer": "Pub&Go Bayreuth",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"wöchentlich",
-"dienstags"
-],
-"description": "Jeden Dienstag 17 bis 22 Uhr offener Brettspielabend; zwei Getränke und Snackbuffet inklusive, max. 30 Plätze, Anmeldung nötig.",
-"price": null,
-"url": "https://www.pubandgo.de/spieleabend?standort=bayreuth",
-"sources": [
-"Pub&Go",
-"Pub&Go Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "d491058896",
-"termine": [
-{
-"date": "2026-12-01",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-08",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Posaunenchor St. Georgen",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "17:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Bläser",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Der Posaunenchor St. Georgen spielt adventliche Bläsermusik auf der Bühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/posaunenchor-st-georgen-bayreuth-95444-ykpl0c",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "d44b878be3"
-},
-{
-"title": "Wissenschaft gegen Faschismus",
-"subtitle": "Vortragsreihe der Fachschaft KuWi",
-"date": "2026-12-01",
-"end_date": "2027-01-26",
-"time": "18:15",
-"venue": "FZA – Forschungszentrum Afrika, Kongressraum, Universität Bayreuth",
-"organizer": "Fachschaft Kulturwissenschaften, Universität Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Wissenschaft",
-"Demokratie",
-"Vortragsreihe",
-"Universität",
-"Diskussion"
-],
-"description": "An sieben Dienstagabenden (18:15 Uhr, Kongressraum FZA) halten jeweils drei Forschende kurze Vorträge mit anschließender Diskussion; offen für alle. Zusatztermine: 9.11. Buchvorstellung „Deutsche Unrechtsgeschichte im 20. Jahrhundert“ (Raum noch offen), 12.11. Diskussion zu den Landtagswahlen im Nordosten, 18.11. Vortrag „Press F to fight fascism“ (14 Uhr, Medienwissenschaft, Nürnberger Str. 38, Haus 4).",
-"price": "frei",
-"url": "https://kuwi.uni-bayreuth.de/fachschaft-kuwi/de/wgf2026",
-"sources": [
-"Universität Bayreuth",
-"Fachschaft KuWi, Universität Bayreuth"
-],
-"house": "Universität",
-"id": "83316241ea",
-"termine": [
-{
-"date": "2026-12-01",
-"time": "18:15",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "18:15",
-"hinweis": null
-},
-{
-"date": "2027-01-12",
-"time": "18:15",
-"hinweis": null
-},
-{
-"date": "2027-01-26",
-"time": "18:15",
-"hinweis": null
-}
-]
-},
-{
-"title": "Intersectional Feminist Bookclub",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "18:15",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Literatur",
-"tags": [
-"Lesekreis",
-"Feminismus",
-"englisch"
-],
-"description": "Lesekreis zu feministischer Literatur mit gemeinsamen Lese- und Diskussionsterminen am 6.10., 20.10. und 3.11., jeweils 18:15 Uhr.",
-"price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm/intersectional-feminist-bookclub-5-2-4-2-2-2-2-2-2-3-2-3-2-2",
-"sources": [
-"Glashaus",
-"Glashaus e.V."
-],
-"house": "Glashaus",
-"id": "1ed68f8e92"
-},
-{
-"title": "Lesung mit Wolfram Nagel: »Jonathans Verwandlung«",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "18:30",
-"venue": "EBW – Seminarraum im Hof, Richard-Wagner-Straße 24",
-"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Roman",
-"DDR"
-],
-"description": "Wolfram Nagel liest aus seinem Roman über einen Bauingenieur in der DDR, der Modell für eine Skulptur des „Neuen Menschen“ wird. Anschließend Gespräch über Alltag und Menschenbild in der DDR.",
-"price": null,
-"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/lesung-mit-wolfram-nagel-jonathans-verwandlung/",
-"termine": null,
-"sources": [
-"Evangelisches Bildungswerk Oberfranken-Mitte"
-],
-"house": "Weitere Orte",
-"id": "f006989388"
-},
-{
-"title": "Spieleabend: Neue Leute kennenlernen",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "19:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "Offline Connection",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Kartenspiele",
-"Spieleabend",
-"ab 18"
-],
-"description": "Offener Abend mit Brett- und Kartenspielen, bei dem man ohne Vorkenntnisse neue Leute kennenlernen kann; für Erwachsene ab 18.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/spieleabend-neue-leute-kennenlernen-bayreuth-95448-c7159x",
-"sources": [
-"Offline Connection (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "0038541f39"
-},
-{
-"title": "Jamsession im Zentrum",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "19:30",
-"venue": "Das Zentrum – Kleinkunstbühne",
-"organizer": "Städtische Musikschule Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Jamsession",
-"Musikschule",
-"Mitspielen"
-],
-"description": "Offene Jamsession der Städtischen Musikschule auf der Kleinkunstbühne im Zentrum.",
-"price": null,
-"url": "https://musikschule.bayreuth.de/veranstaltung/jamsession-im-zentrum-2026-1/",
-"sources": [
-"Städtische Musikschule Bayreuth"
-],
-"house": "Das Zentrum",
-"id": "f73ab3bf44"
-},
-{
-"title": "Zwischenbilanz des Volksbegehrens Artenvielfalt in Bayern",
-"subtitle": "Vortrag von Agnes Becker und Dr. Norbert Schäffer",
-"date": "2026-12-01",
-"end_date": null,
-"time": "19:30",
-"venue": "UIZ Lindenhof, Karolinenreuther Straße 58",
-"organizer": "LBV Kreisgruppe Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Artenschutz",
-"Volksbegehren",
-"Naturschutz"
-],
-"description": "Agnes Becker und Norbert Schäffer ziehen eine Zwischenbilanz zum bayerischen Volksbegehren Artenvielfalt und zu dessen Umsetzung.",
-"price": null,
-"url": "https://bayreuth.lbv.de/termine-1/veranstaltungen/",
-"sources": [
-"LBV Kreisgruppe Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "e922493ced"
-},
-{
-"title": "European Outdoor Film Tour 26/27",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": "2027-01-11",
-"time": "19:30",
-"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
-"organizer": "Moving Adventures Medien GmbH",
-"category": "Film",
-"tags": [
-"Outdoor",
-"Dokumentarfilm",
-"Abenteuer",
-"Abenteuerfilm"
-],
-"description": "Die Tour zeigt eine Auswahl aktueller Kurzfilme über Abenteuer und Sport in der Natur.",
-"price": "19,50–24 €",
-"url": "https://de.eoft.eu/de/tickets/bayreuth",
-"sources": [
-"E.O.F.T.",
-"European Outdoor Film Tour"
-],
-"house": "Das Zentrum",
-"id": "ca4ab02468",
-"termine": [
-{
-"date": "2026-12-01",
-"time": "19:30",
-"hinweis": null
-},
-{
-"date": "2027-01-11",
-"time": "19:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "The Best of Black Gospel",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "19:30",
-"venue": "Ev. Stadtkirche Bayreuth",
-"organizer": null,
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Gospel",
-"Advent"
-],
-"description": "Gospelsängerinnen und -sänger aus den USA in der Stadtkirche.",
-"price": null,
-"url": "https://bestofblackgospel.de/tour/",
-"sources": [
-"The Best of Black Gospel (Tourseite)"
-],
-"house": "Kirchen",
-"id": "2fa4471f57"
-},
-{
-"title": "CineArt: Heimsuchung – Eine Jahrhundertgeschichte",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": null,
-"time": "20:00",
-"venue": "Cineplex Bayreuth",
-"organizer": "Cineplex Bayreuth",
-"category": "Film",
-"tags": [
-"CineArt",
-"Arthouse",
-"Drama"
-],
-"description": "Spielfilm in der Arthouse-Reihe CineArt. Vorstellungen laut Kinoprogramm: Do 26.11. 17:30, So 29.11. 10:45, Di 01.12. 20:00.",
-"price": null,
-"url": "https://www.cineplex.de/bayreuth/programm",
-"sources": [
-"Cineplex Bayreuth"
-],
-"house": "Kino",
-"id": "ca6a633f7e"
-},
-{
-"title": "Best of Cinema: Liebe braucht keine Ferien",
-"subtitle": "Filmklassiker auf der großen Leinwand",
-"date": "2026-12-01",
-"end_date": null,
-"time": "20:00",
-"venue": "Cineplex Bayreuth",
-"organizer": "Cineplex Bayreuth",
-"category": "Film",
-"tags": [
-"Best of Cinema",
-"Weihnachtsfilm",
-"Filmklassiker",
-"Weihnachten",
-"Romantik"
-],
-"description": "Wiederaufführung der romantischen Komödie von 2006.",
-"price": null,
-"url": "https://www.cineplex.de/bayreuth/previews-und-events",
-"sources": [
-"Cineplex Bayreuth",
-"Cineplex Bayreuth – Reihen & Events"
-],
-"house": "Kino",
-"id": "2d39b2cb4b"
-},
-{
-"title": "UniKino der Fachschaft MPI",
-"subtitle": null,
-"date": "2026-12-01",
-"end_date": "2027-01-26",
-"time": null,
-"venue": "Universität Bayreuth – Hörsäle H17/H18",
-"organizer": "Fachschaft Mathematik/Physik/Informatik der Universität Bayreuth",
-"category": "Film",
-"tags": [
-"Kino",
-"Universität",
-"Filmabend"
-],
-"description": "Die Fachschaft MPI zeigt während der Vorlesungszeit dienstags Filme, in H17 im Original mit englischen Untertiteln, in H18 auf Deutsch; das Filmprogramm steht nur im Uni-Netz.",
-"price": "Eintritt frei",
-"url": "https://fsmpi.uni-bayreuth.de/unikino",
-"sources": [
-"Fachschaft MPI Universität Bayreuth"
-],
-"house": "Universität",
-"id": "0498fc1bde",
-"termine": [
-{
-"date": "2026-12-01",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2027-01-12",
-"time": null,
-"hinweis": null
-},
-{
-"date": "2027-01-26",
-"time": null,
-"hinweis": null
-}
-]
-},
-{
-"title": "Mensch ist Mensch – Ich zeige dir, wer ich wirklich bin",
-"subtitle": "Inklusives Fotoprojekt des BegegnungsCampus Immenreuth",
-"date": "2026-12-01",
-"end_date": "2027-01-28",
-"time": null,
-"venue": "RW21 Stadtbibliothek – Galerie (1. OG), Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek mit dem BegegnungsCampus Immenreuth",
-"category": "Ausstellung",
-"tags": [
-"Fotografie",
-"Porträt",
-"Inklusion"
-],
-"description": "Wanderausstellung mit Porträts von Menschen mit Beeinträchtigungen und Menschen mit Ausgrenzungserfahrungen, jeweils ergänzt um ihre persönliche Geschichte. Zu sehen zu den Öffnungszeiten der Bibliothek.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/mensch-zeige-dir-bayreuth-95444-ouzx3q",
-"termine": null,
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "b4774085bb"
 },
 {
 "title": "Chor „Frieden“ – Lebenswerk der Diakonie Bayreuth",
@@ -4073,6 +3535,31 @@
 "id": "686f504f1c"
 },
 {
+"title": "Marcel Benker – Live im Dorf",
+"subtitle": null,
+"date": "2026-12-05",
+"end_date": null,
+"time": "15:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße",
+"organizer": "Bayreuther Winterdorf",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Volksmusik",
+"Schlager",
+"Winterdorf"
+],
+"description": "Marcel Benker spielt am Nachmittag bis 19 Uhr handgemachte Volksmusik und bekannte Schlager auf der Live-Bühne des Winterdorfs.",
+"price": null,
+"url": "https://winterdorf-bayreuth.de/events/marcel-benker-3-846-577-838/",
+"termine": null,
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "4134191d4f"
+},
+{
 "title": "Hänsel & Gretel – Marionettentheater Operla auf der Gassenweihnacht",
 "subtitle": "Mobile Wanderbühne",
 "date": "2026-12-05",
@@ -4564,7 +4051,7 @@
 "title": "Tannöd – Ein Kriminalfall",
 "subtitle": "nach dem Roman von Andrea Maria Schenkel",
 "date": "2026-12-05",
-"end_date": "2027-01-30",
+"end_date": "2027-01-31",
 "time": "20:00",
 "venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
 "organizer": "Studiobühne Bayreuth",
@@ -4654,6 +4141,11 @@
 "date": "2027-01-30",
 "time": "20:00",
 "hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "17:00",
+"hinweis": "Letzte Vorstellung"
 }
 ]
 },
@@ -4775,6 +4267,30 @@
 ],
 "house": "Markgräfliches Opernhaus",
 "id": "c4ae0f53d3"
+},
+{
+"title": "Kinderführung: Zeitreise – Weihnachten und Nikolaus",
+"subtitle": null,
+"date": "2026-12-06",
+"end_date": null,
+"time": "14:00",
+"venue": "Historisches Museum Bayreuth, Kirchplatz 4",
+"organizer": "Historisches Museum Bayreuth",
+"category": "Kinder & Familie",
+"tags": [
+"Kinderführung",
+"Museum",
+"ab 5 Jahren"
+],
+"description": "Einstündige Museumsführung für Kinder ab fünf Jahren rund um Weihnachts- und Nikolausbräuche.",
+"price": "1–3 €",
+"url": "https://region-bayreuth.de/veranstaltung/kinderfuehrung-zeitreise-weihnachten-nikolaus-bayreuth-95444-p887da",
+"termine": null,
+"sources": [
+"Historisches Museum Bayreuth (nur Stadt, Land, Leben)"
+],
+"house": "Historisches Museum",
+"id": "f1135cfb8c"
 },
 {
 "title": "Museumsführung im Richard Wagner Museum",
@@ -5035,6 +4551,65 @@
 "id": "20aa312d47"
 },
 {
+"title": "Notte Italiana – Pino Barone live",
+"subtitle": null,
+"date": "2026-12-06",
+"end_date": null,
+"time": "18:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße",
+"organizer": "Bayreuther Winterdorf",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Italienisch",
+"Winterdorf"
+],
+"description": "Italienischer Abend im Winterdorf: Pino Barone singt und spielt von 18 bis 21 Uhr italienische Musik.",
+"price": null,
+"url": "https://winterdorf-bayreuth.de/events/pino-barone-664-415/",
+"termine": null,
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "13ea0f6bd5"
+},
+{
+"title": "Lichtspielhaus",
+"subtitle": "Filmabend im Glashaus",
+"date": "2026-12-06",
+"end_date": "2026-12-20",
+"time": "19:00",
+"venue": "Glashaus",
+"organizer": "Glashaus e.V.",
+"category": "Film",
+"tags": [
+"Kino",
+"Filmabend",
+"Publikumswahl"
+],
+"description": "Das Glashaus stellt drei Filme zu einem Thema vor, das Publikum wählt aus, welcher gezeigt wird; am 6.12. Filme aus Hongkong (meist Originalfassung mit englischen Untertiteln), am 20.12. Weihnachtsfilme. Einlass 18:30 Uhr, ab 18 Jahren, Glashaus-Mitgliedschaft nötig.",
+"price": "Eintritt frei (Mitgliedschaft 1 €/Monat oder 6 €/Jahr)",
+"url": "https://www.glashaus.org/programm/lichtspielhaus-260308-2-2-2-2-2-2-2",
+"termine": [
+{
+"date": "2026-12-06",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"hinweis": null
+}
+],
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "615e922336"
+},
+{
 "title": "Bob Chilcott: A Christmas Oratorio",
 "subtitle": "Stadtkantorei Bayreuth und Kantorei St. Bartholomäus Pegnitz",
 "date": "2026-12-06",
@@ -5140,6 +4715,61 @@
 ],
 "house": "Weitere Orte",
 "id": "16f74cc2a0"
+},
+{
+"title": "Kunst & Krümel",
+"subtitle": null,
+"date": "2026-12-07",
+"end_date": "2026-12-22",
+"time": "16:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Kinder & Familie",
+"tags": [
+"Basteln",
+"Familie",
+"offenes Angebot"
+],
+"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
+"price": null,
+"url": "https://wundersam-anders.de/kalender/",
+"termine": [
+{
+"date": "2026-12-07",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "bd6fe00ae7"
 },
 {
 "title": "Allgemeine Führung durch das Friedrichsforum",
@@ -5290,31 +4920,6 @@
 "id": "cc33ec6404"
 },
 {
-"title": "Nicht viele – aber bedeutende: Polnische Sänger bei den Bayreuther Festspielen",
-"subtitle": "Vortrag mit Musik- und Filmbeispielen",
-"date": "2026-12-07",
-"end_date": null,
-"time": "19:00",
-"venue": "RW21 Volkshochschule – Seminarraum 1, Richard-Wagner-Straße 21",
-"organizer": "vhs Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Festspiele",
-"Gesang",
-"Polen",
-"Wagner",
-"Oper"
-],
-"description": "Vortrag über polnische Sängerinnen und Sänger in der Festspielgeschichte.",
-"price": "frei",
-"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Nicht-viele-aber-bedeutende-Polnische-Saenger-bei-den-Bayreuther-Festspielen/I6012",
-"sources": [
-"vhs Bayreuth"
-],
-"house": "RW21",
-"id": "68345fa388"
-},
-{
 "title": "Kunstnische Dezember: Die lebendige Linie",
 "subtitle": "Gruppenausstellung der offenen Aktzeichenrunde",
 "date": "2026-12-07",
@@ -5362,6 +4967,48 @@
 "id": "37710aa3dc"
 },
 {
+"title": "Kuratorenführung im Richard Wagner Museum",
+"subtitle": "dienstags 14 Uhr",
+"date": "2026-12-08",
+"end_date": "2026-12-22",
+"time": "14:00",
+"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
+"organizer": "Richard Wagner Museum",
+"category": "Führung",
+"tags": [
+"Wagner",
+"Kuratoren",
+"Museum",
+"Kurator",
+"dienstags"
+],
+"description": "Führung mit dem Kurator durch die drei Häuser des Museums, dienstags um 14 Uhr, Dauer etwa 90 Minuten; 5 bis 20 Personen, Anmeldung bis Sonntag 17 Uhr.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
+"sources": [
+"Richard Wagner Museum"
+],
+"house": "Richard Wagner Museum",
+"id": "3922e22f6d",
+"termine": [
+{
+"date": "2026-12-08",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "14:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Advents- und Weihnachtslieder – Schulchor der Hilfe für das behinderte Kind Bayreuth",
 "subtitle": null,
 "date": "2026-12-08",
@@ -5384,6 +5031,43 @@
 ],
 "house": "Weitere Orte",
 "id": "e44b1af7cc"
+},
+{
+"title": "Pub&Go Spieleabend",
+"subtitle": null,
+"date": "2026-12-08",
+"end_date": "2026-12-15",
+"time": "17:00",
+"venue": "Pub&Go Bayreuth, Sophienstraße 4",
+"organizer": "Pub&Go Bayreuth",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"wöchentlich",
+"dienstags"
+],
+"description": "Jeden Dienstag 17 bis 22 Uhr offener Brettspielabend; zwei Getränke und Snackbuffet inklusive, max. 30 Plätze, Anmeldung nötig.",
+"price": null,
+"url": "https://www.pubandgo.de/spieleabend?standort=bayreuth",
+"sources": [
+"Pub&Go",
+"Pub&Go Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "7377144e70",
+"termine": [
+{
+"date": "2026-12-08",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "17:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Die Verwirrungen des Zöglings Törless – Öffentliche Probe",
@@ -5433,6 +5117,30 @@
 ],
 "house": "RW21",
 "id": "60e45b433d"
+},
+{
+"title": "Retrospektive: Das Dr. Elisabeth Selbert Jahr 2026",
+"subtitle": null,
+"date": "2026-12-08",
+"end_date": null,
+"time": "20:30",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Sübkültür",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Elisabeth Selbert",
+"Gleichberechtigung",
+"Rückblick"
+],
+"description": "Rückblick auf das Projektjahr zum 130. Geburtstag und 40. Todestag der Juristin Elisabeth Selbert, die den Gleichberechtigungsartikel im Grundgesetz mitprägte; mit Bilanz, Erkenntnissen und Diskussion. Einlass 20 Uhr.",
+"price": "2 € und Spenden",
+"url": "https://www.neuneinhalb.org/veranstaltungen/retrospektive-das-dr-elisabeth-selbert-jahr-2026/edate/2026-12-08",
+"termine": null,
+"sources": [
+"Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "5228649779"
 },
 {
 "title": "Erzählcafé: Weihnachtszeit",
@@ -5698,7 +5406,7 @@
 "title": "Labortheater",
 "subtitle": null,
 "date": "2026-12-09",
-"end_date": "2027-01-27",
+"end_date": "2026-12-23",
 "time": "19:30",
 "venue": "Haus des Spiels, Bernecker Straße 15",
 "organizer": "wundersam anders e.V.",
@@ -5708,7 +5416,7 @@
 "Mitmachen",
 "offen"
 ],
-"description": "Offene Theatergruppe mit Forumtheater nach Augusto Boal, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen etwa alle zwei Wochen mittwochs ab 19:30 Uhr.",
+"description": "Offene Theatergruppe mit Forumtheater, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen jeden zweiten Mittwoch ab 19:30 Uhr auf der Bühne im Haus des Spiels; vom 24.12. bis 10.01. ist Winterpause, Januartermine sind noch nicht veröffentlicht.",
 "price": "frei, Spenden willkommen",
 "url": "https://wundersam-anders.de/kalender/",
 "sources": [
@@ -5724,12 +5432,7 @@
 "hinweis": null
 },
 {
-"date": "2027-01-13",
-"time": "19:30",
-"hinweis": null
-},
-{
-"date": "2027-01-27",
+"date": "2026-12-23",
 "time": "19:30",
 "hinweis": null
 }
@@ -6085,6 +5788,30 @@
 "id": "801613a29a"
 },
 {
+"title": "Lesung und Diskussion mit Philipp Ruch",
+"subtitle": "„Der Rückfall“",
+"date": "2026-12-11",
+"end_date": null,
+"time": "19:30",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e. V.",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Demokratie",
+"Diskussion"
+],
+"description": "Philipp Ruch vom Zentrum für Politische Schönheit stellt sein Buch „Der Rückfall“ vor; anschließend Diskussion über Demokratie und Widerstand, moderiert von Prof. Bernd Müller-Jacquier. Einlass 19 Uhr; in Kooperation mit Buchhandlung im Kircheneck und Jugendforum Bayreuth.",
+"price": "VVK 18 €, erm. 15 €; Abendkasse 20 €, erm. 17 €",
+"url": "https://www.neuneinhalb.org/veranstaltungen/lesung-und-diskussion-mit-philipp-ruch/edate/2026-12-11",
+"termine": null,
+"sources": [
+"Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "3249a51f9c"
+},
+{
 "title": "Bundespolizeiorchester München",
 "subtitle": "Benefizkonzert zugunsten der DKMS",
 "date": "2026-12-11",
@@ -6147,6 +5874,11 @@
 "date": "2026-12-22",
 "time": "20:00",
 "hinweis": null
+},
+{
+"date": "2026-12-23",
+"time": "20:00",
+"hinweis": "Zusatzvorstellung"
 },
 {
 "date": "2026-12-28",
@@ -6462,6 +6194,30 @@
 "id": "4b6a70afb1"
 },
 {
+"title": "Tusche & Tinte: Winterzeichnerei",
+"subtitle": null,
+"date": "2026-12-13",
+"end_date": null,
+"time": "15:30",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e. V.",
+"category": "Kinder & Familie",
+"tags": [
+"Zeichnen",
+"Kreativtreff",
+"offen"
+],
+"description": "Letzter offener Kreativtreff des Jahres zum Zeichnen, Malen und Basteln bis 18:30 Uhr; eigenes Material bitte mitbringen.",
+"price": "Eintritt frei",
+"url": "https://www.neuneinhalb.org/veranstaltungen/tusche-tinte-winterzeichnerei/edate/2026-12-13",
+"termine": null,
+"sources": [
+"Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "6cccd40b54"
+},
+{
 "title": "Mitmach-Konzert „Singen Beyond Borders“",
 "subtitle": null,
 "date": "2026-12-13",
@@ -6595,7 +6351,7 @@
 "Bayern"
 ],
 "description": "Der niederbayerische Liedermacher Mathias Kellner verbindet Songs und Erzählungen über bayerische Eigenheiten und Alltagsmomente. Saal nicht barrierefrei.",
-"price": "27,10–30 € (ausverkauft)",
+"price": "ausverkauft",
 "url": "https://www.motion-kommunikation.de/event/mathias-kellner-schnappschuss/",
 "sources": [
 "motion kommunikation"
@@ -6708,6 +6464,49 @@
 ]
 },
 {
+"title": "Wissenschaft gegen Faschismus",
+"subtitle": "Vortragsreihe der Fachschaft KuWi",
+"date": "2026-12-15",
+"end_date": "2027-01-26",
+"time": "18:15",
+"venue": "FZA – Forschungszentrum Afrika, Kongressraum, Universität Bayreuth",
+"organizer": "Fachschaft Kulturwissenschaften, Universität Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Wissenschaft",
+"Demokratie",
+"Vortragsreihe",
+"Universität",
+"Diskussion"
+],
+"description": "An sieben Dienstagabenden (18:15 Uhr, Kongressraum FZA) halten jeweils drei Forschende kurze Vorträge mit anschließender Diskussion; offen für alle. Zusatztermine: 9.11. Buchvorstellung „Deutsche Unrechtsgeschichte im 20. Jahrhundert“ (Raum noch offen), 12.11. Diskussion zu den Landtagswahlen im Nordosten, 18.11. Vortrag „Press F to fight fascism“ (14 Uhr, Medienwissenschaft, Nürnberger Str. 38, Haus 4).",
+"price": "frei",
+"url": "https://kuwi.uni-bayreuth.de/fachschaft-kuwi/de/wgf2026",
+"sources": [
+"Universität Bayreuth",
+"Fachschaft KuWi, Universität Bayreuth"
+],
+"house": "Universität",
+"id": "6b35766cbb",
+"termine": [
+{
+"date": "2026-12-15",
+"time": "18:15",
+"hinweis": null
+},
+{
+"date": "2027-01-12",
+"time": "18:15",
+"hinweis": null
+},
+{
+"date": "2027-01-26",
+"time": "18:15",
+"hinweis": null
+}
+]
+},
+{
 "title": "True Crime live in Bayreuth – Philipp Möller",
 "subtitle": "mit Dr. Tino Grosche",
 "date": "2026-12-15",
@@ -6753,6 +6552,70 @@
 ],
 "house": "Kirchen",
 "id": "3611e469ad"
+},
+{
+"title": "Alles Gute, Herr Horváth!",
+"subtitle": "Lesung der Studiobühne zum 125. Geburtstag Ödön von Horváths",
+"date": "2026-12-15",
+"end_date": null,
+"time": "20:00",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Sübkültür",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Horváth",
+"Studiobühne"
+],
+"description": "Sechs Ensemblemitglieder der Studiobühne unter Leitung von Klaus Meile lesen aus Horváths „Sportmärchen“, dem Roman „Sechsunddreißig Stunden“ und dem Volksstück „Zur schönen Aussicht“. Einlass 19:30 Uhr.",
+"price": "2 € und Spenden",
+"url": "https://www.neuneinhalb.org/veranstaltungen/alles-gute-herr-horvath/edate/2026-12-15",
+"termine": null,
+"sources": [
+"Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "0f06f7e8ec"
+},
+{
+"title": "UniKino der Fachschaft MPI",
+"subtitle": null,
+"date": "2026-12-15",
+"end_date": "2027-01-26",
+"time": null,
+"venue": "Universität Bayreuth – Hörsäle H17/H18",
+"organizer": "Fachschaft Mathematik/Physik/Informatik der Universität Bayreuth",
+"category": "Film",
+"tags": [
+"Kino",
+"Universität",
+"Filmabend"
+],
+"description": "Die Fachschaft MPI zeigt während der Vorlesungszeit dienstags Filme, in H17 im Original mit englischen Untertiteln, in H18 auf Deutsch; das Filmprogramm steht nur im Uni-Netz.",
+"price": "Eintritt frei",
+"url": "https://fsmpi.uni-bayreuth.de/unikino",
+"sources": [
+"Fachschaft MPI Universität Bayreuth"
+],
+"house": "Universität",
+"id": "d60e50c59b",
+"termine": [
+{
+"date": "2026-12-15",
+"time": null,
+"hinweis": null
+},
+{
+"date": "2027-01-12",
+"time": null,
+"hinweis": null
+},
+{
+"date": "2027-01-26",
+"time": null,
+"hinweis": null
+}
+]
 },
 {
 "title": "Unichor Bayreuth",
@@ -6847,6 +6710,30 @@
 ],
 "house": "Weitere Orte",
 "id": "6d33500258"
+},
+{
+"title": "Thoughts to Page – Geschichtenabend",
+"subtitle": null,
+"date": "2026-12-16",
+"end_date": null,
+"time": "19:15",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e. V.",
+"category": "Literatur",
+"tags": [
+"Schreibkreis",
+"eigene Texte",
+"Vorlesen"
+],
+"description": "Offener Abend des Schreibkreises, bei dem Teilnehmende selbst verfasste Texte vorlesen und einander zuhören; ohne Bewertung, keine Anmeldung nötig. Einlass 19 Uhr.",
+"price": "Eintritt frei",
+"url": "https://www.neuneinhalb.org/veranstaltungen/thoughts-to-page-geschichtenabend/edate/2026-12-16",
+"termine": null,
+"sources": [
+"Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "243884a012"
 },
 {
 "title": "Weihnachtslieder – Auftritt der Mittelschule Bayreuth-Altstadt",
@@ -8733,6 +8620,31 @@
 "id": "5a671dbe4f"
 },
 {
+"title": "European Outdoor Film Tour 26/27",
+"subtitle": null,
+"date": "2027-01-11",
+"end_date": null,
+"time": "19:30",
+"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
+"organizer": "Moving Adventures Medien GmbH",
+"category": "Film",
+"tags": [
+"Outdoor",
+"Dokumentarfilm",
+"Abenteuer",
+"Abenteuerfilm"
+],
+"description": "Die Tour zeigt eine Auswahl aktueller Kurzfilme über Abenteuer und Sport in der Natur.",
+"price": "19,50–24 €",
+"url": "https://de.eoft.eu/de/tickets/bayreuth",
+"sources": [
+"E.O.F.T.",
+"European Outdoor Film Tour"
+],
+"house": "Das Zentrum",
+"id": "e9b77bad2e"
+},
+{
 "title": "Podiumsdiskussion: KI und Menschenrechte",
 "subtitle": null,
 "date": "2027-01-12",
@@ -8875,6 +8787,30 @@
 ],
 "house": "Das Zentrum",
 "id": "6919b9a5d1"
+},
+{
+"title": "The Music of Hans Zimmer & Others – A Celebration of Film Music",
+"subtitle": "Hollywood Philharmonic Orchestra",
+"date": "2027-01-13",
+"end_date": null,
+"time": null,
+"venue": "Oberfrankenhalle, Am Sportpark 3",
+"organizer": null,
+"category": "Klassik",
+"tags": [
+"Filmmusik",
+"Orchester",
+"Chor"
+],
+"description": "Konzertshow mit Orchester, Chor und Solisten mit Filmmusik von Hans Zimmer, u. a. aus „Der König der Löwen“, „Gladiator“, „Interstellar“ und „Fluch der Karibik“, dazu Licht und Projektionen. Ticketportale nennen 20:30 Uhr (teils als Einlass, teils als Beginn).",
+"price": null,
+"url": "https://songkick.com/es/concerts/43056267-music-of-hans-zimmer-at-oberfrankenhalle",
+"termine": null,
+"sources": [
+"Hinweis: songkick"
+],
+"house": "Oberfrankenhalle",
+"id": "15daa9f55b"
 },
 {
 "title": "Nachts im Museum",
@@ -10009,9 +9945,9 @@
 "Bayerisch",
 "Solo"
 ],
-"description": "Die bayerische Kabarettistin Monika Gruber gastiert an zwei Abenden mit ihrem Programm „Es huift ja nix“ in der Oberfrankenhalle.",
-"price": null,
-"url": "https://www.universal-music.de/monika-gruber/termine",
+"description": "Die bayerische Kabarettistin Monika Gruber gastiert an zwei Abenden mit ihrem Programm „Es huift ja nix“ in der Oberfrankenhalle; Einlass jeweils 18 Uhr. Beide Abende sind laut Künstlerseite ausverkauft.",
+"price": "ausverkauft",
+"url": "https://monika-gruber.de/tickets/",
 "termine": [
 {
 "date": "2027-01-29",
@@ -10025,6 +9961,7 @@
 }
 ],
 "sources": [
+"Monika Gruber (monika-gruber.de)",
 "Monika Gruber (Künstlerseite bei Universal Music)"
 ],
 "house": "Oberfrankenhalle",
@@ -10151,6 +10088,30 @@
 ],
 "house": "RW21",
 "id": "4fc5f3837e"
+},
+{
+"title": "Mensch oder Maschine: KI-generierte Texte erkennen",
+"subtitle": null,
+"date": "2027-02-02",
+"end_date": null,
+"time": "17:30",
+"venue": "RW21 Volkshochschule – Seminarraum 1, Richard-Wagner-Straße 21",
+"organizer": "Volkshochschule Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"KI",
+"Medienkompetenz",
+"Vortrag"
+],
+"description": "Vortrag der Volkshochschule darüber, woran sich mit künstlicher Intelligenz erzeugte Texte erkennen lassen. Anmeldung über die vhs.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Mensch-oder-Maschine-KI-generierte-Texte-erkennen/I6022",
+"termine": null,
+"sources": [
+"Volkshochschule Bayreuth"
+],
+"house": "RW21",
+"id": "b5994fdab7"
 }
 ]
 }

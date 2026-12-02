@@ -77,6 +77,7 @@ Direkte Abrufe von Adressen, die nur im Auftrag oder in sources.json stehen, wur
 
 - Weitere Filmquellen (seit 28.10.2026): SilberFILM Bayreuth (Seniorenkino im Cineplex) https://www.silberfilm.info/bayreuth/. Hinweis: Früh morgens zeigen die „HEUTE“-Zeilen beim Cineplex teils noch den Vortag – dann die Zeilen mit dem Präfix des heutigen Datums (z. B. „MI 28.10.“) nehmen.
 
+- Glashaus „Lichtspielhaus“ (seit 02.12.2026 bestätigt): Filmreihe etwa alle zwei Wochen sonntags 19:00, Publikum wählt aus drei Vorschlägen; Termine über https://www.glashaus.org/programm (und ?page=2).
 - Adressen Kino ist Programm (seit 24.11.2026): https://kino-ist-programm.de/programmkino/ und https://kino-ist-programm.de/sonderveranstaltungen/ (mit Schrägstrich; die .html-Adressen werden abgewiesen). Glashaus-Lichtspielhaus läuft unregelmäßig (https://www.glashaus.org/programm). Sommer-Kandidat: Planet Earth Filmfestival im Reichshof (erstmals Juli 2026).
 
 ## Datenqualität (seit 22.10.2026, nach Nutzertest)
