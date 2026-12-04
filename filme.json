@@ -1,1 +1,62 @@
-{"date":"2026-12-04","updated":"2026-12-04T01:00:00+01:00","films":[]}
+{
+ "date": "2026-12-05",
+ "updated": "2026-12-05T00:53:27+01:00",
+ "films": [
+  {
+   "title": "Heimsuchung – Eine Jahrhundertgeschichte",
+   "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+   "runtime": 118,
+   "fsk": 12,
+   "genres": [
+    "Drama"
+   ],
+   "genres_raw": [],
+   "badges": [
+    "Programmkino",
+    "mit Vorfilm"
+   ],
+   "week": null,
+   "shows": [
+    {
+     "time": "17:00",
+     "room": null,
+     "site": null,
+     "flags": []
+    }
+   ],
+   "more": false,
+   "note": "Regie Volker Schlöndorff, D 2026, nach dem Roman von Jenny Erpenbeck. Eintritt 7 €, Kinder 4 €; kein Vorverkauf, Reservierung per E-Mail. Weitere Vorstellung So 06.12. 18:30.",
+   "url": "https://kino-ist-programm.de/heimsuchung-eine-jahrhundertgeschichte/",
+   "source": "Kino ist Programm e. V."
+  },
+  {
+   "title": "Die Blutgräfin",
+   "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+   "runtime": 119,
+   "fsk": 12,
+   "genres": [
+    "Komödie"
+   ],
+   "genres_raw": [
+    "Vampirkomödie"
+   ],
+   "badges": [
+    "Programmkino",
+    "mit Vorfilm"
+   ],
+   "week": null,
+   "shows": [
+    {
+     "time": "20:00",
+     "room": null,
+     "site": null,
+     "flags": []
+    }
+   ],
+   "more": false,
+   "note": "Regie Ulrike Ottinger, A/D/L 2026. Eintritt 7 €, Kinder 4 €; kein Vorverkauf, Reservierung per E-Mail.",
+   "url": "https://kino-ist-programm.de/die-blutgraefin/",
+   "source": "Kino ist Programm e. V."
+  }
+ ]
+}
