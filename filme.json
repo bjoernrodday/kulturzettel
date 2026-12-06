@@ -1,80 +1,21 @@
 {
- "date": "2026-12-06",
- "updated": "2026-12-06T00:30:00+01:00",
+ "date": "2026-12-07",
+ "updated": "2026-12-07T00:49:00+01:00",
  "films": [
   {
-   "title": "Leica – Ein Jahrhundert in Bildern",
-   "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+   "title": "Zeppelin oben rechts",
+   "venue": "Friedrichsforum – Kleiner Saal",
    "runtime": 92,
-   "fsk": 12,
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "genres_raw": "Dokumentarfilm",
-   "badges": [
-    "OmU"
-   ],
-   "week": null,
-   "shows": [
-    {
-     "time": "16:00",
-     "room": null,
-     "site": null,
-     "flags": [
-      "OmU"
-     ]
-    }
-   ],
-   "more": false,
-   "note": "Programmkino-Wochenende von Kino ist Programm; Doku von Reiner Holzemer (D 2026). 7 €, Kinder 4 €, kein Vorverkauf, Reservierung per E-Mail.",
-   "url": "https://kino-ist-programm.de/leica-ein-jahrhundert-in-bildern/",
-   "source": "Kino ist Programm"
-  },
-  {
-   "title": "Heimsuchung – Eine Jahrhundertgeschichte",
-   "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-   "runtime": 118,
-   "fsk": 12,
-   "genres": [
-    "Drama"
-   ],
-   "genres_raw": [],
-   "badges": [],
-   "week": null,
-   "shows": [
-    {
-     "time": "18:30",
-     "room": null,
-     "site": null,
-     "flags": []
-    }
-   ],
-   "more": false,
-   "note": "Programmkino-Wochenende von Kino ist Programm; Regie Volker Schlöndorff (D 2026), nach dem Roman von Jenny Erpenbeck. 7 €, Kinder 4 €.",
-   "url": "https://kino-ist-programm.de/heimsuchung-eine-jahrhundertgeschichte/",
-   "source": "Kino ist Programm"
-  },
-  {
-   "title": "Lichtspielhaus – Film nach Publikumswahl",
-   "venue": "Glashaus",
-   "runtime": null,
    "fsk": null,
-   "genres": [],
-   "genres_raw": null,
-   "badges": [],
+   "genres": ["Dokumentarfilm"],
+   "genres_raw": "Dokumentarfilm",
+   "badges": ["Dokufilmreihe „Wirklichkeiten“"],
    "week": null,
-   "shows": [
-    {
-     "time": "19:00",
-     "room": null,
-     "site": null,
-     "flags": []
-    }
-   ],
+   "shows": [{"time": "19:00", "room": "Kleiner Saal", "site": null, "flags": []}],
    "more": false,
-   "note": "Drei Filme zu einem Thema werden vorgestellt, das Publikum wählt; laut Bestand diesmal Filme aus Hongkong (meist OV mit engl. UT). Einlass 18:30, Eintritt frei, Glashaus-Mitgliedschaft nötig, ab 18.",
-   "url": "https://www.glashaus.org/",
-   "source": "Glashaus e.V."
+   "note": "Dokufilmreihe „Wirklichkeiten“; Regie Olli Duerr (D 2024) über sieben Kunstschaffende des Atelier23 der Lebenshilfe Gießen. Regisseur zum Nachgespräch vor Ort. Einlass 18:00.",
+   "url": "https://www.friedrichsforum.de/veranstaltung/20261207-dokufilmreihe-wirklichkeiten-zeppelin-oben-rechts",
+   "source": "Friedrichsforum"
   }
  ]
 }
