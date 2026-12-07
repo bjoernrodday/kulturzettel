@@ -1007,9 +1007,13 @@
 {
 "name": "Stadtkirche Bayreuth – Veranstaltungen",
 "url": "https://www.stadtkirche-bayreuth.de/aktuelles/veranstaltungen/"
+},
+{
+"name": "Glashaus Startseite (aktuelle Terminliste)",
+"url": "https://www.glashaus.org/"
 }
 ],
-"updated": "2026-12-07T00:58+01:00",
+"updated": "2026-12-08T00:59+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1424,9 +1428,33 @@
 "id": "eeb81f9504"
 },
 {
+"title": "Ukrainische Weihnachten 2026",
+"subtitle": "Ausstellung „Die Kraft der Unbeugsamkeit“ mit Workshops",
+"date": "2026-12-05",
+"end_date": "2026-12-12",
+"time": null,
+"venue": "Jean Paul Artspace, Friedrichstraße 5",
+"organizer": "Deutsch-ukrainische Gesellschaft UA Bayreuth e. V. mit dem Jean Paul Kulturverein Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Ukraine",
+"Weihnachtsbräuche",
+"Workshops"
+],
+"description": "Eine Woche zu ukrainischen Weihnachtsbräuchen mit der Ausstellung „Die Kraft der Unbeugsamkeit“, Kreativ- und Tanzworkshops sowie Märchen und Weihnachtsgeschichten für Kinder; täglich geöffnet, Uhrzeiten nennt der Veranstalter nicht.",
+"price": null,
+"url": "https://jean-paul-kulturverein.de/portfolio-items/ukrainische-weihnacht-2026-im-artspace/",
+"termine": null,
+"sources": [
+"Jean Paul Kulturverein Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "c7500a5a3d"
+},
+{
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-07",
+"date": "2026-12-08",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1449,13 +1477,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "370a95157a",
+"id": "20d4628e72",
 "termine": [
-{
-"date": "2026-12-07",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-08",
 "time": "10:30",
@@ -1599,280 +1622,6 @@
 ]
 },
 {
-"title": "Theaterstück der Theater-AG der Städtischen Wirtschaftsschule",
-"subtitle": "Als der Nikolaus sein Gedächtnis verlor",
-"date": "2026-12-07",
-"end_date": null,
-"time": "14:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth (nur Stadt, Land, Leben)",
-"category": "Theater",
-"tags": [
-"Schultheater",
-"Christkindlesmarkt"
-],
-"description": "Kurzes Theaterstück „Als der Nikolaus sein Gedächtnis verlor“ der Theater-AG der Städtischen Wirtschaftsschule auf der Aktionsbühne des Christkindlesmarkts (ca. 30 Minuten).",
-"price": "frei",
-"url": "https://region-bayreuth.de/veranstaltung/theaterstueck-theater-ag-staedtischen-wirtschaftsschule-bayreuth-95444-os2750",
-"sources": [
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "16f74cc2a0"
-},
-{
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-12-07",
-"end_date": "2026-12-22",
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-12-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "bd6fe00ae7"
-},
-{
-"title": "Allgemeine Führung durch das Friedrichsforum",
-"subtitle": "Das Friedrichsforum erleben, entdecken und verstehen",
-"date": "2026-12-07",
-"end_date": "2027-01-25",
-"time": "17:00",
-"venue": "Friedrichsforum",
-"organizer": "Friedrichsforum",
-"category": "Führung",
-"tags": [
-"Hausführung",
-"Architektur",
-"Bühnentechnik"
-],
-"description": "Rund einstündiger Rundgang durch ausgewählte Bereiche des Hauses zu Geschichte, Architektur, Technik und heutiger Nutzung – vom Umbau der früheren Stadthalle zum Kultur- und Veranstaltungsort.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261207-allgemeine-fuehrung",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "0d0e273286",
-"termine": [
-{
-"date": "2026-12-07",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-25",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Nicht viele – aber bedeutende: Polnische Sänger bei den Bayreuther Festspielen",
-"subtitle": "vhs-Vortrag in Kooperation mit der Deutsch-Polnischen Gesellschaft",
-"date": "2026-12-07",
-"end_date": null,
-"time": "19:00",
-"venue": "RW21 Volkshochschule – Seminarraum 1, Richard-Wagner-Straße 21",
-"organizer": "vhs Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Bayreuther Festspiele",
-"Oper",
-"Polen"
-],
-"description": "Vortrag mit Musik- und Filmbeispielen über die wenigen, aber bekannten polnischen Solistinnen und Solisten, die bei den Bayreuther Festspielen auftraten. Kurs I6012; Anmeldung über die vhs, Restplätze vor Ort.",
-"price": null,
-"url": "https://www.vhs-bayreuth.de/vortraege",
-"termine": null,
-"sources": [
-"vhs Bayreuth"
-],
-"house": "RW21",
-"id": "68345fa388"
-},
-{
-"title": "Brettspielabend 2.0 im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-07",
-"end_date": "2027-01-25",
-"time": "19:00",
-"venue": "Haus des Spiels, Berneckerstraße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"offener Treff"
-],
-"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
-"price": "frei",
-"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
-"sources": [
-"wundersam anders e. V.",
-"Wundersam anders e.V. (Haus des Spiels)",
-"wundersam anders e.V."
-],
-"house": "Weitere Orte",
-"id": "53312d9edc",
-"termine": [
-{
-"date": "2026-12-07",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-04",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-11",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-18",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-25",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Die legendäre Glashaus Jamsession",
-"subtitle": null,
-"date": "2026-12-07",
-"end_date": null,
-"time": "19:00",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Jamsession",
-"Live-Musik",
-"offene Bühne"
-],
-"description": "Offene Session für Musikerinnen und Musiker aller Instrumente und Niveaus, Backline ist vorhanden; Termine am 2.11. und 7.12. Ab 18, Glashaus-Mitgliedschaft erforderlich.",
-"price": "Eintritt frei (Mitgliedschaft ab 1 €)",
-"url": "https://www.glashaus.org/programm/jamsession-260727-2-2-2",
-"sources": [
-"Glashaus"
-],
-"house": "Glashaus",
-"id": "dd54a18a9a"
-},
-{
-"title": "Dokufilmreihe „Wirklichkeiten“: Zeppelin oben rechts",
-"subtitle": null,
-"date": "2026-12-07",
-"end_date": null,
-"time": "19:00",
-"venue": "Friedrichsforum – Kleiner Saal",
-"organizer": "Friedrichsforum",
-"category": "Film",
-"tags": [
-"Dokumentarfilm",
-"Kunst",
-"Inklusion",
-"Filmgespräch"
-],
-"description": "Dokumentarfilm von Olli Duerr (D 2024) über sieben Kunstschaffende mit Beeinträchtigungen im Atelier23 der Lebenshilfe Gießen. Der Regisseur ist zum Nachgespräch vor Ort.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261207-dokufilmreihe-wirklichkeiten-zeppelin-oben-rechts",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "cc33ec6404"
-},
-{
-"title": "Kunstnische Dezember: Die lebendige Linie",
-"subtitle": "Gruppenausstellung der offenen Aktzeichenrunde",
-"date": "2026-12-07",
-"end_date": null,
-"time": "19:00",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e.V.",
-"category": "Ausstellung",
-"tags": [
-"Zeichnung",
-"Aktzeichnen",
-"Gruppenausstellung"
-],
-"description": "Die Zeichenrunde „Die lebendige Linie“, die sich seit zwei Jahren im Neuneinhalb trifft, zeigt Aktskizzen in verschiedenen Techniken und daraus entwickelte Studien. Einlass 19 Uhr, Beginn 19.30 Uhr.",
-"price": "Eintritt frei",
-"url": "https://www.neuneinhalb.org/veranstaltungen/kunstnische-dezember-die-lebendige-linie/edate/2026-12-07",
-"termine": null,
-"sources": [
-"Neuneinhalb e. V."
-],
-"house": "Neuneinhalb",
-"id": "0d2d1ee6be"
-},
-{
 "title": "Kuratorenführung im Richard Wagner Museum",
 "subtitle": "dienstags 14 Uhr",
 "date": "2026-12-08",
@@ -1937,6 +1686,56 @@
 ],
 "house": "Weitere Orte",
 "id": "e44b1af7cc"
+},
+{
+"title": "Kunst & Krümel",
+"subtitle": null,
+"date": "2026-12-08",
+"end_date": "2026-12-22",
+"time": "16:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Kinder & Familie",
+"tags": [
+"Basteln",
+"Familie",
+"offenes Angebot"
+],
+"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
+"price": null,
+"url": "https://wundersam-anders.de/kalender/",
+"termine": [
+{
+"date": "2026-12-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "a03ecaaae8"
 },
 {
 "title": "Pub&Go Spieleabend",
@@ -4349,6 +4148,68 @@
 "id": "45368409a6"
 },
 {
+"title": "Brettspielabend 2.0 im Haus des Spiels",
+"subtitle": null,
+"date": "2026-12-14",
+"end_date": "2027-01-25",
+"time": "19:00",
+"venue": "Haus des Spiels, Berneckerstraße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"offener Treff"
+],
+"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
+"price": "frei",
+"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
+"sources": [
+"wundersam anders e. V.",
+"Wundersam anders e.V. (Haus des Spiels)",
+"wundersam anders e.V."
+],
+"house": "Weitere Orte",
+"id": "475a5d9300",
+"termine": [
+{
+"date": "2026-12-14",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-04",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Lesung zu Weihnachten",
 "subtitle": "Leitung: Sylvia Raab",
 "date": "2026-12-14",
@@ -4819,6 +4680,31 @@
 ],
 "house": "Iwalewahaus",
 "id": "42c5630993"
+},
+{
+"title": "Frau Stemmler's wundersame Weihnachtswelt",
+"subtitle": "DIY-Ausstellung von Gabriele Stemmler",
+"date": "2026-12-17",
+"end_date": "2026-12-26",
+"time": "19:00",
+"venue": "Jean Paul Artspace, Friedrichstraße 5",
+"organizer": "Jean Paul Kulturverein Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Handarbeit",
+"Puppen",
+"Weihnachten",
+"Familie"
+],
+"description": "Gabriele Stemmler aus der Bayreuther Spielwarenhändler-Familie zeigt Puppen, Filz-, Strick- und Stickarbeiten aus rund 80 Jahren; zu den Stücken gibt es per QR-Code abrufbare Geschichten. Vernissage am 17.12. um 19 Uhr, danach 18.–23.12. und 26.12. täglich 14–18 Uhr, Mittwoch bis Freitag zusätzlich 18–22 Uhr.",
+"price": null,
+"url": "https://jean-paul-kulturverein.de/portfolio-items/die-wundersame-weihnachtswelt-im-jean-paul-artspace/",
+"termine": null,
+"sources": [
+"Jean Paul Kulturverein Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "8948594328"
 },
 {
 "title": "Weihnachtskonzert des Robert-Eller-Chors",
@@ -5567,28 +5453,28 @@
 "id": "5b5a13eea7"
 },
 {
-"title": "Årabrot",
-"subtitle": "Rite Of Dionysus Tour",
+"title": "Årabrot + A Secret Revealed",
+"subtitle": null,
 "date": "2026-12-19",
 "end_date": null,
-"time": "20:30",
+"time": "20:00",
 "venue": "Glashaus, Universitätsstraße 30",
-"organizer": null,
+"organizer": "Glashaus e.V.",
 "category": "Pop, Rock & Jazz",
 "tags": [
 "Noise-Rock",
-"Post-Punk",
+"Post-Metal",
 "Norwegen"
 ],
-"description": "Die norwegische Band Årabrot spielt im Glashaus das letzte Konzert ihrer Europatournee. Ihre Musik bewegt sich zwischen Noise-Rock, Post-Punk und experimentellen Klängen.",
-"price": null,
-"url": "https://www.bayreuth4u.de/event/arabrot/",
+"description": "Die norwegische Band Årabrot verbindet Noise-Rock, Post-Punk und experimentelle Klänge; als Support spielt die Würzburger Post-Metal-Band A Secret Revealed. Einlass 19:30 Uhr, Zutritt ab 18 Jahren.",
+"price": "9 € Vorverkauf, 11 € Abendkasse",
+"url": "https://www.glashaus.org/programm/arabrot-a-secret-revealed",
 "termine": null,
 "sources": [
-"Hinweis: bayreuth4U"
+"Glashaus e.V."
 ],
 "house": "Glashaus",
-"id": "8948784bf5"
+"id": "0a396a0a13"
 },
 {
 "title": "M.B.I.N.I.T. – One Last Time",
@@ -5751,7 +5637,7 @@
 "title": "Sonntag im Museum – Kunst macht Spaß",
 "subtitle": null,
 "date": "2026-12-20",
-"end_date": "2027-01-24",
+"end_date": "2027-02-07",
 "time": "16:00",
 "venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
 "organizer": "Kunstmuseum Bayreuth",
@@ -5761,7 +5647,7 @@
 "Malen",
 "Kunstvermittlung"
 ],
-"description": "Praktisches Gestalten im Museum unter Leitung von Ingrid Seidel, jeweils 16–19 Uhr am 6.12., 20.12., 10.1. und 24.1.; Anmeldung unter 0921/7645310.",
+"description": "Praktisches Gestalten im Museum unter Leitung von Ingrid Seidel, jeweils 16–19 Uhr; Anmeldung unter 0921/7645310.",
 "price": "15 € pro Termin zzgl. Material",
 "url": "https://www.kunstmuseum-bayreuth.de/fileadmin/2026/Ausstellungen/Trantenroth/10seiter_trantenroth_09_26.pdf",
 "sources": [
@@ -5782,6 +5668,11 @@
 },
 {
 "date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
 "time": "16:00",
 "hinweis": null
 }
@@ -5850,7 +5741,7 @@
 ],
 "description": "Das Glashaus stellt drei Filme zu einem Thema vor, das Publikum wählt aus, welcher gezeigt wird; am 6.12. Filme aus Hongkong (meist Originalfassung mit englischen Untertiteln), am 20.12. Weihnachtsfilme. Einlass 18:30 Uhr, ab 18 Jahren, Glashaus-Mitgliedschaft nötig.",
 "price": "Eintritt frei (Mitgliedschaft 1 €/Monat oder 6 €/Jahr)",
-"url": "https://www.glashaus.org/programm/lichtspielhaus-260308-2-2-2-2-2-2-2",
+"url": "https://www.glashaus.org/programm/lichtspielhaus-260308-2-2-2-2-2-2-2-2",
 "sources": [
 "Glashaus e.V."
 ],
@@ -5964,12 +5855,12 @@
 "Kurzfilmtag",
 "Tanz"
 ],
-"description": "Zum bundesweiten Kurzfilmtag am kürzesten Tag des Jahres läuft im Neuneinhalb ein Kurzfilmprogramm rund um das Thema Tanz. Details und Eintritt waren beim Veranstalter noch nicht veröffentlicht.",
-"price": null,
-"url": "https://www.bayreuth4u.de/event/kurzfilmtag/",
+"description": "Zum bundesweiten Kurzfilmtag am kürzesten Tag des Jahres zeigt Kino ist Programm acht internationale Kurzfilme über Körpersprache, Rhythmus und Bewegung, zusammengestellt von den Internationalen Kurzfilmtagen Oberhausen. Kein Vorverkauf, Reservierung per E-Mail möglich.",
+"price": "7 €, Kinder 4 €",
+"url": "https://kino-ist-programm.de/kurzfilmtag-am-21-dezember-tanz/",
 "termine": null,
 "sources": [
-"Hinweis: bayreuth4U"
+"Kino ist Programm"
 ],
 "house": "Neuneinhalb",
 "id": "24c6188d52"
@@ -6794,7 +6685,7 @@
 "title": "Zutritt verboten – ein Blick hinter die Kulissen",
 "subtitle": null,
 "date": "2027-01-06",
-"end_date": null,
+"end_date": "2027-02-07",
 "time": "09:30",
 "venue": "Markgräfliches Opernhaus, Opernstraße 14",
 "organizer": "Bayerische Schlösserverwaltung",
@@ -6805,14 +6696,26 @@
 "Bühnentechnik",
 "Hinter den Kulissen"
 ],
-"description": "Führung durch sonst verschlossene Bereiche des Opernhauses wie Kulissen, Haustechnik und Dachstuhl; Trittsicherheit nötig. Termine am 25. Oktober (9:30 Uhr), 22. November (14:30 Uhr) und 6. Dezember (10:30 Uhr), Anmeldung erforderlich.",
+"description": "Führung durch sonst verschlossene Bereiche des Opernhauses: Zuschauerraum und Bühne, dann Haustechnik von der Sprinkleranlage bis zur Löschanlage im Dachstuhl. Dauer etwa 60 Minuten, Trittsicherheit und feste Schuhe nötig, Treffpunkt vor dem Museumseingang (Redoutenhaus, Opernstr. 16), Anmeldung unter 0921 75969-22.",
 "price": "3 € zzgl. Eintritt",
 "url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=1&optArt=999999&optOrt=14&optMonat=10",
 "sources": [
 "Schlösserverwaltung Bayreuth"
 ],
 "house": "Markgräfliches Opernhaus",
-"id": "bf9fe96bd4"
+"id": "bf9fe96bd4",
+"termine": [
+{
+"date": "2027-01-06",
+"time": "09:30",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "09:30",
+"hinweis": null
+}
+]
 },
 {
 "title": "Der kleine Drache Kokosnuss reist um die Welt",
@@ -6867,7 +6770,7 @@
 "title": "Historischer Stadtrundgang",
 "subtitle": null,
 "date": "2027-01-09",
-"end_date": "2027-01-30",
+"end_date": "2027-02-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22",
 "organizer": "Bayreuth Marketing & Tourismus",
@@ -6906,6 +6809,11 @@
 "date": "2027-01-30",
 "time": "10:30",
 "hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "10:30",
+"hinweis": null
 }
 ]
 },
@@ -6913,7 +6821,7 @@
 "title": "Großes Theater! Willkommen im Markgräflichen Opernhaus",
 "subtitle": "Familienführung",
 "date": "2027-01-09",
-"end_date": null,
+"end_date": "2027-02-06",
 "time": "14:00",
 "venue": "Markgräfliches Opernhaus, Opernstraße 14",
 "organizer": "Bayerische Schlösserverwaltung",
@@ -6926,7 +6834,18 @@
 "description": "Führung für Kinder von 6 bis 12 Jahren mit Begleitperson, bei der auf der rekonstruierten Bühne Theatereffekte ausprobiert werden können. Dauer etwa 75 Minuten, Anmeldung erforderlich.",
 "price": "3 € pro Person zzgl. Eintritt für Erwachsene",
 "url": "https://www.bayreuth-wilhelmine.de/deutsch/kinder/termine/index.asp",
-"termine": null,
+"termine": [
+{
+"date": "2027-01-09",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "14:00",
+"hinweis": null
+}
+],
 "sources": [
 "Bayerische Schlösserverwaltung"
 ],
@@ -7816,6 +7735,30 @@
 "id": "8f0e4df3d4"
 },
 {
+"title": "New Year Lecture 2027",
+"subtitle": "Neujahrsvortrag des Exzellenzclusters Africa Multiple",
+"date": "2027-01-21",
+"end_date": null,
+"time": "18:00",
+"venue": "FZA – Forschungszentrum Afrika, Kongressraum, Universität Bayreuth",
+"organizer": "Exzellenzcluster Africa Multiple, Universität Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Wissenschaft",
+"Afrikaforschung",
+"Universität"
+],
+"description": "Jährlicher Neujahrsvortrag des Bayreuther Exzellenzclusters Africa Multiple im Kongressraum des Forschungszentrums Afrika; Redner und Thema stehen im Kalender des Clusters noch nicht.",
+"price": null,
+"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2027-01-21_New-Year-Lecture-2027/index.html",
+"termine": null,
+"sources": [
+"Africa Multiple Cluster of Excellence"
+],
+"house": "Universität",
+"id": "f7812942a3"
+},
+{
 "title": "Deutschland in Europa im 20. Jahrhundert",
 "subtitle": "Vortrag der vhs Bayreuth",
 "date": "2027-01-21",
@@ -7839,30 +7782,6 @@
 ],
 "house": "Weitere Orte",
 "id": "d089b23362"
-},
-{
-"title": "New Year Lecture 2027",
-"subtitle": "Neujahrsvortrag des Exzellenzclusters Africa Multiple",
-"date": "2027-01-21",
-"end_date": null,
-"time": null,
-"venue": "FZA – Forschungszentrum Afrika, Kongressraum, Universität Bayreuth",
-"organizer": "Exzellenzcluster Africa Multiple, Universität Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Wissenschaft",
-"Afrikaforschung",
-"Universität"
-],
-"description": "Jährlicher Neujahrsvortrag des Bayreuther Exzellenzclusters Africa Multiple; Uhrzeit, Redner und Thema stehen im Kalender des Clusters noch nicht.",
-"price": null,
-"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2027-01-21_New-Year-Lecture-2027/index.html",
-"termine": null,
-"sources": [
-"Africa Multiple Cluster of Excellence"
-],
-"house": "Universität",
-"id": "f7812942a3"
 },
 {
 "title": "BarriereFrei – A. D. Trantenroth inklusiv",
@@ -8059,6 +7978,30 @@
 "id": "0023b681c4"
 },
 {
+"title": "Mit dem Restaurator im Logenhaus unterwegs",
+"subtitle": "Themenführung mit Andree Tesch",
+"date": "2027-01-23",
+"end_date": null,
+"time": "11:15",
+"venue": "Markgräfliches Opernhaus, Opernstraße 14",
+"organizer": "Schloss- und Gartenverwaltung Bayreuth-Eremitage",
+"category": "Führung",
+"tags": [
+"Opernhaus",
+"Restaurierung",
+"UNESCO-Welterbe"
+],
+"description": "Restaurator Andree Tesch, der bei der Instandsetzung bis 2018 die Malereien rekonstruierte, führt durch das Logenhaus und berichtet über die Restaurierung. Trittsicherheit und feste Schuhe nötig, Anmeldung erforderlich (Tel. 0921 75969-22).",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
+"termine": null,
+"sources": [
+"Bayerische Schlösserverwaltung (Termin laut Stadt, Land, Leben; Folgeseiten der Führungsliste nicht abrufbar)"
+],
+"house": "Markgräfliches Opernhaus",
+"id": "cc02ec660b"
+},
+{
 "title": "Streben nach Ewigkeit – die Zeit im Alten Ägypten",
 "subtitle": "Vortrag der Volkshochschule",
 "date": "2027-01-23",
@@ -8074,7 +8017,7 @@
 ],
 "description": "Vortrag über die Vorstellungen von Zeit, Jenseits und Weltordnung im Alten Ägypten.",
 "price": null,
-"url": "https://www.vhs-bayreuth.de/vortraege",
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Streben-nach-Ewigkeit-die-Zeit-im-Alten-AEgypten/I6017#inhalt",
 "termine": null,
 "sources": [
 "vhs Bayreuth"
@@ -8274,6 +8217,29 @@
 ],
 "house": "RW21",
 "id": "c586964151"
+},
+{
+"title": "Allgemeine Führung durch das Friedrichsforum",
+"subtitle": "Das Friedrichsforum erleben, entdecken und verstehen",
+"date": "2027-01-25",
+"end_date": null,
+"time": "17:00",
+"venue": "Friedrichsforum",
+"organizer": "Friedrichsforum",
+"category": "Führung",
+"tags": [
+"Hausführung",
+"Architektur",
+"Bühnentechnik"
+],
+"description": "Rund einstündiger Rundgang durch ausgewählte Bereiche des Hauses zu Geschichte, Architektur, Technik und heutiger Nutzung – vom Umbau der früheren Stadthalle zum Kultur- und Veranstaltungsort.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20261207-allgemeine-fuehrung",
+"sources": [
+"Friedrichsforum"
+],
+"house": "Friedrichsforum",
+"id": "2988345583"
 },
 {
 "title": "Bridgerton – Musik bei Kerzenschein",
@@ -8967,7 +8933,7 @@
 },
 {
 "title": "Event",
-"subtitle": "Monolog von John Clancy – Premiere",
+"subtitle": "Monolog von John Clancy",
 "date": "2027-02-06",
 "end_date": null,
 "time": "20:00",
@@ -8976,8 +8942,8 @@
 "category": "Theater",
 "tags": [
 "Monolog",
-"Premiere",
-"Theater über Theater"
+"Theater über Theater",
+"Studiobühne"
 ],
 "description": "Oliver Hepp spielt in der Regie von Stefan Schneller John Clancys komischen Monolog über das Theater selbst, in dem das Publikum Teil des Abends wird. Dauer etwa 70 Minuten ohne Pause; weitere Vorstellungen im Februar.",
 "price": null,
@@ -8988,6 +8954,54 @@
 "house": "Studiobühne",
 "id": "88e78a9b67",
 "hinweis": "Premiere"
+},
+{
+"title": "Neue Arten! Entdeckt und beschrieben von Bayreuther Botanikern",
+"subtitle": "Führung im Ökologisch-Botanischen Garten",
+"date": "2027-02-07",
+"end_date": null,
+"time": "10:00",
+"venue": "Ökologisch-Botanischer Garten der Universität Bayreuth – Haupteingang",
+"organizer": "Ökologisch-Botanischer Garten der Universität Bayreuth",
+"category": "Führung",
+"tags": [
+"Botanik",
+"Wissenschaft",
+"Garten"
+],
+"description": "Die Führung stellt Pflanzenarten vor, die Bayreuther Botanikerinnen und Botaniker in den vergangenen Jahren neu beschrieben haben und von denen einige im Garten wachsen; dabei geht es auch darum, wie eine wissenschaftliche Artbeschreibung entsteht. Treffpunkt ist der Haupteingang, die Teilnahme ist kostenlos.",
+"price": "kostenlos",
+"url": "https://www.obg.uni-bayreuth.de/de/veranstaltungen/20270207-Fuehrung-Neue-Arten/index.html",
+"termine": null,
+"sources": [
+"Ökologisch-Botanischer Garten"
+],
+"house": "Botanischer Garten",
+"id": "2b1ee6ea24"
+},
+{
+"title": "Kinderführung: Zeitreise – Fasching",
+"subtitle": null,
+"date": "2027-02-07",
+"end_date": null,
+"time": "14:00",
+"venue": "Historisches Museum Bayreuth, Kirchplatz 4",
+"organizer": "Historisches Museum Bayreuth",
+"category": "Kinder & Familie",
+"tags": [
+"Kinderführung",
+"Museum",
+"Fasching"
+],
+"description": "Führung für Kinder über die Ursprünge der Faschingstradition und darüber, wie die fünfte Jahreszeit früher gefeiert wurde.",
+"price": "2–3 €",
+"url": "https://region-bayreuth.de/veranstaltung/kinderfuehrung-zeitreise-fasching-bayreuth-95444-quun90",
+"termine": null,
+"sources": [
+"Historisches Museum Bayreuth (nur Stadt, Land, Leben)"
+],
+"house": "Historisches Museum",
+"id": "b8ed911018"
 },
 {
 "title": "Der Räuber Hotzenplotz",

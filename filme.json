@@ -1,21 +1,5 @@
 {
- "date": "2026-12-07",
- "updated": "2026-12-07T00:49:00+01:00",
- "films": [
-  {
-   "title": "Zeppelin oben rechts",
-   "venue": "Friedrichsforum – Kleiner Saal",
-   "runtime": 92,
-   "fsk": null,
-   "genres": ["Dokumentarfilm"],
-   "genres_raw": "Dokumentarfilm",
-   "badges": ["Dokufilmreihe „Wirklichkeiten“"],
-   "week": null,
-   "shows": [{"time": "19:00", "room": "Kleiner Saal", "site": null, "flags": []}],
-   "more": false,
-   "note": "Dokufilmreihe „Wirklichkeiten“; Regie Olli Duerr (D 2024) über sieben Kunstschaffende des Atelier23 der Lebenshilfe Gießen. Regisseur zum Nachgespräch vor Ort. Einlass 18:00.",
-   "url": "https://www.friedrichsforum.de/veranstaltung/20261207-dokufilmreihe-wirklichkeiten-zeppelin-oben-rechts",
-   "source": "Friedrichsforum"
-  }
- ]
+ "date": "2026-12-08",
+ "updated": "2026-12-08T00:59+01:00",
+ "films": []
 }
