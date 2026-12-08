@@ -78,7 +78,7 @@
 },
 {
 "name": "Kunstverein Bayreuth",
-"url": "https://kunstverein-bayreuth.de/veranstaltungskalender-2026/"
+"url": "https://kunstverein-bayreuth.de/sample-page/veranstaltungskalender-2026/"
 },
 {
 "name": "Historisches Museum",
@@ -239,10 +239,6 @@
 {
 "name": "Stadtkirche Bayreuth – Veranstaltungen",
 "url": "https://www.stadtkirche-bayreuth.de/xml/xmlscript.php?pageID=1"
-},
-{
-"name": "Kunstverein Bayreuth – Kalender",
-"url": "https://kunstverein-bayreuth.de/sample-page/veranstaltungskalender-2026/"
 },
 {
 "name": "Liebesbier – Events",
@@ -677,10 +673,6 @@
 "url": "https://urwelt-museum.snsb.de/veranstaltungen/"
 },
 {
-"name": "Kunstverein Bayreuth",
-"url": "https://kunstverein-bayreuth.de/"
-},
-{
 "name": "Operla – Startseite (Wanderbühne)",
 "url": "https://www.operla.de/"
 },
@@ -1013,7 +1005,7 @@
 "url": "https://www.glashaus.org/"
 }
 ],
-"updated": "2026-12-08T00:59+01:00",
+"updated": "2026-12-09T00:51+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1454,7 +1446,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-08",
+"date": "2026-12-09",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1477,13 +1469,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "20d4628e72",
+"id": "411acac31d",
 "termine": [
-{
-"date": "2026-12-08",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-09",
 "time": "10:30",
@@ -1620,232 +1607,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Kuratorenführung im Richard Wagner Museum",
-"subtitle": "dienstags 14 Uhr",
-"date": "2026-12-08",
-"end_date": "2026-12-22",
-"time": "14:00",
-"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
-"organizer": "Richard Wagner Museum",
-"category": "Führung",
-"tags": [
-"Wagner",
-"Kuratoren",
-"Museum",
-"Kurator",
-"dienstags"
-],
-"description": "Führung mit dem Kurator durch die drei Häuser des Museums, dienstags um 14 Uhr, Dauer etwa 90 Minuten; 5 bis 20 Personen, Anmeldung bis Sonntag 17 Uhr.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
-"sources": [
-"Richard Wagner Museum"
-],
-"house": "Richard Wagner Museum",
-"id": "3922e22f6d",
-"termine": [
-{
-"date": "2026-12-08",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "14:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Advents- und Weihnachtslieder – Schulchor der Hilfe für das behinderte Kind Bayreuth",
-"subtitle": null,
-"date": "2026-12-08",
-"end_date": null,
-"time": "14:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Hilfe für das behinderte Kind Bayreuth gGmbH",
-"category": "Kinder & Familie",
-"tags": [
-"Schulchor",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Der Schulchor der HbK Bayreuth singt Advents- und Weihnachtslieder auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://www.bayreuth-news.de/veranstaltungen/konzerte/advents-und-weihnachtslieder-schulchor-der-hilfe-fuer-das-behinderte-kind-bayreuth-gmbh-26090906052837",
-"termine": null,
-"sources": [
-"Hinweis: bayreuth-news.de"
-],
-"house": "Weitere Orte",
-"id": "e44b1af7cc"
-},
-{
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-12-08",
-"end_date": "2026-12-22",
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-12-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "a03ecaaae8"
-},
-{
-"title": "Pub&Go Spieleabend",
-"subtitle": null,
-"date": "2026-12-08",
-"end_date": "2026-12-15",
-"time": "17:00",
-"venue": "Pub&Go Bayreuth, Sophienstraße 4",
-"organizer": "Pub&Go Bayreuth",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"wöchentlich",
-"dienstags"
-],
-"description": "Jeden Dienstag 17 bis 22 Uhr offener Brettspielabend; zwei Getränke und Snackbuffet inklusive, max. 30 Plätze, Anmeldung nötig.",
-"price": null,
-"url": "https://www.pubandgo.de/spieleabend?standort=bayreuth",
-"sources": [
-"Pub&Go",
-"Pub&Go Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "7377144e70",
-"termine": [
-{
-"date": "2026-12-08",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Die Verwirrungen des Zöglings Törless – Öffentliche Probe",
-"subtitle": null,
-"date": "2026-12-08",
-"end_date": null,
-"time": "19:00",
-"venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
-"organizer": "Studiobühne Bayreuth e.V.",
-"category": "Theater",
-"tags": [
-"Öffentliche Probe",
-"Musil",
-"Schauspiel"
-],
-"description": "Offene Probe zur Bühnenfassung nach Robert Musils Roman; Besucher können der Probenarbeit vor der Premiere zusehen.",
-"price": "Eintritt frei",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2164&collection_code=produktionen",
-"sources": [
-"Studiobühne Bayreuth"
-],
-"house": "Studiobühne",
-"id": "d9d397149c"
-},
-{
-"title": "Speyer, Worms, Mainz – SchUM-Städte am Rhein",
-"subtitle": "Vortrag von Beatrice Trost",
-"date": "2026-12-08",
-"end_date": null,
-"time": "19:30",
-"venue": "RW21 Volkshochschule – Seminarraum 3, Richard-Wagner-Straße 21",
-"organizer": "vhs Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Judentum",
-"Welterbe",
-"jüdische Geschichte",
-"Mittelalter",
-"Vortrag"
-],
-"description": "Vortrag über das jüdische Welterbe der SchUM-Städte.",
-"price": "7,50 €",
-"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Speyer-Worms-Mainz-SchUM--Staedte-am-Rhein/I6013",
-"sources": [
-"vhs Bayreuth",
-"Volkshochschule Bayreuth"
-],
-"house": "RW21",
-"id": "60e45b433d"
-},
-{
-"title": "Retrospektive: Das Dr. Elisabeth Selbert Jahr 2026",
-"subtitle": null,
-"date": "2026-12-08",
-"end_date": null,
-"time": "20:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Sübkültür",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Elisabeth Selbert",
-"Gleichberechtigung",
-"Rückblick"
-],
-"description": "Rückblick auf das Projektjahr zum 130. Geburtstag und 40. Todestag der Juristin Elisabeth Selbert, die den Gleichberechtigungsartikel im Grundgesetz mitprägte; mit Bilanz, Erkenntnissen und Diskussion. Einlass 20 Uhr.",
-"price": "2 € und Spenden",
-"url": "https://www.neuneinhalb.org/veranstaltungen/retrospektive-das-dr-elisabeth-selbert-jahr-2026/edate/2026-12-08",
-"termine": null,
-"sources": [
-"Neuneinhalb"
-],
-"house": "Neuneinhalb",
-"id": "5228649779"
 },
 {
 "title": "Erzählcafé: Weihnachtszeit",
@@ -2755,7 +2516,7 @@
 "title": "Bayreuther Katakomben – Führung",
 "subtitle": "Die Stadt unter der Stadt",
 "date": "2026-12-11",
-"end_date": "2027-01-23",
+"end_date": "2027-02-07",
 "time": "16:00",
 "venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
 "organizer": "Maisel & Friends",
@@ -2867,6 +2628,41 @@
 },
 {
 "date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
 "time": "16:00",
 "hinweis": null
 }
@@ -3506,9 +3302,9 @@
 },
 {
 "title": "Nachtwächterführung Innenstadt",
-"subtitle": "28.11., 5.12., 12.12., 19.12. jeweils um 18 Uhr",
+"subtitle": null,
 "date": "2026-12-12",
-"end_date": "2026-12-19",
+"end_date": "2027-02-06",
 "time": "18:00",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
 "organizer": "Bayreuth Marketing & Tourismus GmbH",
@@ -3519,7 +3315,7 @@
 "Innenstadt",
 "Abendrundgang"
 ],
-"description": "Abendlicher Rundgang mit dem Nachtwächter durch die Innenstadt; Termine 28.11., 5.12., 12.12. und 19.12. (je 18 Uhr). Tickets nur im Vorverkauf.",
+"description": "Abendlicher Rundgang mit dem Nachtwächter durch die Innenstadt, Treffpunkt Tourist-Information. Tickets nur im Vorverkauf.",
 "price": "12 € / erm. 6 €",
 "url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/nachtwaechter-fuehrung/",
 "sources": [
@@ -3535,6 +3331,16 @@
 },
 {
 "date": "2026-12-19",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
 "time": "18:00",
 "hinweis": null
 }
@@ -4125,6 +3931,51 @@
 "id": "464d570a83"
 },
 {
+"title": "Kunst & Krümel",
+"subtitle": null,
+"date": "2026-12-14",
+"end_date": "2026-12-22",
+"time": "16:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Kinder & Familie",
+"tags": [
+"Basteln",
+"Familie",
+"offenes Angebot"
+],
+"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
+"price": null,
+"url": "https://wundersam-anders.de/kalender/",
+"termine": [
+{
+"date": "2026-12-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "419b07f42c"
+},
+{
 "title": "Städtisches Blasorchester Bayreuth",
 "subtitle": null,
 "date": "2026-12-14",
@@ -4256,6 +4107,43 @@
 "id": "a5aa07ae53"
 },
 {
+"title": "Kuratorenführung im Richard Wagner Museum",
+"subtitle": "dienstags 14 Uhr",
+"date": "2026-12-15",
+"end_date": "2026-12-22",
+"time": "14:00",
+"venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
+"organizer": "Richard Wagner Museum",
+"category": "Führung",
+"tags": [
+"Wagner",
+"Kuratoren",
+"Museum",
+"Kurator",
+"dienstags"
+],
+"description": "Führung mit dem Kurator durch die drei Häuser des Museums, dienstags um 14 Uhr, Dauer etwa 90 Minuten; 5 bis 20 Personen, Anmeldung bis Sonntag 17 Uhr.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.wagnermuseum.de/informationen/veranstaltungen/",
+"sources": [
+"Richard Wagner Museum"
+],
+"house": "Richard Wagner Museum",
+"id": "89e178a08f",
+"termine": [
+{
+"date": "2026-12-15",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "14:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Bildbetrachtungen",
 "subtitle": "In der Ausstellung A. D. Trantenroth",
 "date": "2026-12-15",
@@ -4289,6 +4177,31 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Pub&Go Spieleabend",
+"subtitle": null,
+"date": "2026-12-15",
+"end_date": null,
+"time": "17:00",
+"venue": "Pub&Go Bayreuth, Sophienstraße 4",
+"organizer": "Pub&Go Bayreuth",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"wöchentlich",
+"dienstags"
+],
+"description": "Jeden Dienstag 17 bis 22 Uhr offener Brettspielabend; zwei Getränke und Snackbuffet inklusive, max. 30 Plätze, Anmeldung nötig.",
+"price": null,
+"url": "https://www.pubandgo.de/spieleabend?standort=bayreuth",
+"sources": [
+"Pub&Go",
+"Pub&Go Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "e97a225ec0"
 },
 {
 "title": "Intersectional feminist bookclub: main meeting",
@@ -4490,29 +4403,6 @@
 ],
 "house": "Weitere Orte",
 "id": "9f30643056"
-},
-{
-"title": "Chor der Alexander-von-Humboldt-Realschule",
-"subtitle": null,
-"date": "2026-12-16",
-"end_date": null,
-"time": "15:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Chor",
-"Weihnachtslieder",
-"Christkindlesmarkt"
-],
-"description": "Der Schulchor der Alexander-von-Humboldt-Realschule gestaltet ein weihnachtliches Programm auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/auftritt-chors-alexander-von-humboldt-realschule-bayreuth-95444-7bmtf1",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "9263b0080e"
 },
 {
 "title": "Advent und Weihnacht in literarischen Texten",
@@ -5991,7 +5881,7 @@
 "end_date": null,
 "time": "22:00",
 "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": null,
+"organizer": "Neuneinhalb e. V.",
 "category": "Club & Party",
 "tags": [
 "House",
@@ -6000,7 +5890,7 @@
 ],
 "description": "Klubnacht der Reihe Tongranulat am Abend vor Heiligabend, wenn viele zum Fest heimkehren: elektronische Musik zwischen House und Techno im Neuneinhalb. Line-up und Eintritt sind noch nicht bekannt.",
 "price": null,
-"url": "https://www.bayreuth4u.de/event/tongranulat-klubnacht-3/",
+"url": "https://www.neuneinhalb.org/veranstaltungen/tongranulat-klubnacht-2/edate/2026-12-23",
 "termine": null,
 "sources": [
 "Hinweis: bayreuth4U"
@@ -7441,8 +7331,8 @@
 "id": "95640ba757"
 },
 {
-"title": "Die Impro-Show!",
-"subtitle": "Mamaladnamala – Improvisationstheater",
+"title": "Mamaladnamala – Die Impro-Show",
+"subtitle": null,
 "date": "2027-01-15",
 "end_date": null,
 "time": "20:00",
@@ -7456,7 +7346,7 @@
 ],
 "description": "Improvisationstheater der Bayreuther Gruppe Mamaladnamala nach Vorgaben aus dem Publikum.",
 "price": "11,34 €",
-"url": "https://www.impro-bayreuth.de/termine/",
+"url": "https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show-5/",
 "sources": [
 "Das Zentrum (Ticketshop)",
 "Mamaladnamala (impro-bayreuth.de)",
@@ -7466,7 +7356,7 @@
 "Mamaladnamala – Improtheater Bayreuth"
 ],
 "house": "Das Zentrum",
-"id": "d8235edefd"
+"id": "57d761977a"
 },
 {
 "title": "aMuse: Into The Woods",
@@ -8314,6 +8204,30 @@
 "id": "c9e9f4dc7d"
 },
 {
+"title": "Camy Huot + Badtime",
+"subtitle": null,
+"date": "2027-01-26",
+"end_date": null,
+"time": null,
+"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
+"organizer": "wildwaxshows (Booking) / Schoko e. V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Konzert",
+"Dark Wave",
+"Synth-Punk"
+],
+"description": "Doppelkonzert im Jugendkulturzentrum Schokofabrik im Rahmen einer Europatournee: Camy Huot aus Frankreich und das in Antwerpen ansässige Duo Badtime mit düsterem, tanzbarem Synth-Punk.",
+"price": null,
+"url": "https://www.wildwaxshows.com/on-tour/",
+"termine": null,
+"sources": [
+"wildwaxshows"
+],
+"house": "Clubs",
+"id": "9fc2cc50af"
+},
+{
 "title": "Literatur im Gespräch: Lesen, lachen, weiterdenken",
 "subtitle": "Komische, kuriose und kluge Geschichten",
 "date": "2027-01-27",
@@ -8484,6 +8398,30 @@
 ],
 "house": "RW21",
 "id": "8da8b9261e"
+},
+{
+"title": "Death Party",
+"subtitle": null,
+"date": "2027-01-28",
+"end_date": null,
+"time": null,
+"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
+"organizer": "wildwaxshows (Booking) / Schoko e. V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Konzert",
+"Garage Punk",
+"USA"
+],
+"description": "Das Garage-Punk-Trio aus Austin (Texas) spielt auf seiner Europatournee in der Schokofabrik.",
+"price": null,
+"url": "https://www.wildwaxshows.com/on-tour/",
+"termine": null,
+"sources": [
+"wildwaxshows"
+],
+"house": "Clubs",
+"id": "a1a79a6dff"
 },
 {
 "title": "Öffentliche Führung mit Dr. Beatrice Trost",
@@ -8692,6 +8630,30 @@
 "id": "e7f7131925"
 },
 {
+"title": "Preisträgerkonzert 64. Wettbewerb „Jugend musiziert“",
+"subtitle": "Regionalwettbewerb Bayreuth-Kulmbach",
+"date": "2027-01-31",
+"end_date": null,
+"time": "17:00",
+"venue": "Richard-Wagner-Saal, Brandenburger Straße 15",
+"organizer": "Städtische Musikschule Bayreuth",
+"category": "Klassik",
+"tags": [
+"Jugend musiziert",
+"Nachwuchs",
+"Preisträger"
+],
+"description": "Abschlusskonzert des Regionalwettbewerbs Bayreuth-Kulmbach, bei dem ausgezeichnete junge Teilnehmerinnen und Teilnehmer des 64. Wettbewerbs „Jugend musiziert“ auftreten.",
+"price": null,
+"url": "https://musikschule.bayreuth.de/veranstaltung/preistraegerkonzert-63-wettbewerb-jugend-musiziert-27/",
+"termine": null,
+"sources": [
+"Städtische Musikschule Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "557dba6f52"
+},
+{
 "title": "Frankorigines: Mir welln doch bluß spilln…",
 "subtitle": null,
 "date": "2027-01-31",
@@ -8738,6 +8700,30 @@
 ],
 "house": "RW21",
 "id": "4fc5f3837e"
+},
+{
+"title": "Whippets",
+"subtitle": null,
+"date": "2027-02-01",
+"end_date": null,
+"time": null,
+"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
+"organizer": "wildwaxshows (Booking) / Schoko e. V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Konzert",
+"Post-Punk",
+"USA"
+],
+"description": "Die US-Band Whippets verbindet Post-Punk, Goth und Hardcore; Station ihrer Europatournee 2027 in der Schokofabrik.",
+"price": null,
+"url": "https://www.wildwaxshows.com/on-tour/",
+"termine": null,
+"sources": [
+"wildwaxshows"
+],
+"house": "Clubs",
+"id": "309ef13dc4"
 },
 {
 "title": "Mensch oder Maschine: KI-generierte Texte erkennen",
@@ -8885,6 +8871,30 @@
 "id": "d89ed866d4"
 },
 {
+"title": "Kinderfaschingsmitmachkonzert",
+"subtitle": "Die Fröhliche Kinderbühne – kommt gerne verkleidet!",
+"date": "2027-02-05",
+"end_date": null,
+"time": "16:00",
+"venue": "RW21 Stadtbibliothek – Black Box (UG), Richard-Wagner-Straße 21",
+"organizer": "Die Fröhliche Kinderbühne",
+"category": "Kinder & Familie",
+"tags": [
+"Fasching",
+"Mitmachkonzert",
+"Kindermusik"
+],
+"description": "Faschingskonzert zum Mitsingen und Mitmachen für Kinder mit der Fröhlichen Kinderbühne; Verkleidung ist erwünscht. Vorverkauf über die Stadtbibliothek.",
+"price": null,
+"url": "https://www.die-froehliche-kinderbuehne.de/termine-kindermusik.html",
+"termine": null,
+"sources": [
+"Die Fröhliche Kinderbühne"
+],
+"house": "RW21",
+"id": "caf6b978b3"
+},
+{
 "title": "Science Busters – Weltuntergang für Fortgeschrittene",
 "subtitle": null,
 "date": "2027-02-05",
@@ -9026,6 +9036,30 @@
 ],
 "house": "Das Zentrum",
 "id": "7ee1b4a835"
+},
+{
+"title": "Snake Wine",
+"subtitle": null,
+"date": "2027-02-08",
+"end_date": null,
+"time": null,
+"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
+"organizer": "wildwaxshows (Booking) / Schoko e. V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Konzert",
+"Garage Rock",
+"Punk"
+],
+"description": "Die US-Band Snake Wine spielt energiegeladenen Garage- und Proto-Punk mit Rock-'n'-Roll-Einschlag; Konzert im Rahmen ihrer Europatournee.",
+"price": null,
+"url": "https://www.wildwaxshows.com/on-tour/",
+"termine": null,
+"sources": [
+"wildwaxshows"
+],
+"house": "Clubs",
+"id": "433a79f16f"
 }
 ]
 }
