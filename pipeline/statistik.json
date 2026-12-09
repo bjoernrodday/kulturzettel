@@ -1,86 +1,62 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-08T15:41+01:00",
+ "abgerufen": "2026-12-09T18:00+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 3,
+ "heute_bis_abruf": 7,
  "gestern": {
-  "von": "2026-12-07",
-  "bis": "2026-12-07",
-  "besucher": 12,
+  "von": "2026-12-08",
+  "bis": "2026-12-08",
+  "besucher": 5,
   "seiten": [
-   {
-    "pfad": "/ort/kulturbuehne-reichshof.html",
-    "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 4
-   },
    {
     "pfad": "/",
     "titel": "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen",
     "besucher": 3
    },
    {
-    "pfad": "/ort/neuneinhalb.html",
-    "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/sparte/literatur.html",
+    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
-    "pfad": "/ort/rw21.html",
-    "titel": "RW21: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/impressum.html",
-    "titel": "Impressum – Kulturzettel Bayreuth",
-    "besucher": 1
-   },
-   {
-    "pfad": "/sparte/tanz.html",
-    "titel": "Tanz in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/kino.html",
-    "titel": "Kinozettel Bayreuth",
+    "pfad": "/ort/kulturbuehne-reichshof.html",
+    "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 5
-   },
-   {
-    "name": "(direkt)",
-    "besucher": 3
-   },
-   {
-    "name": "chatgpt.com",
     "besucher": 2
    },
    {
-    "name": "kulturzettel-bayreuth.de",
+    "name": "duckduckgo.com",
     "besucher": 1
    },
    {
-    "name": "kulturzettel-bayreuth.de/ort/neuneinhalb.html",
+    "name": "www.bing.com",
+    "besucher": 1
+   },
+   {
+    "name": "kulturtoepfe.de",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-01",
-  "bis": "2026-12-07",
-  "besucher": 83,
+  "von": "2026-12-02",
+  "bis": "2026-12-08",
+  "besucher": 77,
   "seiten": [
-   {
-    "pfad": "/",
-    "titel": "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen",
-    "besucher": 31
-   },
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 30
+    "besucher": 29
+   },
+   {
+    "pfad": "/",
+    "titel": "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen",
+    "besucher": 28
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -88,13 +64,18 @@
     "besucher": 3
    },
    {
-    "pfad": "/kino.html",
-    "titel": "Kinozettel Bayreuth",
-    "besucher": 3
+    "pfad": "/sparte/literatur.html",
+    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
+    "besucher": 2
    },
    {
     "pfad": "/sparte/klassik.html",
     "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
+    "besucher": 2
+   },
+   {
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 2
    },
    {
@@ -105,11 +86,6 @@
    {
     "pfad": "/ort/neuneinhalb.html",
     "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/sparte/literatur.html",
-    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
@@ -128,11 +104,6 @@
     "besucher": 1
    },
    {
-    "pfad": "/sparte/games.html",
-    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
     "pfad": "/impressum.html",
     "titel": "Impressum – Kulturzettel Bayreuth",
     "besucher": 1
@@ -143,30 +114,35 @@
     "besucher": 1
    },
    {
-    "pfad": "/ort/das-zentrum.html",
-    "titel": "Das Zentrum: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/ort/glashaus.html",
+    "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/sparte/tanz.html",
+    "titel": "Tanz in Bayreuth – Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 36
+    "besucher": 33
    },
    {
     "name": "(direkt)",
-    "besucher": 19
+    "besucher": 17
    },
    {
     "name": "chatgpt.com",
-    "besucher": 13
-   },
-   {
-    "name": "www.facebook.com",
-    "besucher": 3
+    "besucher": 12
    },
    {
     "name": "duckduckgo.com",
+    "besucher": 3
+   },
+   {
+    "name": "www.bing.com",
     "besucher": 2
    },
    {
@@ -182,24 +158,24 @@
     "besucher": 2
    },
    {
-    "name": "www.bing.com",
+    "name": "kulturzettel-bayreuth.de",
     "besucher": 1
    },
    {
-    "name": "kulturzettel-bayreuth.de",
+    "name": "kulturtoepfe.de",
     "besucher": 1
    }
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-11-10",
-  "bis": "2026-12-07",
-  "besucher": 347,
+  "von": "2026-11-11",
+  "bis": "2026-12-08",
+  "besucher": 333,
   "seiten": [
    {
     "pfad": "/",
     "titel": "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen",
-    "besucher": 134
+    "besucher": 130
    },
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
@@ -209,12 +185,12 @@
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 22
+    "besucher": 21
    },
    {
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
-    "besucher": 20
+    "besucher": 17
    },
    {
     "pfad": "/sparte/pop-rock-jazz.html",
@@ -222,13 +198,13 @@
     "besucher": 10
    },
    {
-    "pfad": "/ueber.html",
-    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
-    "besucher": 10
-   },
-   {
     "pfad": "/sparte/games.html",
     "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
+    "besucher": 8
+   },
+   {
+    "pfad": "/ueber.html",
+    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
     "besucher": 8
    },
    {
@@ -275,31 +251,31 @@
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 117
+    "besucher": 115
    },
    {
     "name": "chatgpt.com",
-    "besucher": 83
+    "besucher": 76
    },
    {
     "name": "(direkt)",
-    "besucher": 73
+    "besucher": 71
    },
    {
     "name": "kulturzettel-bayreuth.de",
-    "besucher": 22
+    "besucher": 20
    },
    {
     "name": "www.bing.com",
+    "besucher": 7
+   },
+   {
+    "name": "duckduckgo.com",
     "besucher": 6
    },
    {
     "name": "kulturtoepfe.de",
     "besucher": 6
-   },
-   {
-    "name": "duckduckgo.com",
-    "besucher": 5
    },
    {
     "name": "www.ecosia.org",
@@ -311,27 +287,27 @@
    },
    {
     "name": "kulturzettel-bayreuth.de/index.html",
-    "besucher": 5
+    "besucher": 4
    }
   ],
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 167
+    "besucher": 164
    },
    {
     "name": "Safari",
-    "besucher": 156
+    "besucher": 150
    },
    {
     "name": "Firefox",
-    "besucher": 27
+    "besucher": 26
    }
   ],
   "systeme": [
    {
     "name": "iOS",
-    "besucher": 139
+    "besucher": 137
    },
    {
     "name": "Android",
@@ -343,7 +319,7 @@
    },
    {
     "name": "macOS",
-    "besucher": 29
+    "besucher": 21
    },
    {
     "name": "Linux",
@@ -353,15 +329,15 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 247
+    "besucher": 245
    },
    {
     "name": "",
-    "besucher": 19
+    "besucher": 15
    },
    {
     "name": "",
-    "besucher": 69
+    "besucher": 65
    },
    {
     "name": "",
@@ -375,7 +351,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 329
+    "besucher": 319
    },
    {
     "name": "United States",
@@ -408,10 +384,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-09-09",
-   "besucher": 0
-  },
   {
    "tag": "2026-09-10",
    "besucher": 0
@@ -770,7 +742,11 @@
   },
   {
    "tag": "2026-12-08",
-   "besucher": 1
+   "besucher": 6
+  },
+  {
+   "tag": "2026-12-09",
+   "besucher": 0
   }
  ]
 }
