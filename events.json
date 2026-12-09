@@ -1005,7 +1005,7 @@
 "url": "https://www.glashaus.org/"
 }
 ],
-"updated": "2026-12-09T00:51+01:00",
+"updated": "2026-12-10T00:50+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
@@ -1446,7 +1446,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-09",
+"date": "2026-12-10",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1469,13 +1469,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "411acac31d",
+"id": "8096f95306",
 "termine": [
-{
-"date": "2026-12-09",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-10",
 "time": "10:30",
@@ -1607,549 +1602,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Erzählcafé: Weihnachtszeit",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2027-01-13",
-"time": "14:30",
-"venue": "RW21 Stadtbibliothek – Kreativwerkstatt (EG), Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Literatur",
-"tags": [
-"Erzählen",
-"Begegnung",
-"Bibliothek"
-],
-"description": "Offene Gesprächsrunde in der Stadtbibliothek, bei der Teilnehmende Erinnerungen und Geschichten austauschen.",
-"price": null,
-"url": "https://www.vhs-bayreuth.de/programm/kulturelle-bildung-und-alle-vortraege/kurs/Erzaehlcaf-Weihnachtszeit/I5212?Fsize=1#inhalt",
-"sources": [
-"vhs Bayreuth"
-],
-"house": "RW21",
-"id": "0c6e068a21",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "14:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Vorlesestunden für Kinder ab 4 Jahren",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2027-01-30",
-"time": "16:00",
-"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Kinder & Familie",
-"tags": [
-"Vorlesen",
-"Kinder ab 4",
-"Bibliothek"
-],
-"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
-"price": "frei",
-"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "efe94b3e1a",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2026-12-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "11:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Sprechen und Zuhören: Was bedeutet für mich Weihnachten?",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": null,
-"time": "17:00",
-"venue": "Historisches Museum Bayreuth, Kirchplatz 4",
-"organizer": "Historisches Museum Stadt Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Gesprächsrunde",
-"Weihnachten",
-"Dialog"
-],
-"description": "Gesprächsformat nach dem Modell von Mehr Demokratie e. V.: Die Teilnehmenden erzählen reihum, was Weihnachten für sie bedeutet, und hören einander zu.",
-"price": "frei",
-"url": "https://region-bayreuth.de/veranstaltung/sprechen-zuhoeren-bedeutet-weihnachten-bayreuth-95444-q6ysv9",
-"termine": null,
-"sources": [
-"Historisches Museum Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Historisches Museum",
-"id": "2b01544b35"
-},
-{
-"title": "Führung durch die Ausstellung „Beyond the Sweet and Obvious“",
-"subtitle": "African Feminisms Refracted",
-"date": "2026-12-09",
-"end_date": "2027-01-12",
-"time": "18:00",
-"venue": "Iwalewahaus, Wölfelstraße 2 (1. OG)",
-"organizer": "Iwalewahaus, Universität Bayreuth",
-"category": "Führung",
-"tags": [
-"Ausstellungsführung",
-"Afrikanischer Feminismus",
-"Gegenwartskunst"
-],
-"description": "Dreiviertelstündige Führung durch die von Natasha A. Kelly kuratierte Ausstellung über afrikanische Feminismen. Im Anschluss findet jeweils ein Gespräch im Foyer statt.",
-"price": null,
-"url": "https://www.iwalewahaus.uni-bayreuth.de/de/Events/2026-10-22-Beyond-the-Sweet-and-Obvious/PRINT-Inner-pages-A5_V3.pdf",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2027-01-12",
-"time": "18:00",
-"hinweis": null
-}
-],
-"sources": [
-"Iwalewahaus"
-],
-"house": "Iwalewahaus",
-"id": "4834ea7600"
-},
-{
-"title": "Die lebendige Linie: Aktzeichnen",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2026-12-18",
-"time": "18:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e.V.",
-"category": "Ausstellung",
-"tags": [
-"Zeichnen",
-"Aktmodell",
-"Mitmachen"
-],
-"description": "Freies Zeichnen nach Aktmodell mit wechselnden Kurz- und Langposen, ohne Anleitung, jeweils 18.30–20.30 Uhr. Material selbst mitbringen, Einlass nur bis 18.45 Uhr.",
-"price": "5 €",
-"url": "https://www.neuneinhalb.org/veranstaltungen/die-lebendige-linie-aktzeichnen-37/edate/2026-11-23",
-"sources": [
-"Neuneinhalb e. V."
-],
-"house": "Neuneinhalb",
-"id": "9539efcc6c",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "18:30",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "18:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Posaunenchor Eckersdorf",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": null,
-"time": "18:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Bläser",
-"Advent",
-"Christkindlesmarkt",
-"Blasmusik"
-],
-"description": "Der Posaunenchor Eckersdorf spielt adventliche Musik auf der Aktionsbühne am Stadtparkett.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/posaunenchor-eckersdorf-bayreuth-95444-5r6h8i",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)",
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "e736c90fdc"
-},
-{
-"title": "Blood Bowl im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2027-01-20",
-"time": "19:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Tabletop",
-"Fantasy-Football",
-"Spieleabend",
-"Spieltreff"
-],
-"description": "Offener Spielabend und Ligabetrieb für das Tabletop-Spiel Blood Bowl, jeden Mittwoch ab 19 Uhr; Neulinge willkommen.",
-"price": null,
-"url": "https://wundersam-anders.de/blood-bowl-mittwoch/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "5da0834b2f",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-16",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Frauen reden über Frauen",
-"subtitle": "Vortragsreihe mit Dr. Irene Mildenberger",
-"date": "2026-12-09",
-"end_date": "2027-01-13",
-"time": "19:00",
-"venue": "Haus der Begegnung, Eubener Straße 7",
-"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Bibel",
-"Frauen",
-"Vortrag"
-],
-"description": "Die Theologin Irene Mildenberger stellt Frauengestalten vor: im Dezember Witwen, im Januar die Königin von Saba. Eintritt frei, Spenden erwünscht.",
-"price": "Eintritt frei",
-"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Evangelisches Bildungswerk Oberfranken-Mitte"
-],
-"house": "Weitere Orte",
-"id": "9744e41f05"
-},
-{
-"title": "Weihnachtskonzert mit dem Chor Musica Vocalis",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": null,
-"time": "19:00",
-"venue": "Ev.-reformierte Kirche, Erlanger Straße 29",
-"organizer": "Konzertchor musica vocalis",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Weihnachten",
-"Kirchenkonzert"
-],
-"description": "Der Bayreuther Konzertchor Musica Vocalis singt ein etwa einstündiges Weihnachtskonzert in der reformierten Kirche.",
-"price": "Eintritt frei",
-"url": "https://reformiert-bayreuth.de/termin/weihnachtskonzert-musica-vocalis-2/",
-"termine": null,
-"sources": [
-"Evangelisch-reformierte Gemeinde Bayreuth"
-],
-"house": "Kirchen",
-"id": "eb4ec18f49"
-},
-{
-"title": "Not Here to Justify: Resourcing African Feminist & Queer Futures",
-"subtitle": "Podiumsgespräch",
-"date": "2026-12-09",
-"end_date": null,
-"time": "19:00",
-"venue": "Iwalewahaus, Wölfelstraße 2 – Foyer",
-"organizer": "Iwalewahaus, Universität Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Podium",
-"Feminismus",
-"Queer"
-],
-"description": "Podium mit Rutendo Madzikanda, Sue Nyamnjoh und Samah Khalaf Allah über Förderung und Zukunft afrikanischer feministischer und queerer Bewegungen; Moderation Serawit Debele, auch online.",
-"price": null,
-"url": "https://www.iwalewahaus.uni-bayreuth.de/de/Events/2026-10-22-Beyond-the-Sweet-and-Obvious/PRINT-Inner-pages-A5_V3.pdf",
-"termine": null,
-"sources": [
-"Iwalewahaus"
-],
-"house": "Iwalewahaus",
-"id": "fd0ed2b764"
-},
-{
-"title": "Perchta, Holle, Frigg – wer war sie wirklich?",
-"subtitle": "Märchenabend mit Fiona Ahlborn",
-"date": "2026-12-09",
-"end_date": null,
-"time": "19:00",
-"venue": "Gemeindebücherei der Friedenskirche, Friedenstraße 1",
-"organizer": "Fiona Ahlborn mit der Gemeindebücherei der Friedenskirche",
-"category": "Literatur",
-"tags": [
-"Märchen",
-"Erzählkunst",
-"Mythologie"
-],
-"description": "Erzählabend über die Gestalten Perchta, Frau Holle und Frigg in Märchen und Überlieferung.",
-"price": "7 €",
-"url": "https://ahlborn-erzaehlerin.de/veranstaltungen/",
-"sources": [
-"Fiona Ahlborn – Märchenerzählerin"
-],
-"house": "Kirchen",
-"id": "f86a8fa428"
-},
-{
-"title": "Labortheater",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2026-12-23",
-"time": "19:30",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Theater",
-"tags": [
-"Theatergruppe",
-"Mitmachen",
-"offen"
-],
-"description": "Offene Theatergruppe mit Forumtheater, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen jeden zweiten Mittwoch ab 19:30 Uhr auf der Bühne im Haus des Spiels; vom 24.12. bis 10.01. ist Winterpause, Januartermine sind noch nicht veröffentlicht.",
-"price": "frei, Spenden willkommen",
-"url": "https://wundersam-anders.de/kalender/",
-"sources": [
-"wundersam anders e.V.",
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "a0355f09db",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "19:30",
-"hinweis": null
-},
-{
-"date": "2026-12-23",
-"time": "19:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Tanzhaus im ZENTRUM",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": null,
-"time": "20:00",
-"venue": "DAS ZENTRUM – Seminarraum 6, Äußere Badstraße 7a",
-"organizer": "Tanzhaus im ZENTRUM (Leitung Dr. Wolfgang Richter)",
-"category": "Tanz",
-"tags": [
-"Folkloretanz",
-"Mitmachen",
-"international"
-],
-"description": "Offener Abend mit einfachen Kreis- und Gruppentänzen aus internationaler Folklore zu Originalmusik; ohne Partner und Vorkenntnisse. Mittwochs außerhalb der Schulferien, 20–22 Uhr.",
-"price": "3 € pro Abend (Semesterbeitrag 25 €)",
-"url": "https://www.richter-bayreuth.de/Tanzhaus-im-Zentrum/",
-"sources": [
-"Tanzhaus im ZENTRUM"
-],
-"house": "Das Zentrum",
-"id": "5a2a93bfc4"
-},
-{
-"title": "Alles Gute, Herr Horváth!",
-"subtitle": "Lesung zum 125. Geburtstag Ödön von Horváths",
-"date": "2026-12-09",
-"end_date": null,
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Theaterkeller, Röntgenstraße 2",
-"organizer": "Studiobühne Bayreuth",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Horváth",
-"Studiobühne"
-],
-"description": "Unter Leitung von Klaus Meile lesen sechs Ensemblemitglieder Auszüge aus Horváths „Sportmärchen“, ein Kapitel aus „Sechsunddreißig Stunden“ und eine Szene aus dem Volksstück „Zur schönen Aussicht“. Dauer etwa 60 Minuten.",
-"price": "Eintritt frei",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2161&collection_code=produktionen",
-"sources": [
-"Studiobühne Bayreuth"
-],
-"house": "Studiobühne",
-"id": "a9a19be19d"
-},
-{
-"title": "Jan van Weyde",
-"subtitle": "Immer Weyder…",
-"date": "2026-12-09",
-"end_date": null,
-"time": "20:00",
-"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
-"organizer": "Agentur Streckenbach",
-"category": "Kabarett & Comedy",
-"tags": [
-"Stand-up",
-"Comedy",
-"Familie",
-"Tournee"
-],
-"description": "Der Kölner Comedian und Schauspieler erzählt in seinem dritten Stand-up-Programm vom Chaos des Familienalltags zwischen Bühne, Fernsehen und Elternabend.",
-"price": "31,90 €",
-"url": "https://www.das-zentrum.de/veranstaltung/jan-van-weyde-immer-weyder/",
-"sources": [
-"Agentur Streckenbach",
-"Jan van Weyde (Tourdaten) / Agentur Streckenbach"
-],
-"house": "Das Zentrum",
-"id": "6ac2817f43"
-},
-{
-"title": "Salsa-Abend",
-"subtitle": null,
-"date": "2026-12-09",
-"end_date": "2026-12-22",
-"time": "21:15",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Club & Party",
-"tags": [
-"Salsa",
-"Tanz",
-"Campus"
-],
-"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
-"price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm/salsa-abend-09-12-2026",
-"termine": [
-{
-"date": "2026-12-09",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "21:15",
-"hinweis": null
-}
-],
-"sources": [
-"Glashaus e.V."
-],
-"house": "Glashaus",
-"id": "2de3973b04"
 },
 {
 "title": "Spieletreff",
@@ -2296,6 +1748,30 @@
 ],
 "house": "Weitere Orte",
 "id": "7a71e92c37"
+},
+{
+"title": "Pubquiz – Tag der Menschenrechte",
+"subtitle": null,
+"date": "2026-12-10",
+"end_date": null,
+"time": "19:00",
+"venue": "Glashaus, Universitätsstraße 30",
+"organizer": "Glashaus e.V.",
+"category": "Games",
+"tags": [
+"Quiz",
+"Menschenrechte",
+"Eintritt frei"
+],
+"description": "Kneipenquiz zum Internationalen Tag der Menschenrechte, bei dem Teams ihr Wissen zum Thema testen; es gibt etwas zu gewinnen. Pünktlich um 19 Uhr.",
+"price": "Eintritt frei",
+"url": "https://www.glashaus.org/programm/pubquiz-tag-der-menschenrechte",
+"termine": null,
+"sources": [
+"glashaus.org"
+],
+"house": "Glashaus",
+"id": "c23662bdf7"
 },
 {
 "title": "Theater Hof: Sherlock Holmes – Der Fall Moriarty",
@@ -3023,6 +2499,81 @@
 ],
 "house": "Clubs",
 "id": "24cb183849"
+},
+{
+"title": "Vorlesestunden für Kinder ab 4 Jahren",
+"subtitle": null,
+"date": "2026-12-12",
+"end_date": "2027-01-30",
+"time": "11:00",
+"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Kinder & Familie",
+"tags": [
+"Vorlesen",
+"Kinder ab 4",
+"Bibliothek"
+],
+"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
+"price": "frei",
+"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "ef5f6de0af",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "11:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Schreibmaschinenkunst LIVE und Museumsführung",
@@ -4477,6 +4028,62 @@
 "id": "6d33500258"
 },
 {
+"title": "Blood Bowl im Haus des Spiels",
+"subtitle": null,
+"date": "2026-12-16",
+"end_date": "2027-01-20",
+"time": "19:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Tabletop",
+"Fantasy-Football",
+"Spieleabend",
+"Spieltreff"
+],
+"description": "Offener Spielabend und Ligabetrieb für das Tabletop-Spiel Blood Bowl, jeden Mittwoch ab 19 Uhr; Neulinge willkommen.",
+"price": null,
+"url": "https://wundersam-anders.de/blood-bowl-mittwoch/",
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "7e308b51aa",
+"termine": [
+{
+"date": "2026-12-16",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-23",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "19:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Thoughts to Page – Geschichtenabend",
 "subtitle": null,
 "date": "2026-12-16",
@@ -4828,6 +4435,29 @@
 ],
 "house": "Kirchen",
 "id": "fcd837f5a2"
+},
+{
+"title": "Die lebendige Linie: Aktzeichnen",
+"subtitle": null,
+"date": "2026-12-18",
+"end_date": null,
+"time": "18:30",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e.V.",
+"category": "Ausstellung",
+"tags": [
+"Zeichnen",
+"Aktmodell",
+"Mitmachen"
+],
+"description": "Freies Zeichnen nach Aktmodell mit wechselnden Kurz- und Langposen, ohne Anleitung, jeweils 18.30–20.30 Uhr. Material selbst mitbringen, Einlass nur bis 18.45 Uhr.",
+"price": "5 €",
+"url": "https://www.neuneinhalb.org/veranstaltungen/die-lebendige-linie-aktzeichnen-37/edate/2026-11-23",
+"sources": [
+"Neuneinhalb e. V."
+],
+"house": "Neuneinhalb",
+"id": "ae888a8ed2"
 },
 {
 "title": "Fränkische Weihnacht",
@@ -5390,6 +5020,30 @@
 "id": "0a396a0a13"
 },
 {
+"title": "Marcel Benker – Live im Dorf",
+"subtitle": null,
+"date": "2026-12-19",
+"end_date": null,
+"time": null,
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Winterdorf",
+"Eintritt frei"
+],
+"description": "Live-Auftritt des Sängers Marcel Benker in den Hütten des Bayreuther Winterdorfs am Alten Schloss.",
+"price": null,
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"termine": null,
+"sources": [
+"winterdorf-bayreuth.de (skriptseiten.json)"
+],
+"house": "Winterdorf",
+"id": "8b4efb703d"
+},
+{
 "title": "M.B.I.N.I.T. – One Last Time",
 "subtitle": "mit Marbelz und DJ Bump",
 "date": "2026-12-19",
@@ -5849,6 +5503,29 @@
 "id": "0c86008cee"
 },
 {
+"title": "Salsa-Abend",
+"subtitle": null,
+"date": "2026-12-22",
+"end_date": null,
+"time": "21:15",
+"venue": "Glashaus",
+"organizer": "Glashaus e.V.",
+"category": "Club & Party",
+"tags": [
+"Salsa",
+"Tanz",
+"Campus"
+],
+"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
+"price": "Eintritt frei",
+"url": "https://www.glashaus.org/programm/salsa-abend-09-12-2026",
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "91f02aa2f0"
+},
+{
 "title": "Posaunenchor Hummeltal",
 "subtitle": null,
 "date": "2026-12-23",
@@ -5871,6 +5548,30 @@
 ],
 "house": "Weitere Orte",
 "id": "1c11a80830"
+},
+{
+"title": "Labortheater",
+"subtitle": null,
+"date": "2026-12-23",
+"end_date": null,
+"time": "19:30",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Theater",
+"tags": [
+"Theatergruppe",
+"Mitmachen",
+"offen"
+],
+"description": "Offene Theatergruppe mit Forumtheater, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen jeden zweiten Mittwoch ab 19:30 Uhr auf der Bühne im Haus des Spiels; vom 24.12. bis 10.01. ist Winterpause, Januartermine sind noch nicht veröffentlicht.",
+"price": "frei, Spenden willkommen",
+"url": "https://wundersam-anders.de/kalender/",
+"sources": [
+"wundersam anders e.V.",
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "df150aa094"
 },
 {
 "title": "Homecoming Party",
@@ -6220,7 +5921,7 @@
 "title": "Kinderführung",
 "subtitle": "Stadtgeschichte für Kinder",
 "date": "2026-12-29",
-"end_date": null,
+"end_date": "2027-01-06",
 "time": "14:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
 "organizer": "Bayreuth Marketing & Tourismus",
@@ -6239,7 +5940,19 @@
 "Bayreuth Marketing & Tourismus (Führungsprogramm 2026)"
 ],
 "house": "Stadtführungen",
-"id": "9a8f4dc383"
+"id": "9a8f4dc383",
+"termine": [
+{
+"date": "2026-12-29",
+"time": "14:30",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "14:30",
+"hinweis": null
+}
+]
 },
 {
 "title": "Gedankenspiele",
@@ -6978,6 +6691,29 @@
 "id": "e9b77bad2e"
 },
 {
+"title": "Führung durch die Ausstellung „Beyond the Sweet and Obvious“",
+"subtitle": "African Feminisms Refracted",
+"date": "2027-01-12",
+"end_date": null,
+"time": "18:00",
+"venue": "Iwalewahaus, Wölfelstraße 2 (1. OG)",
+"organizer": "Iwalewahaus, Universität Bayreuth",
+"category": "Führung",
+"tags": [
+"Ausstellungsführung",
+"Afrikanischer Feminismus",
+"Gegenwartskunst"
+],
+"description": "Dreiviertelstündige Führung durch die von Natasha A. Kelly kuratierte Ausstellung über afrikanische Feminismen. Im Anschluss findet jeweils ein Gespräch im Foyer statt.",
+"price": null,
+"url": "https://www.iwalewahaus.uni-bayreuth.de/de/Events/2026-10-22-Beyond-the-Sweet-and-Obvious/PRINT-Inner-pages-A5_V3.pdf",
+"sources": [
+"Iwalewahaus"
+],
+"house": "Iwalewahaus",
+"id": "41b1c295c5"
+},
+{
 "title": "Podiumsdiskussion: KI und Menschenrechte",
 "subtitle": null,
 "date": "2027-01-12",
@@ -7050,6 +6786,29 @@
 "id": "263526607e"
 },
 {
+"title": "Erzählcafé: Weihnachtszeit",
+"subtitle": null,
+"date": "2027-01-13",
+"end_date": null,
+"time": "14:30",
+"venue": "RW21 Stadtbibliothek – Kreativwerkstatt (EG), Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Literatur",
+"tags": [
+"Erzählen",
+"Begegnung",
+"Bibliothek"
+],
+"description": "Offene Gesprächsrunde in der Stadtbibliothek, bei der Teilnehmende Erinnerungen und Geschichten austauschen.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/programm/kulturelle-bildung-und-alle-vortraege/kurs/Erzaehlcaf-Weihnachtszeit/I5212?Fsize=1#inhalt",
+"sources": [
+"vhs Bayreuth"
+],
+"house": "RW21",
+"id": "0445b3f1ea"
+},
+{
 "title": "The Magical Music of Harry Potter – Live in Concert",
 "subtitle": null,
 "date": "2027-01-13",
@@ -7072,6 +6831,29 @@
 ],
 "house": "Oberfrankenhalle",
 "id": "4abe40764b"
+},
+{
+"title": "Frauen reden über Frauen",
+"subtitle": "Vortragsreihe mit Dr. Irene Mildenberger",
+"date": "2027-01-13",
+"end_date": null,
+"time": "19:00",
+"venue": "Haus der Begegnung, Eubener Straße 7",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Bibel",
+"Frauen",
+"Vortrag"
+],
+"description": "Die Theologin Irene Mildenberger stellt Frauengestalten vor: im Dezember Witwen, im Januar die Königin von Saba. Eintritt frei, Spenden erwünscht.",
+"price": "Eintritt frei",
+"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Weitere Orte",
+"id": "034f1164fd"
 },
 {
 "title": "Filmgespräch: Frau Winkler verlässt das Haus",
@@ -7406,6 +7188,30 @@
 "id": "24adefda65"
 },
 {
+"title": "Teachers in Concert",
+"subtitle": "Vom Lied zum Song",
+"date": "2027-01-16",
+"end_date": null,
+"time": "18:00",
+"venue": "Hochschule für evangelische Kirchenmusik, Wilhelminenstraße 9",
+"organizer": "Hochschule für evangelische Kirchenmusik Bayreuth",
+"category": "Klassik",
+"tags": [
+"Kammermusik",
+"Jazz",
+"Lied"
+],
+"description": "Lehrende der Hochschule aus Klassik und Popularmusik musizieren gemeinsam in wechselnden Besetzungen – von Generalbassliedern bis zu Jazzstandards, mit Michaela Maucher, Martin Riccabona, Jochen Roth und Victor Alcántara.",
+"price": "15 €, ermäßigt 8 €",
+"url": "https://www.hfk-bayreuth.de/veranstaltungen?etID=8357214&until=yes",
+"termine": null,
+"sources": [
+"hfk-bayreuth.de"
+],
+"house": "Kirchen",
+"id": "3ecb3515c9"
+},
+{
 "title": "Kino ist Programm: Programmkino-Wochenende Januar",
 "subtitle": null,
 "date": "2027-01-16",
@@ -7598,6 +7404,31 @@
 ],
 "house": "RW21",
 "id": "ba4fc57e49"
+},
+{
+"title": "SiC – Students in Concert",
+"subtitle": "Konzert der Studierenden",
+"date": "2027-01-19",
+"end_date": null,
+"time": "19:00",
+"venue": "Hochschule für evangelische Kirchenmusik, Wilhelminenstraße 9",
+"organizer": "Hochschule für evangelische Kirchenmusik Bayreuth",
+"category": "Klassik",
+"tags": [
+"Studierende",
+"Orgel",
+"Gesang",
+"Eintritt frei"
+],
+"description": "Einstündiges Konzert, in dem Studierende der Kirchenmusikhochschule Ergebnisse aus verschiedenen Disziplinen präsentieren, mit kurzen Moderationen zu Werken und Interpretation.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://www.hfk-bayreuth.de/veranstaltungen?etID=8357229&until=yes",
+"termine": null,
+"sources": [
+"hfk-bayreuth.de"
+],
+"house": "Kirchen",
+"id": "7575641f3d"
 },
 {
 "title": "Lesung mit Bettina Flitner: „Meine Schwester“",
@@ -8968,7 +8799,7 @@
 "title": "Event",
 "subtitle": "Monolog von John Clancy",
 "date": "2027-02-06",
-"end_date": null,
+"end_date": "2027-02-10",
 "time": "20:00",
 "venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
 "organizer": "Studiobühne Bayreuth e. V.",
@@ -8986,7 +8817,19 @@
 ],
 "house": "Studiobühne",
 "id": "88e78a9b67",
+"hinweis": "Premiere",
+"termine": [
+{
+"date": "2027-02-06",
+"time": "20:00",
 "hinweis": "Premiere"
+},
+{
+"date": "2027-02-10",
+"time": "20:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Neue Arten! Entdeckt und beschrieben von Bayreuther Botanikern",
@@ -9083,6 +8926,55 @@
 ],
 "house": "Clubs",
 "id": "433a79f16f"
+},
+{
+"title": "Bayreuther Stadtgespräch mit Prof. Dr. Christian Laforsch",
+"subtitle": "Mikroplastik – Einblicke in die Arbeit des Sonderforschungsbereichs",
+"date": "2027-02-10",
+"end_date": null,
+"time": "18:00",
+"venue": "Iwalewahaus, Wölfelstraße 2",
+"organizer": "Universität Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Wissenschaft",
+"Umwelt",
+"Mikroplastik",
+"Stadtgespräche"
+],
+"description": "Nach der Winterpause berichtet der Bayreuther Umweltforscher Christian Laforsch in der Reihe Bayreuther Stadtgespräche über die Aufgaben des Sonderforschungsbereichs zu Mikroplastik. Offen für alle Interessierten, ohne Anmeldung.",
+"price": "frei",
+"url": "https://www.uni-bayreuth.de/bayreuther-stadtgespraeche",
+"termine": null,
+"sources": [
+"Universität Bayreuth – Bayreuther Stadtgespräche"
+],
+"house": "Iwalewahaus",
+"id": "506942a5d4"
+},
+{
+"title": "Unsichtbare Heldinnen? Frauen, die Geschichte mach(t)en",
+"subtitle": "Vortrag",
+"date": "2027-02-10",
+"end_date": null,
+"time": "19:00",
+"venue": "Kunstmuseum Bayreuth – Historischer Sitzungssaal, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "vhs Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Geschichte",
+"Frauen",
+"Vortrag"
+],
+"description": "Vortrag der Volkshochschule über Frauen, deren Beitrag zur Geschichte oft übersehen wird, im Historischen Sitzungssaal des Alten Barockrathauses. Laut vhs fast ausgebucht, Anmeldung erforderlich.",
+"price": null,
+"url": "https://www.vhs-bayreuth.de/vortraege/kurs/Unsichtbare-Heldinnen-Frauen-die-Geschichte-machten/I6023#inhalt",
+"termine": null,
+"sources": [
+"vhs Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "9a0befe693"
 }
 ]
 }
