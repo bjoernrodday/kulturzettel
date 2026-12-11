@@ -1003,15 +1003,23 @@
 {
 "name": "Glashaus Startseite (aktuelle Terminliste)",
 "url": "https://www.glashaus.org/"
+},
+{
+"name": "Ökologisch-Botanischer Garten – Newsletter/Termine",
+"url": "https://www.obg.uni-bayreuth.de/de/gartenbesuch/newsletter/index.php"
+},
+{
+"name": "Regierung von Oberfranken – Kunst in der Regierung",
+"url": "https://www.regierung.oberfranken.bayern.de/ueber_uns/kontakt/regierung_kunst/index.html"
 }
 ],
-"updated": "2026-12-10T00:50+01:00",
+"updated": "2026-12-11T09:03+01:00",
 "events": [
 {
 "title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
 "subtitle": "Kleine Sonderausstellung",
 "date": "2026-07-01",
-"end_date": "2026-12-10",
+"end_date": "2026-12-11",
 "time": "10:00",
 "venue": "Urwelt-Museum Oberfranken, Kanzleistraße 1",
 "organizer": "Urwelt-Museum Oberfranken (SNSB)",
@@ -1446,7 +1454,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-10",
+"date": "2026-12-11",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1469,13 +1477,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "8096f95306",
+"id": "37788fd9b0",
 "termine": [
-{
-"date": "2026-12-10",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-11",
 "time": "10:30",
@@ -1602,321 +1605,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Spieletreff",
-"subtitle": "Offene Runde für Karten- und Brettspiele",
-"date": "2026-12-10",
-"end_date": "2026-12-17",
-"time": "14:00",
-"venue": "Bürgerbegegnungsstätte, Am Sendelbach 1–3",
-"organizer": "Stadt Bayreuth – Seniorenamt",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Kartenspiele",
-"Senioren"
-],
-"description": "Offener Spielenachmittag in der Bürgerbegegnungsstätte mit Karten-, Brett- und Würfelspielen, jeden Donnerstag von 14 bis 16 Uhr.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/spieletreff-bayreuth-95445-jjcqqo",
-"sources": [
-"Stadt Bayreuth – Seniorenamt (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "a0be8445f4",
-"termine": [
-{
-"date": "2026-12-10",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-17",
-"time": "14:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Drei Nüsse für Aschenbrödel",
-"subtitle": null,
-"date": "2026-12-10",
-"end_date": "2027-01-09",
-"time": "15:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Familienstück",
-"Wintermärchen"
-],
-"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
-"price": "10–15 €",
-"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "ca5f0c1c40",
-"termine": [
-{
-"date": "2026-12-10",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-17",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "15:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Wiesenttaler Blechbläser mit Gedichten von Heiner Hartmann",
-"subtitle": null,
-"date": "2026-12-10",
-"end_date": null,
-"time": "18:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Blechbläser",
-"Advent",
-"Christkindlesmarkt",
-"Lyrik"
-],
-"description": "Die Wiesenttaler Blechbläser spielen auf der Bühne des Christkindlesmarkts, dazwischen werden Gedichte von Heiner Hartmann vorgetragen.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/auftritt-wiesenttaler-blechblaeser-umrahmt-gedichten-heiner-hartmann-bayreuth-95444-wf0fzx",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "9de5a65549"
-},
-{
-"subtitle": "Vortrag im Jubiläumsjahr der Städtepartnerschaft Bayreuth–Annecy",
-"end_date": null,
-"time": "18:30",
-"organizer": "vhs Bayreuth",
-"price": "7,80 €",
-"termine": null,
-"title": "Vom Feind zum Freund – Der Élysée-Vertrag und die deutsch-französische Aussöhnung",
-"date": "2026-12-10",
-"venue": "WWG – Ostbau, Zimmer 21",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Geschichte",
-"Frankreich",
-"Europa",
-"Städtepartnerschaft",
-"Annecy"
-],
-"description": "Vortrag im Frankreich-Schwerpunkt der vhs über den Weg zum deutsch-französischen Freundschaftsvertrag von 1963 nach Jahrzehnten der Feindschaft.",
-"url": "https://www.vhs-bayreuth.de/programm/frankreich-schwerpunkt/kurs/Vom-Feind-zum-Freund-Der-lyse-Vertrag-und-die-deutsch-franzoesische-Aussoehnu/I1025?Fsize=2#inhalt",
-"sources": [
-"vhs Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "7a71e92c37"
-},
-{
-"title": "Pubquiz – Tag der Menschenrechte",
-"subtitle": null,
-"date": "2026-12-10",
-"end_date": null,
-"time": "19:00",
-"venue": "Glashaus, Universitätsstraße 30",
-"organizer": "Glashaus e.V.",
-"category": "Games",
-"tags": [
-"Quiz",
-"Menschenrechte",
-"Eintritt frei"
-],
-"description": "Kneipenquiz zum Internationalen Tag der Menschenrechte, bei dem Teams ihr Wissen zum Thema testen; es gibt etwas zu gewinnen. Pünktlich um 19 Uhr.",
-"price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm/pubquiz-tag-der-menschenrechte",
-"termine": null,
-"sources": [
-"glashaus.org"
-],
-"house": "Glashaus",
-"id": "c23662bdf7"
-},
-{
-"title": "Theater Hof: Sherlock Holmes – Der Fall Moriarty",
-"subtitle": "Kriminalkomödie von Ken Ludwig",
-"date": "2026-12-10",
-"end_date": null,
-"time": "19:30",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": "Friedrichsforum Bayreuth / Theater Hof",
-"category": "Theater",
-"tags": [
-"Kriminalkomödie",
-"Theater Hof",
-"Gastspiel",
-"Sherlock Holmes"
-],
-"description": "Gastspiel des Theaters Hof: Holmes und Watson jagen in Ken Ludwigs Komödie mit Verkleidungen und falschen Fährten den Professor Moriarty. Regie führt Ralf Hocke.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261210-theater-hof-sherlock-holmes-der-fall-moriarty",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "592104cd87"
-},
-{
-"title": "Tannöd – Ein Kriminalfall",
-"subtitle": "nach dem Roman von Andrea Maria Schenkel",
-"date": "2026-12-10",
-"end_date": "2027-01-31",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Krimi",
-"Schauspiel",
-"Romanadaption",
-"Dorfgemeinschaft"
-],
-"description": "Bühnenfassung des Kriminalromans von Andrea Maria Schenkel.",
-"price": "20 €, ermäßigt 13 € (Silvester 22/15 € inkl. Sekt)",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2166&collection_code=produktionen",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)"
-],
-"house": "Studiobühne",
-"id": "4d3a7fec3a",
-"termine": [
-{
-"date": "2026-12-10",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-07",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-21",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "17:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Dachshund",
-"subtitle": "Eurotour 2026",
-"date": "2026-12-10",
-"end_date": null,
-"time": null,
-"venue": "Schokofabrik Bayreuth, Gaußstraße 6",
-"organizer": null,
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Garage Punk",
-"Konzert",
-"Großbritannien"
-],
-"description": "Die Garage-Punk-Band aus Manchester stellt auf ihrer Europatour ihre im September erschienene EP „Dog Eat Dog“ vor. Uhrzeit und Eintritt sind noch nicht veröffentlicht.",
-"price": null,
-"url": "https://www.wildwaxshows.com/artist/dachshund-uk/",
-"termine": null,
-"sources": [
-"Wild Wax Shows (Tourbooking)"
-],
-"house": "Clubs",
-"id": "b4589fb342"
 },
 {
 "title": "Schreibmaschinenkunst LIVE mit Keira Rathbone",
@@ -2477,6 +2165,30 @@
 "id": "f91b728965"
 },
 {
+"title": "Lucie Kazda: Morgen war gestern (Cras heri erat)",
+"subtitle": "Ausstellungsreihe „Regierung und Kunst“",
+"date": "2026-12-11",
+"end_date": "2027-01-21",
+"time": null,
+"venue": "Regierung von Oberfranken, Bibliothekssaal (K 241) und Flur, Ludwigstraße 20, 95444 Bayreuth (Zugang über die Pforte)",
+"organizer": "Regierung von Oberfranken",
+"category": "Ausstellung",
+"tags": [
+"Bildende Kunst",
+"Regierung und Kunst",
+"Eintritt frei"
+],
+"description": "Die Regierung von Oberfranken zeigt in ihrer Reihe „Regierung und Kunst“ Arbeiten von Lucie Kazda. Zu sehen sind sie werktags während der Dienstzeiten (Mo–Do 8–16, Fr 8–15 Uhr).",
+"price": "Eintritt frei",
+"url": "https://www.regierung.oberfranken.bayern.de/ueber_uns/kontakt/regierung_kunst/index.html",
+"termine": null,
+"sources": [
+"Hinweis: Kurier-Eventkalender"
+],
+"house": "Weitere Orte",
+"id": "836bf0b874"
+},
+{
 "title": "Night of the Profs",
 "subtitle": "Die Professoren geben den Takt vor!",
 "date": "2026-12-11",
@@ -2499,6 +2211,30 @@
 ],
 "house": "Clubs",
 "id": "24cb183849"
+},
+{
+"title": "Literarische Matinee Bayreuth",
+"subtitle": null,
+"date": "2026-12-12",
+"end_date": null,
+"time": "11:00",
+"venue": "Evangelisches Zentrum, Richard-Wagner-Straße 24, 95444 Bayreuth",
+"organizer": null,
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Erzählungen",
+"Matinee"
+],
+"description": "Eine Stunde mit vorgelesenen Erzählungen, die Vorlesenden wechseln. Laut Ankündigung findet die Matinee samstags von 11 bis 12 Uhr statt.",
+"price": null,
+"url": "https://event.kurier.de/detail/38036",
+"termine": null,
+"sources": [
+"Hinweis: Kurier-Eventkalender"
+],
+"house": "Weitere Orte",
+"id": "1fe70b31c9"
 },
 {
 "title": "Vorlesestunden für Kinder ab 4 Jahren",
@@ -2830,6 +2566,86 @@
 "id": "559d8d87f6"
 },
 {
+"title": "Drei Nüsse für Aschenbrödel",
+"subtitle": null,
+"date": "2026-12-12",
+"end_date": "2027-01-09",
+"time": "15:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Familienstück",
+"Wintermärchen"
+],
+"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
+"price": "10–15 €",
+"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "b0d35901ef",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-17",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"hinweis": null
+}
+]
+},
+{
+"title": "Marcel Benker – Live im Dorf",
+"subtitle": null,
+"date": "2026-12-12",
+"end_date": null,
+"time": "15:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf GmbH",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Livemusik",
+"Winterdorf",
+"Advent"
+],
+"description": "Der Musiker Marcel Benker spielt live im Bayreuther Winterdorf am Alten Schloss; der Eintritt ins Dorf ist frei.",
+"price": null,
+"url": "https://winterdorf-bayreuth.de/events/marcel-benker-3-846-577-838-850/",
+"termine": null,
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "255a12f004"
+},
+{
 "title": "Lydia Franke – Bandauftritt",
 "subtitle": null,
 "date": "2026-12-12",
@@ -2921,6 +2737,98 @@
 "id": "4bfad19f1d"
 },
 {
+"title": "Tannöd – Ein Kriminalfall",
+"subtitle": "nach dem Roman von Andrea Maria Schenkel",
+"date": "2026-12-12",
+"end_date": "2027-01-31",
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Krimi",
+"Schauspiel",
+"Romanadaption",
+"Dorfgemeinschaft"
+],
+"description": "Bühnenfassung des Kriminalromans von Andrea Maria Schenkel.",
+"price": "20 €, ermäßigt 13 € (Silvester 22/15 € inkl. Sekt)",
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2166&collection_code=produktionen",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)"
+],
+"house": "Studiobühne",
+"id": "53823e3c2e",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-07",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-21",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "17:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
 "title": "Cabaret",
 "subtitle": null,
 "date": "2026-12-12",
@@ -3003,30 +2911,6 @@
 ],
 "house": "Das Zentrum",
 "id": "30e1e7b936"
-},
-{
-"title": "Marcel Benker – Live im Dorf",
-"subtitle": null,
-"date": "2026-12-12",
-"end_date": null,
-"time": null,
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf GmbH",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Livemusik",
-"Winterdorf",
-"Advent"
-],
-"description": "Der Musiker Marcel Benker spielt live im Bayreuther Winterdorf am Alten Schloss; der Eintritt ins Dorf ist frei.",
-"price": null,
-"url": "https://winterdorf-bayreuth.de/events/marcel-benker-3-846-577-838-850/",
-"termine": null,
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "255a12f004"
 },
 {
 "title": "Weihnachtsmarkt-Konzerte am Kulturkiosk",
@@ -3437,7 +3321,7 @@
 },
 {
 "title": "ALFONS – Klasse!",
-"subtitle": null,
+"subtitle": "Ersatztermin für den 30.04.2026",
 "date": "2026-12-13",
 "end_date": null,
 "time": "20:00",
@@ -4108,6 +3992,29 @@
 "id": "243884a012"
 },
 {
+"title": "Spieletreff",
+"subtitle": "Offene Runde für Karten- und Brettspiele",
+"date": "2026-12-17",
+"end_date": null,
+"time": "14:00",
+"venue": "Bürgerbegegnungsstätte, Am Sendelbach 1–3",
+"organizer": "Stadt Bayreuth – Seniorenamt",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Kartenspiele",
+"Senioren"
+],
+"description": "Offener Spielenachmittag in der Bürgerbegegnungsstätte mit Karten-, Brett- und Würfelspielen, jeden Donnerstag von 14 bis 16 Uhr.",
+"price": null,
+"url": "https://region-bayreuth.de/veranstaltung/spieletreff-bayreuth-95445-jjcqqo",
+"sources": [
+"Stadt Bayreuth – Seniorenamt (nur Stadt, Land, Leben)"
+],
+"house": "Weitere Orte",
+"id": "40f14216b3"
+},
+{
 "title": "Weihnachtslieder – Auftritt der Mittelschule Bayreuth-Altstadt",
 "subtitle": null,
 "date": "2026-12-17",
@@ -4194,7 +4101,7 @@
 ],
 "description": "Quizabend rund um fairen Handel in der Neuneinhalb, ausgerichtet von den Fairtrade-Jugendbotschafterinnen aus Stadt und Landkreis Bayreuth. Es gibt Preise zu gewinnen.",
 "price": "frei",
-"url": "https://www.neuneinhalb.org/eventer-organizer/neuneinhalb/",
+"url": "https://www.neuneinhalb.org/veranstaltungen/pubquiz-fairtrade/edate/2026-12-17",
 "sources": [
 "Fairtrade-Jugendbotschafterinnen (Einladung)"
 ],
@@ -4452,7 +4359,7 @@
 ],
 "description": "Freies Zeichnen nach Aktmodell mit wechselnden Kurz- und Langposen, ohne Anleitung, jeweils 18.30–20.30 Uhr. Material selbst mitbringen, Einlass nur bis 18.45 Uhr.",
 "price": "5 €",
-"url": "https://www.neuneinhalb.org/veranstaltungen/die-lebendige-linie-aktzeichnen-37/edate/2026-11-23",
+"url": "https://www.neuneinhalb.org/veranstaltungen/die-lebendige-linie-aktzeichnen-39/edate/2026-12-18",
 "sources": [
 "Neuneinhalb e. V."
 ],
@@ -4830,6 +4737,30 @@
 "id": "aa325df584"
 },
 {
+"title": "Marcel Benker – Live im Dorf",
+"subtitle": null,
+"date": "2026-12-19",
+"end_date": null,
+"time": "15:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Live-Musik",
+"Winterdorf",
+"Eintritt frei"
+],
+"description": "Live-Auftritt des Sängers Marcel Benker in den Hütten des Bayreuther Winterdorfs am Alten Schloss.",
+"price": null,
+"url": "https://winterdorf-bayreuth.de/events/marcel-benker-3-846-577-838-850-377/",
+"termine": null,
+"sources": [
+"winterdorf-bayreuth.de (skriptseiten.json)"
+],
+"house": "Winterdorf",
+"id": "8b4efb703d"
+},
+{
 "title": "Kinderzauberflöte",
 "subtitle": "Marionettentheater für Kinder",
 "date": "2026-12-19",
@@ -5018,30 +4949,6 @@
 ],
 "house": "Glashaus",
 "id": "0a396a0a13"
-},
-{
-"title": "Marcel Benker – Live im Dorf",
-"subtitle": null,
-"date": "2026-12-19",
-"end_date": null,
-"time": null,
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Live-Musik",
-"Winterdorf",
-"Eintritt frei"
-],
-"description": "Live-Auftritt des Sängers Marcel Benker in den Hütten des Bayreuther Winterdorfs am Alten Schloss.",
-"price": null,
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"termine": null,
-"sources": [
-"winterdorf-bayreuth.de (skriptseiten.json)"
-],
-"house": "Winterdorf",
-"id": "8b4efb703d"
 },
 {
 "title": "M.B.I.N.I.T. – One Last Time",
@@ -5503,6 +5410,30 @@
 "id": "0c86008cee"
 },
 {
+"title": "Bar der Vorfreu(n)de",
+"subtitle": null,
+"date": "2026-12-22",
+"end_date": null,
+"time": "20:30",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Sübkültür",
+"category": "Club & Party",
+"tags": [
+"Subkultur",
+"Jahresausklang",
+"Bar"
+],
+"description": "Abend des Kollektivs Sübkültür zum Jahresende mit Rückblick auf vergangene Süb-Abende und Einstimmung auf das neue Jahr. Einlass 20 Uhr.",
+"price": "2 € und Spenden",
+"url": "https://www.neuneinhalb.org/veranstaltungen/bar-der-vorfreunde/edate/2026-12-22",
+"termine": null,
+"sources": [
+"Kunst- und Kulturhaus Neuneinhalb"
+],
+"house": "Neuneinhalb",
+"id": "fc05462127"
+},
+{
 "title": "Salsa-Abend",
 "subtitle": null,
 "date": "2026-12-22",
@@ -5518,7 +5449,7 @@
 ],
 "description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
 "price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm/salsa-abend-09-12-2026",
+"url": "https://www.glashaus.org/programm/salsa-abend-09-22-2026",
 "sources": [
 "Glashaus e.V."
 ],
@@ -6306,6 +6237,30 @@
 ],
 "house": "Friedrichsforum",
 "id": "e2bc110992"
+},
+{
+"title": "Intersectional feminist bookclub: collective reading",
+"subtitle": null,
+"date": "2027-01-05",
+"end_date": null,
+"time": "18:15",
+"venue": "Glashaus, Universitätsstraße 30",
+"organizer": "Glashaus e.V.",
+"category": "Literatur",
+"tags": [
+"Lesekreis",
+"Feminismus",
+"Gemeinsam lesen"
+],
+"description": "Offener Lesekreis zu intersektional-feministischer Literatur; bei diesem Treffen wird gemeinsam gelesen.",
+"price": "Eintritt frei",
+"url": "https://www.glashaus.org/programm/intersectional-feminist-bookclub-5-2-4-2-2-2-2-2-2-3-2-3-2-2-7",
+"termine": null,
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "f6468cd16c"
 },
 {
 "title": "Zutritt verboten – ein Blick hinter die Kulissen",
@@ -7552,7 +7507,7 @@
 "id": "f02f665ce3"
 },
 {
-"title": "Die Tropen bei Nacht: Abendführung für Familien",
+"title": "Nachts im Regenwald: Abendführung für Familien",
 "subtitle": "Für Kinder ab 7 Jahren und ihre Familien",
 "date": "2027-01-22",
 "end_date": null,
@@ -7574,31 +7529,7 @@
 "Ökologisch-Botanischer Garten der Universität Bayreuth"
 ],
 "house": "Botanischer Garten",
-"id": "3355ddfb01"
-},
-{
-"title": "Die Tropen bei Nacht: Gewächshausführung",
-"subtitle": "Abendführung für Erwachsene",
-"date": "2027-01-22",
-"end_date": null,
-"time": "19:00",
-"venue": "Ökologisch-Botanischer Garten der Universität Bayreuth – Haupteingang",
-"organizer": "Ökologisch-Botanischer Garten der Universität Bayreuth",
-"category": "Führung",
-"tags": [
-"Botanik",
-"Gewächshaus",
-"Nachtführung"
-],
-"description": "Abendlicher Gang durch die dunklen Gewächshäuser zu Pflanzen, die nachts duften, ihre Blätter schließen oder nachtaktive Bestäuber anlocken. Die Teilnahme ist kostenlos, eine Anmeldung ist nicht nötig.",
-"price": "kostenlos",
-"url": "https://www.obg.uni-bayreuth.de/de/veranstaltungen/20270122-Tropen-bei-Nacht/index.html",
-"termine": null,
-"sources": [
-"Ökologisch-Botanischer Garten der Universität Bayreuth"
-],
-"house": "Botanischer Garten",
-"id": "00e35cb7d1"
+"id": "3446a60f19"
 },
 {
 "title": "Matti Klein Soul Trio",
@@ -8484,6 +8415,30 @@
 "id": "e7f7131925"
 },
 {
+"title": "Konzert Gospelchor Rainbow",
+"subtitle": null,
+"date": "2027-01-31",
+"end_date": null,
+"time": "17:00",
+"venue": "Epiphaniaskirche Laineck, Warmensteinacher Straße 85, 95448 Bayreuth",
+"organizer": "Ev.-Luth. Kirchengemeinde Bayreuth-Epiphaniaskirche",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Gospel",
+"Chor",
+"Laineck"
+],
+"description": "Der Gospelchor Rainbow gibt ein Konzert in der Epiphaniaskirche in Laineck. Veranstalter ist die evangelische Kirchengemeinde vor Ort.",
+"price": null,
+"url": "https://www.evangelische-termine.de/detail-bt?ID=8300070",
+"termine": null,
+"sources": [
+"Epiphaniaskirche Laineck"
+],
+"house": "Kirchen",
+"id": "5de3666a5b"
+},
+{
 "title": "Preisträgerkonzert 64. Wettbewerb „Jugend musiziert“",
 "subtitle": "Regionalwettbewerb Bayreuth-Kulmbach",
 "date": "2027-01-31",
@@ -8975,6 +8930,30 @@
 ],
 "house": "Kunstmuseum",
 "id": "9a0befe693"
+},
+{
+"title": "Junge Meisterpianist:innen Karlsruhe",
+"subtitle": "Leitung Prof. Alexander Fleischer",
+"date": "2027-02-11",
+"end_date": null,
+"time": "19:30",
+"venue": "Steingraeber-Haus, Friedrichstraße 2",
+"organizer": "Steingraeber & Söhne",
+"category": "Klassik",
+"tags": [
+"Klavier",
+"Nachwuchs",
+"Klavierabend"
+],
+"description": "Studierende aus der Klavierklasse von Prof. Alexander Fleischer (Karlsruhe) stellen sich mit einem Klavierabend im Steingraeber-Haus vor.",
+"price": null,
+"url": "https://www.steingraeber.de/veranstaltungen/junge-meisterpianistinnen-karlsruhe-leitung-prof-alexander-fleischer/",
+"termine": null,
+"sources": [
+"Steingraeber & Söhne"
+],
+"house": "Steingraeber Haus",
+"id": "190212e366"
 }
 ]
 }
