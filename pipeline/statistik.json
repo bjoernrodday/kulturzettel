@@ -1,12 +1,12 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-10T19:35+01:00",
+ "abgerufen": "2026-12-11T20:51+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 8,
+ "heute_bis_abruf": 9,
  "gestern": {
-  "von": "2026-12-09",
-  "bis": "2026-12-09",
-  "besucher": 10,
+  "von": "2026-12-10",
+  "bis": "2026-12-10",
+  "besucher": 11,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
@@ -16,42 +16,61 @@
    {
     "pfad": "/",
     "titel": "Kulturzettel Bayreuth – Veranstaltungen, Konzerte, Theater und Ausstellungen",
-    "besucher": 4
+    "besucher": 3
+   },
+   {
+    "pfad": "/ort/oberfrankenhalle.html",
+    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/ort/iwalewahaus.html",
+    "titel": "Iwalewahaus: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
    },
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 2
+    "besucher": 1
+   },
+   {
+    "pfad": "/ueber.html",
+    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
+    "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 6
-   },
-   {
-    "name": "chatgpt.com",
-    "besucher": 2
+    "besucher": 7
    },
    {
     "name": "(direkt)",
     "besucher": 1
    },
    {
-    "name": "www.ecosia.org",
+    "name": "www.bing.com",
+    "besucher": 1
+   },
+   {
+    "name": "chatgpt.com",
+    "besucher": 1
+   },
+   {
+    "name": "kulturtoepfe.de",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-03",
-  "bis": "2026-12-09",
-  "besucher": 72,
+  "von": "2026-12-04",
+  "bis": "2026-12-10",
+  "besucher": 74,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 29
+    "besucher": 31
    },
    {
     "pfad": "/",
@@ -61,17 +80,12 @@
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 5
+    "besucher": 6
    },
    {
-    "pfad": "/sparte/literatur.html",
-    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
-    "besucher": 2
-   },
-   {
-    "pfad": "/sparte/klassik.html",
-    "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
-    "besucher": 2
+    "pfad": "/ort/oberfrankenhalle.html",
+    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
    },
    {
     "pfad": "/sparte/fuehrungen.html",
@@ -81,6 +95,11 @@
    {
     "pfad": "/ort/neuneinhalb.html",
     "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/sparte/literatur.html",
+    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
@@ -99,8 +118,8 @@
     "besucher": 1
    },
    {
-    "pfad": "/ort/glashaus.html",
-    "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/ort/iwalewahaus.html",
+    "titel": "Iwalewahaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
@@ -112,12 +131,17 @@
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
     "besucher": 1
+   },
+   {
+    "pfad": "/ueber.html",
+    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
+    "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 34
+    "besucher": 37
    },
    {
     "name": "(direkt)",
@@ -125,7 +149,7 @@
    },
    {
     "name": "chatgpt.com",
-    "besucher": 12
+    "besucher": 10
    },
    {
     "name": "www.ecosia.org",
@@ -136,19 +160,19 @@
     "besucher": 2
    },
    {
-    "name": "www.bayreuth-news.de",
+    "name": "www.bing.com",
     "besucher": 2
    },
    {
-    "name": "www.bing.com",
-    "besucher": 1
+    "name": "kulturtoepfe.de",
+    "besucher": 2
    },
    {
     "name": "kulturzettel-bayreuth.de",
     "besucher": 1
    },
    {
-    "name": "kulturtoepfe.de",
+    "name": "www.bayreuth-news.de",
     "besucher": 1
    },
    {
@@ -158,9 +182,9 @@
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-11-12",
-  "bis": "2026-12-09",
-  "besucher": 330,
+  "von": "2026-11-13",
+  "bis": "2026-12-10",
+  "besucher": 336,
   "seiten": [
    {
     "pfad": "/",
@@ -170,7 +194,7 @@
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 84
+    "besucher": 88
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -190,7 +214,7 @@
    {
     "pfad": "/ueber.html",
     "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
-    "besucher": 8
+    "besucher": 9
    },
    {
     "pfad": "/sparte/literatur.html",
@@ -198,13 +222,13 @@
     "besucher": 7
    },
    {
-    "pfad": "/sparte/games.html",
-    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
-    "besucher": 7
-   },
-   {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 6
+   },
+   {
+    "pfad": "/sparte/games.html",
+    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
     "besucher": 6
    },
    {
@@ -241,11 +265,11 @@
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 119
+    "besucher": 125
    },
    {
     "name": "chatgpt.com",
-    "besucher": 75
+    "besucher": 73
    },
    {
     "name": "(direkt)",
@@ -257,6 +281,10 @@
    },
    {
     "name": "www.bing.com",
+    "besucher": 8
+   },
+   {
+    "name": "kulturtoepfe.de",
     "besucher": 7
    },
    {
@@ -265,10 +293,6 @@
    },
    {
     "name": "www.ecosia.org",
-    "besucher": 6
-   },
-   {
-    "name": "kulturtoepfe.de",
     "besucher": 6
    },
    {
@@ -282,11 +306,11 @@
   ],
   "browser": [
    {
-    "name": "Safari",
-    "besucher": 154
+    "name": "Chrome",
+    "besucher": 161
    },
    {
-    "name": "Chrome",
+    "name": "Safari",
     "besucher": 154
    },
    {
@@ -301,11 +325,11 @@
    },
    {
     "name": "Android",
-    "besucher": 105
+    "besucher": 113
    },
    {
     "name": "Windows",
-    "besucher": 67
+    "besucher": 66
    },
    {
     "name": "macOS",
@@ -319,7 +343,7 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 244
+    "besucher": 251
    },
    {
     "name": "",
@@ -341,7 +365,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 323
+    "besucher": 330
    },
    {
     "name": "United States",
@@ -374,10 +398,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-09-11",
-   "besucher": 0
-  },
   {
    "tag": "2026-09-12",
    "besucher": 0
@@ -736,6 +756,10 @@
   },
   {
    "tag": "2026-12-10",
+   "besucher": 11
+  },
+  {
+   "tag": "2026-12-11",
    "besucher": 0
   }
  ]
