@@ -1,5 +1,30 @@
 {
- "date": "2026-12-11",
- "updated": "2026-12-11T09:04+01:00",
- "films": []
+ "date": "2026-12-12",
+ "updated": "2026-12-12T01:01+01:00",
+ "films": [
+  {
+   "title": "Adventsfenster – Kirchenkino",
+   "venue": "Ordenskirche St. Georgen, St. Georgen 50",
+   "runtime": null,
+   "fsk": null,
+   "genres": [
+    "Kinder & Familie"
+   ],
+   "genres_raw": "Kirchenkino für Große und Kleine (Adventsfenster)",
+   "badges": [],
+   "week": null,
+   "shows": [
+    {
+     "time": "17:00",
+     "room": null,
+     "site": null,
+     "flags": []
+    }
+   ],
+   "more": false,
+   "note": "Filmtitel nicht angegeben; Adventsfenster der Kirchengemeinde St. Georgen mit Singen, Geschichten, Punsch und Gebäck (17:00–18:30).",
+   "url": "https://ebw-oberfranken-mitte.de/evangelische-termine/?etID=8022223&until=yes",
+   "source": "Evangelische Termine (EBW Oberfranken-Mitte)"
+  }
+ ]
 }

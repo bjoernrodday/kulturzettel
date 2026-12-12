@@ -1011,33 +1011,18 @@
 {
 "name": "Regierung von Oberfranken – Kunst in der Regierung",
 "url": "https://www.regierung.oberfranken.bayern.de/ueber_uns/kontakt/regierung_kunst/index.html"
+},
+{
+"name": "Deutsch-Englische Gesellschaft Bayreuth",
+"url": "https://deg-bayreuth.com/events/"
+},
+{
+"name": "Kunstgalerie im Amt für Digitalisierung, Breitband und Vermessung Bayreuth",
+"url": "https://adbv-bayreuth.de/aktuell/galerie/"
 }
 ],
-"updated": "2026-12-11T09:03+01:00",
+"updated": "2026-12-12T01:01+01:00",
 "events": [
-{
-"title": "Pocket Exhibition: Neuer Raubdinosaurier aus Ellingen",
-"subtitle": "Kleine Sonderausstellung",
-"date": "2026-07-01",
-"end_date": "2026-12-11",
-"time": "10:00",
-"venue": "Urwelt-Museum Oberfranken, Kanzleistraße 1",
-"organizer": "Urwelt-Museum Oberfranken (SNSB)",
-"category": "Ausstellung",
-"tags": [
-"Dinosaurier",
-"Paläontologie",
-"Forschung"
-],
-"description": "Kompakte Schau zu einem Forschungsprojekt von SNSB und LMU über einen neu entdeckten Raubdinosaurier aus Ellingen; Besucher können dabei auch mit den Forschenden ins Gespräch kommen. Zu sehen seit 1. Juli 2026, ein Ende ist nicht angegeben.",
-"price": null,
-"url": "https://urwelt-museum.snsb.de/sonderausstellungen/",
-"sources": [
-"Urwelt-Museum Oberfranken"
-],
-"house": "Urwelt-Museum",
-"id": "53c6237526"
-},
 {
 "title": "Festspielhaus-Führung",
 "subtitle": null,
@@ -1086,6 +1071,30 @@
 "id": "47f4cc1ff6"
 },
 {
+"title": "Wesentlich",
+"subtitle": "Stefanie von Quast, Jutta Körner, Judith Reiter",
+"date": "2026-10-07",
+"end_date": "2027-01-22",
+"time": null,
+"venue": "Amt für Digitalisierung, Breitband und Vermessung Bayreuth – Kunstgalerie",
+"organizer": "Amt für Digitalisierung, Breitband und Vermessung Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Gemeinschaftsausstellung",
+"Malerei",
+"Behördengalerie"
+],
+"description": "Gemeinschaftsausstellung von drei Künstlerinnen in der Kunstgalerie des Vermessungsamts. Zu sehen zu den Öffnungszeiten des Amts (Mo–Do 9–16 Uhr, Fr 9–14 Uhr).",
+"price": null,
+"url": "https://adbv-bayreuth.de/aktuell/galerie/",
+"termine": null,
+"sources": [
+"ADBV Bayreuth – Kunstgalerie"
+],
+"house": "Weitere Orte",
+"id": "c6e7826f12"
+},
+{
 "title": "Bayreuther Winterdorf 2026",
 "subtitle": null,
 "date": "2026-10-15",
@@ -1110,30 +1119,6 @@
 ],
 "house": "Winterdorf",
 "id": "88214aae74"
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-10-16",
-"end_date": "2026-12-29",
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten, jeweils 18 bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (laut Veranstalterkalender wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik; einzelne Mittwoche mit Gast-DJs (25.11. DJ SO.INK). Das Winterdorf veröffentlicht die Einzeltermine nur etwa zwei Wochen im Voraus.",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "ee1818c342"
 },
 {
 "title": "Fotowettbewerb „Ordentlich schlampig“ – Ausstellung",
@@ -1452,9 +1437,33 @@
 "id": "c7500a5a3d"
 },
 {
+"title": "Lucie Kazda: Morgen war gestern (Cras heri erat)",
+"subtitle": "Ausstellungsreihe „Regierung und Kunst“",
+"date": "2026-12-11",
+"end_date": "2027-01-21",
+"time": null,
+"venue": "Regierung von Oberfranken, Bibliothekssaal (K 241) und Flur, Ludwigstraße 20, 95444 Bayreuth (Zugang über die Pforte)",
+"organizer": "Regierung von Oberfranken",
+"category": "Ausstellung",
+"tags": [
+"Bildende Kunst",
+"Regierung und Kunst",
+"Eintritt frei"
+],
+"description": "Die Regierung von Oberfranken zeigt in ihrer Reihe „Regierung und Kunst“ Arbeiten von Lucie Kazda. Zu sehen sind sie werktags während der Dienstzeiten (Mo–Do 8–16, Fr 8–15 Uhr).",
+"price": "Eintritt frei",
+"url": "https://www.regierung.oberfranken.bayern.de/ueber_uns/kontakt/regierung_kunst/index.html",
+"termine": null,
+"sources": [
+"Hinweis: Kurier-Eventkalender"
+],
+"house": "Weitere Orte",
+"id": "836bf0b874"
+},
+{
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-11",
+"date": "2026-12-12",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1477,13 +1486,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "37788fd9b0",
+"id": "684a52c323",
 "termine": [
-{
-"date": "2026-12-11",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-12",
 "time": "10:30",
@@ -1605,612 +1609,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Schreibmaschinenkunst LIVE mit Keira Rathbone",
-"subtitle": "Zum Abschluss der Ausstellung „Die Meister-Tipper“",
-"date": "2026-12-11",
-"end_date": null,
-"time": "11:00",
-"venue": "RW21 Stadtbibliothek, Richard-Wagner-Straße 21",
-"organizer": "Deutsches Schreibmaschinenmuseum Bayreuth",
-"category": "Ausstellung",
-"tags": [
-"Schreibmaschine",
-"Live-Kunst",
-"Keira Rathbone"
-],
-"description": "Die britische Künstlerin Keira Rathbone tippt zwischen 11 und 17 Uhr in der Bibliothek Bilder mit der Schreibmaschine, die das Geschehen um sie herum festhalten. Die vhs führt dazu um 15 Uhr den Programmpunkt „Die Meistertipperin Keira Rathbone“ (Kurs I5309A) im Foyer im Erdgeschoss. Die Aktion beschließt die Ausstellung „Die Meister-Tipper“ des Schreibmaschinenmuseums.",
-"price": null,
-"url": "https://www.deutsches-schreibmaschinenmuseum.de/neuigkeit-anzeigen/schreibmaschinenkunst-live-zum-abschluss-der-ausstellung-die-meister-tipper.html",
-"termine": null,
-"sources": [
-"Deutsches Schreibmaschinenmuseum"
-],
-"house": "RW21",
-"id": "e19ff69915"
-},
-{
-"title": "Mobile Kinderkerzenwerkstatt",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": null,
-"time": "14:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Kinder",
-"Christkindlesmarkt"
-],
-"description": "Auf der Aktionsbühne des Christkindlesmarkts gestalten Kinder von 14 bis 17 Uhr eigene kleine Kerzen zum Mitnehmen.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/mobile-kinderkerzenwerkstatt-bayreuth-95444-lb8bm3",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "0ae4d46dde"
-},
-{
-"title": "Geschichte des Markgrafentums Bayreuth – Rundgang im Museum „Das Bayreuth der Markgräfin Wilhelmine“",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": null,
-"time": "14:15",
-"venue": "Neues Schloss Bayreuth",
-"organizer": "Schloss- und Gartenverwaltung Bayreuth-Eremitage",
-"category": "Führung",
-"tags": [
-"Markgrafen",
-"Wilhelmine",
-"Museum"
-],
-"description": "Etwa einstündiger Rundgang durch das Museum im Neuen Schloss zur Geschichte des Markgraftums Bayreuth. Treffpunkt an der Kasse, Anmeldung erforderlich.",
-"price": "3 € (Museumseintritt frei)",
-"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
-"sources": [
-"Bayerische Schlösserverwaltung – Bayreuth-Wilhelmine (Führungen)"
-],
-"house": "Schlösser & Eremitage",
-"id": "929afa1c6e"
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-12-11",
-"end_date": "2027-02-07",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-12-11",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-24",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-07",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "1176aabed6"
-},
-{
-"title": "Pschht!",
-"subtitle": "Puppentheater der Fröhlichen Kinderbühne",
-"date": "2026-12-11",
-"end_date": null,
-"time": "16:00",
-"venue": "RW21 Stadtbibliothek – Black Box (UG), Richard-Wagner-Straße 21",
-"organizer": "Die Fröhliche Kinderbühne",
-"category": "Kinder & Familie",
-"tags": [
-"Puppentheater",
-"Kinder ab 3",
-"Weihnachten"
-],
-"description": "Puppentheaterstück von Franziska Fröhlich: In der Vorweihnachtszeit muss der mürrische Nachbar Herr Murgler auf Freddie aufpassen – daraus wird eine turbulente Reise in die Fantasie. Für Kinder ab 3 Jahren, Dauer etwa 50 Minuten.",
-"price": "7 € (Vorverkauf ab 20.11. am Servicepoint der Stadtbibliothek; Tageskasse nur bei Restkarten)",
-"url": "https://www.die-froehliche-kinderbuehne.de/termine-puppentheater.html",
-"sources": [
-"Die Fröhliche Kinderbühne"
-],
-"house": "RW21",
-"id": "2f271fffd4"
-},
-{
-"title": "Führung durch das Festspielhaus „intensiv“",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": "2027-01-22",
-"time": "17:00",
-"venue": "Richard-Wagner-Festspielhaus (Buchung über Tourist-Information)",
-"organizer": "Bayreuth Marketing & Tourismus GmbH",
-"category": "Führung",
-"tags": [
-"Festspielhaus",
-"Wagner",
-"Bühnentechnik",
-"Sonderführung",
-"Richard Wagner"
-],
-"description": "Ausführliche Führung (ca. 90 Minuten, max. 30 Personen) auf Deutsch durch das Festspielhaus; nur Online-Vorverkauf. Termine im Zeitraum am 11. Dezember und 22. Januar, jeweils 17 Uhr (weitere am 19.2. und im März).",
-"price": "30 €",
-"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/festspielhaus-fuehrung/",
-"sources": [
-"Bayreuth Marketing & Tourismus",
-"Bayreuth Tourismus",
-"Bayreuth Tourismus, Führungsprogramm 2026",
-"Stadt, Land, Leben (region-bayreuth.de)",
-"Bayreuth Tourismus (Führungsprogramm 2026)"
-],
-"house": "Stadtführungen",
-"id": "20b152425a",
-"termine": [
-{
-"date": "2026-12-11",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Weihnachtskonzert mit dem Hummelgauer Jugendblasorchester",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": null,
-"time": "17:30",
-"venue": "Spitalkirche Bayreuth, Maximilianstraße 64",
-"organizer": "Hospitalstiftung Bayreuth",
-"category": "Klassik",
-"tags": [
-"Blasmusik",
-"Jugendorchester",
-"Advent"
-],
-"description": "Das Hummelgauer Jugendblasorchester stimmt in der Spitalkirche mit einem rund einstündigen Konzert auf die Weihnachtszeit ein.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/weihnachtskonzert-hummelgauer-jugendblasorchester-bayreuth-95444-cs84rp",
-"sources": [
-"Hospitalstiftung Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "982c2d3eeb"
-},
-{
-"title": "Adventssingen der Gruppe Luther",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": "2026-12-18",
-"time": "18:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Adventslieder",
-"Chor",
-"Christkindlesmarkt"
-],
-"description": "Sängerinnen und Sänger des Evang.-Luth. Dekanats Bayreuth singen an vier Freitagabenden Advents- und Weihnachtslieder (27.11., 4.12., 11.12., 18.12.).",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/adventssingen-gruppe-luther-bayreuth-95444-fbjod3",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)",
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "fc0b340028",
-"termine": [
-{
-"date": "2026-12-11",
-"time": "18:30",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "18:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Weihnachten neu gehört",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": null,
-"time": "19:00",
-"venue": "Stadtkirche Bayreuth, Kirchplatz 1",
-"organizer": "Kirchengemeinde Bayreuth-Stadtkirche",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Advent",
-"Kirchenraum",
-"Musikprogramm"
-],
-"description": "Ein Team junger Musikerinnen und Musiker verbindet Radiohits, Klassik, neu arrangierte Weihnachtschoräle und aktuelle Worship-Songs mit kurzen Gedanken verschiedener Sprecher zur Weihnachtszeit.",
-"price": null,
-"url": "https://www.stadtkirche-bayreuth.de/xml/xmlscript.php?etID=8242825",
-"sources": [
-"Evang. Kirchengemeinde Bayreuth-Stadtkirche"
-],
-"house": "Kirchen",
-"id": "801613a29a"
-},
-{
-"title": "Lesung und Diskussion mit Philipp Ruch",
-"subtitle": "„Der Rückfall“",
-"date": "2026-12-11",
-"end_date": null,
-"time": "19:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e. V.",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Demokratie",
-"Diskussion"
-],
-"description": "Philipp Ruch vom Zentrum für Politische Schönheit stellt sein Buch „Der Rückfall“ vor; anschließend Diskussion über Demokratie und Widerstand, moderiert von Prof. Bernd Müller-Jacquier. Einlass 19 Uhr; in Kooperation mit Buchhandlung im Kircheneck und Jugendforum Bayreuth.",
-"price": "VVK 18 €, erm. 15 €; Abendkasse 20 €, erm. 17 €",
-"url": "https://www.neuneinhalb.org/veranstaltungen/lesung-und-diskussion-mit-philipp-ruch/edate/2026-12-11",
-"termine": null,
-"sources": [
-"Neuneinhalb"
-],
-"house": "Neuneinhalb",
-"id": "3249a51f9c"
-},
-{
-"title": "Bundespolizeiorchester München",
-"subtitle": "Benefizkonzert zugunsten der DKMS",
-"date": "2026-12-11",
-"end_date": null,
-"time": "19:30",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": "Friedrichsforum",
-"category": "Klassik",
-"tags": [
-"Blasorchester",
-"Benefiz",
-"DKMS"
-],
-"description": "Das Bundespolizeiorchester München unter Leitung von Philipp Armbruster spielt ein Benefizkonzert, dessen Erlös der Stammzellspenderdatei DKMS zugutekommt. Das Repertoire des Orchesters reicht von sinfonischer Blasmusik bis zu Unterhaltungsmusik.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261211-bundespolizeiorchester-muenchen",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "0ae9834845"
-},
-{
-"title": "Der Messias",
-"subtitle": null,
-"date": "2026-12-11",
-"end_date": "2027-01-10",
-"time": "20:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Weihnachten",
-"Zwei-Personen-Stück"
-],
-"description": "Komödie, in der zwei Darsteller die ganze Weihnachtsgeschichte allein spielen wollen und dabei im Chaos landen.",
-"price": "12–22 €",
-"url": "https://dienaturbuehne.de/produkt/der-messias-2026-11-27/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "d83cb01dad",
-"termine": [
-{
-"date": "2026-12-11",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Jeeps",
-"subtitle": "Komödie von Nora Abdel-Maksoud",
-"date": "2026-12-11",
-"end_date": "2026-12-28",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Erbschaft",
-"Gegenwartsdramatik",
-"Studiobühne"
-],
-"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
-"price": null,
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)",
-"Bayreuther Tagblatt / bayreuth4U"
-],
-"house": "Studiobühne",
-"id": "395f41547e",
-"termine": [
-{
-"date": "2026-12-11",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-16",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"hinweis": "Zusatzvorstellung"
-},
-{
-"date": "2026-12-28",
-"time": "20:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "I'm not okay for Christmas",
-"subtitle": "Alternative Weihnachtsparty",
-"date": "2026-12-11",
-"end_date": null,
-"time": "21:00",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Club & Party",
-"tags": [
-"Party",
-"Metal",
-"Dark Wave",
-"Alternative"
-],
-"description": "Party für alle, die mit Weihnachtskitsch wenig anfangen können: Alternative Rock, Dark Wave, Emo, Experimental und Metal bis nach Mitternacht.",
-"price": "5 € (Abendkasse)",
-"url": "https://www.glashaus.org/programm/im-not-okay-for-christmas-party",
-"termine": null,
-"sources": [
-"Glashaus e.V."
-],
-"house": "Glashaus",
-"id": "f91b728965"
-},
-{
-"title": "Lucie Kazda: Morgen war gestern (Cras heri erat)",
-"subtitle": "Ausstellungsreihe „Regierung und Kunst“",
-"date": "2026-12-11",
-"end_date": "2027-01-21",
-"time": null,
-"venue": "Regierung von Oberfranken, Bibliothekssaal (K 241) und Flur, Ludwigstraße 20, 95444 Bayreuth (Zugang über die Pforte)",
-"organizer": "Regierung von Oberfranken",
-"category": "Ausstellung",
-"tags": [
-"Bildende Kunst",
-"Regierung und Kunst",
-"Eintritt frei"
-],
-"description": "Die Regierung von Oberfranken zeigt in ihrer Reihe „Regierung und Kunst“ Arbeiten von Lucie Kazda. Zu sehen sind sie werktags während der Dienstzeiten (Mo–Do 8–16, Fr 8–15 Uhr).",
-"price": "Eintritt frei",
-"url": "https://www.regierung.oberfranken.bayern.de/ueber_uns/kontakt/regierung_kunst/index.html",
-"termine": null,
-"sources": [
-"Hinweis: Kurier-Eventkalender"
-],
-"house": "Weitere Orte",
-"id": "836bf0b874"
-},
-{
-"title": "Night of the Profs",
-"subtitle": "Die Professoren geben den Takt vor!",
-"date": "2026-12-11",
-"end_date": null,
-"time": null,
-"venue": "FABRIK Bayreuth",
-"organizer": "Universität Bayreuth, S4S und Studentenleben Bayreuth",
-"category": "Club & Party",
-"tags": [
-"Party",
-"DJ",
-"Universität"
-],
-"description": "Partynacht in der FABRIK, bei der Professorinnen und Professoren der Universität Bayreuth auflegen. Beginn und Eintritt sind nicht angegeben.",
-"price": null,
-"url": "https://fabrik-bayreuth.com/events",
-"termine": null,
-"sources": [
-"FABRIK Bayreuth"
-],
-"house": "Clubs",
-"id": "24cb183849"
 },
 {
 "title": "Literarische Matinee Bayreuth",
@@ -2646,6 +2044,186 @@
 "id": "255a12f004"
 },
 {
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-12-12",
+"end_date": "2027-02-07",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-18",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "74ddd6626f"
+},
+{
+"title": "Adventsfenster – Kirchenkino",
+"subtitle": null,
+"date": "2026-12-12",
+"end_date": null,
+"time": "17:00",
+"venue": "Ordenskirche St. Georgen, St. Georgen 50",
+"organizer": "Ev.-Luth. Kirchengemeinde Bayreuth-St. Georgen",
+"category": "Film",
+"tags": [
+"Kirchenkino",
+"Familie",
+"Advent"
+],
+"description": "Filmabend für Jung und Alt als Teil der ökumenischen Adventsfenster-Reihe mit der Pfarrei Heilig Geist, dazu gemeinsames Singen, Geschichten, Tee oder Punsch und Weihnachtsgebäck. Der Filmtitel ist nicht angegeben.",
+"price": null,
+"url": "https://ebw-oberfranken-mitte.de/evangelische-termine/?etID=8022223&until=yes",
+"termine": null,
+"sources": [
+"Evangelische Termine (EBW Oberfranken-Mitte)"
+],
+"house": "Kirchen",
+"id": "43cb9559ea"
+},
+{
 "title": "Lydia Franke – Bandauftritt",
 "subtitle": null,
 "date": "2026-12-12",
@@ -2714,6 +2292,72 @@
 ]
 },
 {
+"title": "DJ-Abende im Winterdorf",
+"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
+"date": "2026-12-12",
+"end_date": "2026-12-29",
+"time": "19:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Schlager",
+"Charts",
+"Eintritt frei"
+],
+"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
+"price": "Eintritt frei",
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "d154280cd0",
+"termine": [
+{
+"date": "2026-12-12",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-15",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Till Brönner & Trio – Christmas Live 2026",
 "subtitle": null,
 "date": "2026-12-12",
@@ -2735,6 +2379,30 @@
 ],
 "house": "Friedrichsforum",
 "id": "4bfad19f1d"
+},
+{
+"title": "Fiesta Latina!",
+"subtitle": "Latin-Party mit DJ Jonny",
+"date": "2026-12-12",
+"end_date": null,
+"time": "20:00",
+"venue": "Glashaus, Universitätsstraße 30",
+"organizer": "Glashaus e.V.",
+"category": "Club & Party",
+"tags": [
+"Latin",
+"Salsa",
+"Party"
+],
+"description": "Winterliche Latin-Party: DJ Jonny legt Salsa, Bachata, Merengue, Reggaeton und Latin-Pop zum Paar- und freien Tanzen auf.",
+"price": "4 € Abendkasse zzgl. Glashaus-Mitgliedschaft",
+"url": "https://www.glashaus.org/programm/fiesta-latina-12-12",
+"termine": null,
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "876b9dffc0"
 },
 {
 "title": "Tannöd – Ein Kriminalfall",
@@ -3992,6 +3660,54 @@
 "id": "243884a012"
 },
 {
+"title": "Jeeps",
+"subtitle": "Komödie von Nora Abdel-Maksoud",
+"date": "2026-12-16",
+"end_date": "2026-12-28",
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Erbschaft",
+"Gegenwartsdramatik",
+"Studiobühne"
+],
+"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
+"price": null,
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)",
+"Bayreuther Tagblatt / bayreuth4U"
+],
+"house": "Studiobühne",
+"id": "ea02439565",
+"termine": [
+{
+"date": "2026-12-16",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-23",
+"time": "20:00",
+"hinweis": "Zusatzvorstellung"
+},
+{
+"date": "2026-12-28",
+"time": "20:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
 "title": "Spieletreff",
 "subtitle": "Offene Runde für Karten- und Brettspiele",
 "date": "2026-12-17",
@@ -4344,6 +4060,30 @@
 "id": "fcd837f5a2"
 },
 {
+"title": "Adventssingen der Gruppe Luther",
+"subtitle": null,
+"date": "2026-12-18",
+"end_date": null,
+"time": "18:30",
+"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
+"organizer": "Stadt Bayreuth",
+"category": "Klassik",
+"tags": [
+"Adventslieder",
+"Chor",
+"Christkindlesmarkt"
+],
+"description": "Sängerinnen und Sänger des Evang.-Luth. Dekanats Bayreuth singen an vier Freitagabenden Advents- und Weihnachtslieder (27.11., 4.12., 11.12., 18.12.).",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/adventssingen-gruppe-luther-bayreuth-95444-fbjod3",
+"sources": [
+"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)",
+"Stadt Bayreuth (nur Stadt, Land, Leben)"
+],
+"house": "Weitere Orte",
+"id": "35f7ac99d4"
+},
+{
 "title": "Die lebendige Linie: Aktzeichnen",
 "subtitle": null,
 "date": "2026-12-18",
@@ -4436,6 +4176,57 @@
 ],
 "house": "Weitere Orte",
 "id": "0ee57a8a54"
+},
+{
+"title": "Der Messias",
+"subtitle": null,
+"date": "2026-12-18",
+"end_date": "2027-01-10",
+"time": "20:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Weihnachten",
+"Zwei-Personen-Stück"
+],
+"description": "Komödie, in der zwei Darsteller die ganze Weihnachtsgeschichte allein spielen wollen und dabei im Chaos landen.",
+"price": "12–22 €",
+"url": "https://dienaturbuehne.de/produkt/der-messias-2026-11-27/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "a6024d5ecf",
+"termine": [
+{
+"date": "2026-12-18",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "17:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "LOVEBEATZ im Liebesbier",
@@ -4978,7 +4769,7 @@
 "title": "Abenteuer Opernhaus – Führung hinter die Kulissen",
 "subtitle": "Familienführung für Kinder von 6–12 Jahren",
 "date": "2026-12-20",
-"end_date": "2027-01-08",
+"end_date": "2027-02-12",
 "time": "10:30",
 "venue": "Markgräfliches Opernhaus, Opernstraße 14",
 "organizer": "Bayerische Schlösserverwaltung",
@@ -5008,6 +4799,11 @@
 {
 "date": "2027-01-08",
 "time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-02-12",
+"time": "10:30",
 "hinweis": null
 }
 ]
@@ -5852,7 +5648,7 @@
 "title": "Kinderführung",
 "subtitle": "Stadtgeschichte für Kinder",
 "date": "2026-12-29",
-"end_date": "2027-01-06",
+"end_date": "2027-02-11",
 "time": "14:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
 "organizer": "Bayreuth Marketing & Tourismus",
@@ -5862,7 +5658,7 @@
 "Stadtgeschichte",
 "Familie"
 ],
-"description": "Stadtführung mit Geschichten aus Bayreuths Vergangenheit für Kinder in Begleitung Erwachsener; Termine am 3. und 18. November (weiterer Termin 29. Dezember).",
+"description": "Kindgerechte Stadtführung für Kinder im Vorschul- und Grundschulalter mit Begleitung, mit Anekdoten und Geschichten aus Bayreuths Vergangenheit. Treffpunkt Tourist-Information.",
 "price": "10 € / Kinder 4 €",
 "url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/kinderfuehrung/",
 "sources": [
@@ -5880,6 +5676,11 @@
 },
 {
 "date": "2027-01-06",
+"time": "14:30",
+"hinweis": null
+},
+{
+"date": "2027-02-11",
 "time": "14:30",
 "hinweis": null
 }
@@ -6192,9 +5993,9 @@
 },
 {
 "title": "Opernhaus-Highlights mit Bastel-Workshop",
-"subtitle": "Familienführung mit Basteln einer tragbaren Regenmaschine",
+"subtitle": "Familienführung mit anschließendem Bastel-Workshop",
 "date": "2027-01-04",
-"end_date": null,
+"end_date": "2027-02-11",
 "time": "10:30",
 "venue": "Markgräfliches Opernhaus, Opernstraße 14",
 "organizer": "Bayerische Schlösserverwaltung",
@@ -6204,10 +6005,21 @@
 "Basteln",
 "Opernhaus"
 ],
-"description": "Kurze Führung durch das Markgräfliche Opernhaus für Kinder von 6 bis 12 Jahren mit Begleitperson, anschließend wird eine tragbare Regenmaschine gebaut. Dauer etwa 105 Minuten, Anmeldung erforderlich.",
+"description": "Kurze Führung durch das Markgräfliche Opernhaus für Kinder von 6 bis 12 Jahren mit Begleitperson, danach Basteln: am 4. Januar Masken für einen barocken Maskenball, am 11. Februar eine Regenmaschine im Taschenformat. Dauer etwa 105 Minuten, Anmeldung erforderlich.",
 "price": "3 € pro Person zzgl. Eintritt für Erwachsene",
 "url": "https://www.bayreuth-wilhelmine.de/deutsch/kinder/termine/index.asp",
-"termine": null,
+"termine": [
+{
+"date": "2027-01-04",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-02-11",
+"time": "10:30",
+"hinweis": null
+}
+],
 "sources": [
 "Bayerische Schlösserverwaltung"
 ],
@@ -6636,8 +6448,8 @@
 "Abenteuerfilm"
 ],
 "description": "Die Tour zeigt eine Auswahl aktueller Kurzfilme über Abenteuer und Sport in der Natur.",
-"price": "19,50–24 €",
-"url": "https://de.eoft.eu/de/tickets/bayreuth",
+"price": "22 €",
+"url": "https://www.das-zentrum.de/veranstaltung/europeab-outdoor-film-tour-2026-2027/",
 "sources": [
 "E.O.F.T.",
 "European Outdoor Film Tour"
@@ -7065,6 +6877,31 @@
 ],
 "house": "RW21",
 "id": "354ee8228b"
+},
+{
+"title": "Burns Night feat. Jean Paul",
+"subtitle": "Schottisch-fränkischer Literaturabend der Deutsch-Englischen Gesellschaft",
+"date": "2027-01-15",
+"end_date": null,
+"time": "19:00",
+"venue": "Bürgerbegegnungsstätte, Am Sendelbach 1",
+"organizer": "Deutsch-Englische Gesellschaft Bayreuth e.V.",
+"category": "Literatur",
+"tags": [
+"Robert Burns",
+"Jean Paul",
+"Lesung",
+"Dudelsack"
+],
+"description": "Abend zu Ehren der Dichter Robert Burns und Jean Paul mit Textbeiträgen zu beiden, Dudelsackmusik, der traditionellen Haggis-Rezitation und gemeinsamem Singen, dazu ein dreigängiges Menü. Gäste ohne Mitgliedschaft sind willkommen, Anmeldung bis 8. Januar.",
+"price": "34 € (Mitglieder 29 €), inkl. Menü; Anmeldung bis 08.01.2027",
+"url": "https://deg-bayreuth.com/event/1657/",
+"termine": null,
+"sources": [
+"Deutsch-Englische Gesellschaft Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "7714974fce"
 },
 {
 "title": "Vereinsabend: Was machen die Hühner in der Kathedrale? – Jakobsweg in Spanien (Teil 3)",
@@ -7507,6 +7344,35 @@
 "id": "f02f665ce3"
 },
 {
+"title": "Führung durch das Festspielhaus „intensiv“",
+"subtitle": null,
+"date": "2027-01-22",
+"end_date": null,
+"time": "17:00",
+"venue": "Richard-Wagner-Festspielhaus (Buchung über Tourist-Information)",
+"organizer": "Bayreuth Marketing & Tourismus GmbH",
+"category": "Führung",
+"tags": [
+"Festspielhaus",
+"Wagner",
+"Bühnentechnik",
+"Sonderführung",
+"Richard Wagner"
+],
+"description": "Ausführliche Führung (ca. 90 Minuten, max. 30 Personen) auf Deutsch durch das Festspielhaus; nur Online-Vorverkauf. Termine im Zeitraum am 11. Dezember und 22. Januar, jeweils 17 Uhr (weitere am 19.2. und im März).",
+"price": "30 €",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/festspielhaus-fuehrung/",
+"sources": [
+"Bayreuth Marketing & Tourismus",
+"Bayreuth Tourismus",
+"Bayreuth Tourismus, Führungsprogramm 2026",
+"Stadt, Land, Leben (region-bayreuth.de)",
+"Bayreuth Tourismus (Führungsprogramm 2026)"
+],
+"house": "Stadtführungen",
+"id": "70a7095a4f"
+},
+{
 "title": "Nachts im Regenwald: Abendführung für Familien",
 "subtitle": "Für Kinder ab 7 Jahren und ihre Familien",
 "date": "2027-01-22",
@@ -7530,6 +7396,30 @@
 ],
 "house": "Botanischer Garten",
 "id": "3446a60f19"
+},
+{
+"title": "Die Tropen bei Nacht: Gewächshausführung",
+"subtitle": "Nachts im Regenwald – Abendführung für Erwachsene",
+"date": "2027-01-22",
+"end_date": null,
+"time": "19:00",
+"venue": "Ökologisch-Botanischer Garten der Universität Bayreuth – Haupteingang",
+"organizer": "Ökologisch-Botanischer Garten der Universität Bayreuth",
+"category": "Führung",
+"tags": [
+"Botanik",
+"Abendführung",
+"Eintritt frei"
+],
+"description": "Führung im Dunkeln durch die Gewächshäuser zu nachts duftenden oder unter UV-Licht leuchtenden Blüten und zu Pflanzen, die auf nachtaktive Bestäuber setzen. Die Gewächshäuser sind an diesem Abend von 17:30 bis 20:00 Uhr geöffnet; ohne Anmeldung.",
+"price": "Eintritt frei",
+"url": "https://www.obg.uni-bayreuth.de/de/veranstaltungen/20270122-Tropen-bei-Nacht/index.html",
+"termine": null,
+"sources": [
+"Ökologisch-Botanischer Garten der Universität Bayreuth"
+],
+"house": "Botanischer Garten",
+"id": "00e35cb7d1"
 },
 {
 "title": "Matti Klein Soul Trio",
@@ -8415,6 +8305,30 @@
 "id": "e7f7131925"
 },
 {
+"title": "Ein Opernhaus für eine Hochzeit – Stärkung der Familienbande oder Prestigeprojekt?",
+"subtitle": "Themenführung",
+"date": "2027-01-31",
+"end_date": null,
+"time": "14:30",
+"venue": "Markgräfliches Opernhaus, Opernstraße 14",
+"organizer": "Bayerische Schlösserverwaltung",
+"category": "Führung",
+"tags": [
+"Opernhaus",
+"Themenführung",
+"Markgrafenzeit"
+],
+"description": "Themenführung im Markgräflichen Opernhaus zur Frage, ob der Bau zur Hochzeit der Markgrafentochter vor allem der Familienpolitik oder dem Prestige diente. Treffpunkt im Museumsfoyer.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=2&optArt=999999&optMonat=999999&optOrt=14",
+"termine": null,
+"sources": [
+"Bayerische Schlösserverwaltung – bayreuth-wilhelmine.de (Führungen)"
+],
+"house": "Markgräfliches Opernhaus",
+"id": "e256c2349a"
+},
+{
 "title": "Konzert Gospelchor Rainbow",
 "subtitle": null,
 "date": "2027-01-31",
@@ -8749,6 +8663,30 @@
 ],
 "house": "Friedrichsforum",
 "id": "f3dc0a4be5"
+},
+{
+"title": "SAVE YOUR TEARS – Vol. 9",
+"subtitle": "Hardcore-Showcase mit Defiance, Makhaira, Mental Terror und Mouth Full of Glass",
+"date": "2027-02-06",
+"end_date": null,
+"time": "19:30",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "DAS ZENTRUM Bayreuth",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Hardcore",
+"Deathcore",
+"Konzert"
+],
+"description": "Vier Bands aus Hardcore und Deathcore spielen beim neunten Abend der Reihe, dem letzten vor der Sommerpause. Einlass 19 Uhr.",
+"price": "23 €",
+"url": "https://www.das-zentrum.de/veranstaltung/save-your-tears-vol-9/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM Bayreuth"
+],
+"house": "Das Zentrum",
+"id": "a09cbd9518"
 },
 {
 "title": "Event",
