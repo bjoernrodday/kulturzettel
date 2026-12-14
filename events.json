@@ -1023,9 +1023,13 @@
 {
 "name": "Das Kriminal Dinner – Becher Bräu Bayreuth",
 "url": "https://www.das-kriminal-dinner.de/krimidinner-tatorte/bayreuth/brauereigasthof-becher-braeu"
+},
+{
+"name": "Tanzhaus im ZENTRUM (Stadt, Land, Leben)",
+"url": "https://region-bayreuth.de/veranstaltung/tanzhaus-im-zentrum-bayreuth-95448-d0ivv0"
 }
 ],
-"updated": "2026-12-14T00:58+01:00",
+"updated": "2026-12-15T00:55+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1443,7 +1447,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-14",
+"date": "2026-12-15",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1466,13 +1470,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "f021d5c782",
+"id": "ac9ba8b448",
 "termine": [
-{
-"date": "2026-12-14",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-15",
 "time": "10:30",
@@ -1581,182 +1580,6 @@
 ]
 },
 {
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-12-14",
-"end_date": "2026-12-22",
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-12-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "419b07f42c"
-},
-{
-"title": "Städtisches Blasorchester Bayreuth",
-"subtitle": null,
-"date": "2026-12-14",
-"end_date": null,
-"time": "18:15",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Blasmusik",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Das Städtische Blasorchester spielt unter der Leitung von Peter König auf der Bühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/staedtisches-blasorchester-bayreuth-95444-pzuj6i",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "45368409a6"
-},
-{
-"title": "Brettspielabend 2.0 im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-14",
-"end_date": "2027-01-25",
-"time": "19:00",
-"venue": "Haus des Spiels, Berneckerstraße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"offener Treff"
-],
-"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
-"price": "frei",
-"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
-"sources": [
-"wundersam anders e. V.",
-"Wundersam anders e.V. (Haus des Spiels)",
-"wundersam anders e.V."
-],
-"house": "Weitere Orte",
-"id": "475a5d9300",
-"termine": [
-{
-"date": "2026-12-14",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-04",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-11",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-18",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-25",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Lesung zu Weihnachten",
-"subtitle": "Leitung: Sylvia Raab",
-"date": "2026-12-14",
-"end_date": null,
-"time": "19:00",
-"venue": "Rudolf Steiner Haus, Zeppelinstraße 18",
-"organizer": "Anthroposophische Gesellschaft Bayreuth",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Weihnachten",
-"Advent"
-],
-"description": "Vorweihnachtliche Lesung im Rudolf Steiner Haus unter der Leitung von Sylvia Raab.",
-"price": "Unkostenbeitrag",
-"url": "https://anthroposophie-bayreuth.de/?page_id=3880",
-"sources": [
-"Anthroposophische Gesellschaft Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "91c886f616"
-},
-{
-"title": "Dokufilmreihe „Wirklichkeiten“: Der Tod ist ein Arschloch",
-"subtitle": "Mit Nachgespräch mit Regisseur Michael Schwarz",
-"date": "2026-12-14",
-"end_date": null,
-"time": "19:00",
-"venue": "Friedrichsforum – Kleiner Saal",
-"organizer": "Friedrichsforum",
-"category": "Film",
-"tags": [
-"Dokumentarfilm",
-"Tod",
-"Filmgespräch"
-],
-"description": "Dokumentarfilm von Michael Schwarz (D 2025) über den Bestatter Eric Wrede und sein Team, die Verstorbene und Angehörige auf ungewöhnliche Weise begleiten.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261214-dokufilmreihe-wirklichkeiten-der-tod-ist-ein-arschloch",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "a5aa07ae53"
-},
-{
 "title": "Kuratorenführung im Richard Wagner Museum",
 "subtitle": "dienstags 14 Uhr",
 "date": "2026-12-15",
@@ -1827,6 +1650,46 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Kunst & Krümel",
+"subtitle": null,
+"date": "2026-12-15",
+"end_date": "2026-12-22",
+"time": "16:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Kinder & Familie",
+"tags": [
+"Basteln",
+"Familie",
+"offenes Angebot"
+],
+"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
+"price": null,
+"url": "https://wundersam-anders.de/kalender/",
+"termine": [
+{
+"date": "2026-12-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "e39dc4eec8"
 },
 {
 "title": "Pub&Go Spieleabend",
@@ -2652,7 +2515,7 @@
 "title": "Bayreuther Katakomben – Führung",
 "subtitle": "Die Stadt unter der Stadt",
 "date": "2026-12-18",
-"end_date": "2027-02-12",
+"end_date": "2027-02-14",
 "time": "16:00",
 "venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
 "organizer": "Maisel & Friends",
@@ -2789,6 +2652,11 @@
 },
 {
 "date": "2027-02-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-14",
 "time": "16:00",
 "hinweis": null
 }
@@ -3269,6 +3137,29 @@
 "id": "410d63a855"
 },
 {
+"title": "Frisco Meets Techno",
+"subtitle": "mit DJ Milan Milano",
+"date": "2026-12-18",
+"end_date": null,
+"time": "23:00",
+"venue": "Club Frisco, Bamberger Straße 27",
+"organizer": null,
+"category": "Club & Party",
+"tags": [
+"Club",
+"Live-Auftritt"
+],
+"description": "Auftritt von Milan Milano im Club Frisco. Uhrzeit und weitere Angaben sind noch nicht veröffentlicht.",
+"price": null,
+"url": "https://app.songkick.com/metro-areas/28439-germany-bayreuth/2026",
+"termine": null,
+"sources": [
+"Hinweis: Songkick"
+],
+"house": "Clubs",
+"id": "835d2534fe"
+},
+{
 "title": "FABRIK pres. Felix Kröcher",
 "subtitle": "Technofabrik",
 "date": "2026-12-18",
@@ -3293,27 +3184,44 @@
 "id": "70d3f5563a"
 },
 {
-"title": "Milan Milano",
+"title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
 "subtitle": null,
-"date": "2026-12-18",
-"end_date": null,
-"time": null,
-"venue": "Club Frisco, Bamberger Straße 27",
-"organizer": null,
-"category": "Club & Party",
+"date": "2026-12-19",
+"end_date": "2027-01-02",
+"time": "11:00",
+"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Literatur",
 "tags": [
-"Club",
-"Live-Auftritt"
+"Lesung",
+"Weltliteratur",
+"Matinee"
 ],
-"description": "Auftritt von Milan Milano im Club Frisco. Uhrzeit und weitere Angaben sind noch nicht veröffentlicht.",
-"price": null,
-"url": "https://app.songkick.com/metro-areas/28439-germany-bayreuth/2026",
-"termine": null,
+"description": "Samstägliche Lesestunde, in der Dr. Dieter Putz und Rolf Geilenkirchen ausgewählte Texte der klassischen Weltliteratur vortragen. Vorkenntnisse sind nicht nötig.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/literarische-matinee-bayreuth-meisterstuecke-der-weltliteratur-7/",
+"termine": [
+{
+"date": "2026-12-19",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "11:00",
+"hinweis": null
+}
+],
 "sources": [
-"Hinweis: Songkick"
+"Evangelisches Bildungswerk Oberfranken-Mitte"
 ],
-"house": "Clubs",
-"id": "3f0b9be5dc"
+"house": "Weitere Orte",
+"id": "c3934179df"
 },
 {
 "title": "Öffentliche Führung auf Ukrainisch und Deutsch",
@@ -3562,7 +3470,7 @@
 "ab 6 Jahren"
 ],
 "description": "Kindgerechte Fassung von Mozarts Zauberflöte mit Marionetten im Operla-Theater; die Vorstellung am 22.12. ist ausverkauft.",
-"price": "15 €, Kinder bis 16 Jahre 12 € (nur 04.12. noch Karten, alle übrigen Termine ausverkauft)",
+"price": "15 €, Kinder bis 16 Jahre 12 € (alle Termine ausverkauft)",
 "url": "https://www.operla.de/produkt/kinderzauberfloete/",
 "sources": [
 "Marionettentheater Operla",
@@ -4294,6 +4202,63 @@
 "id": "22b6e8fa68"
 },
 {
+"title": "Brettspielabend 2.0 im Haus des Spiels",
+"subtitle": null,
+"date": "2026-12-21",
+"end_date": "2027-01-25",
+"time": "19:00",
+"venue": "Haus des Spiels, Berneckerstraße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"offener Treff"
+],
+"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
+"price": "frei",
+"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
+"sources": [
+"wundersam anders e. V.",
+"Wundersam anders e.V. (Haus des Spiels)",
+"wundersam anders e.V."
+],
+"house": "Weitere Orte",
+"id": "f5659d90a0",
+"termine": [
+{
+"date": "2026-12-21",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-04",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Weihnachtliche Kunstbetrachtung",
 "subtitle": "Vortrag mit Kunstbetrachtungen zu den christlichen Jahresfesten",
 "date": "2026-12-21",
@@ -4435,6 +4400,51 @@
 "id": "0c86008cee"
 },
 {
+"title": "Salsa-Abend",
+"subtitle": null,
+"date": "2026-12-22",
+"end_date": "2027-01-27",
+"time": "20:15",
+"venue": "Glashaus",
+"organizer": "Glashaus e.V.",
+"category": "Club & Party",
+"tags": [
+"Salsa",
+"Tanz",
+"Campus"
+],
+"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
+"price": "Eintritt frei",
+"url": "https://www.glashaus.org/programm",
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "91f02aa2f0",
+"termine": [
+{
+"date": "2026-12-22",
+"time": "20:15",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "21:15",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "21:15",
+"hinweis": null
+},
+{
+"date": "2027-01-27",
+"time": "21:15",
+"hinweis": null
+}
+]
+},
+{
 "title": "Bar der Vorfreu(n)de",
 "subtitle": null,
 "date": "2026-12-22",
@@ -4457,51 +4467,6 @@
 ],
 "house": "Neuneinhalb",
 "id": "fc05462127"
-},
-{
-"title": "Salsa-Abend",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": "2027-01-27",
-"time": "21:15",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Club & Party",
-"tags": [
-"Salsa",
-"Tanz",
-"Campus"
-],
-"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
-"price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm",
-"sources": [
-"Glashaus e.V."
-],
-"house": "Glashaus",
-"id": "91f02aa2f0",
-"termine": [
-{
-"date": "2026-12-22",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2027-01-27",
-"time": "21:15",
-"hinweis": null
-}
-]
 },
 {
 "title": "Posaunenchor Hummeltal",
@@ -4849,6 +4814,31 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Spanische Weihnacht in St. Benedikt",
+"subtitle": "Weihnachtskonzert mit dem Gitarren- und Mandolinenensemble „Vielsaitig“",
+"date": "2026-12-27",
+"end_date": null,
+"time": null,
+"venue": "Kath. Kirche und Gemeindezentrum St. Benedikt, Odenwaldstraße 4–10",
+"organizer": "KEB St. Benedikt",
+"category": "Klassik",
+"tags": [
+"Gitarre",
+"Mandoline",
+"Weihnachtskonzert",
+"Eintritt frei"
+],
+"description": "Das Zupfensemble „Vielsaitig“ (St. Benediktzupfer) unter Leitung von Günter Münch spielt spanische Weihnachtslieder sowie Gitarrenwerke von Albéniz, Sor, Tárrega, Bach und Svoboda.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://st-benedikt-bayreuth.de/aktuelles/termine-und-veranstaltungen",
+"termine": null,
+"sources": [
+"KEB St. Benedikt"
+],
+"house": "Das Zentrum",
+"id": "98a95bc0c1"
 },
 {
 "title": "Vom Alten Fritz bis Checker Tobi – Berühmte Gäste im Opernhaus",
@@ -5711,6 +5701,31 @@
 "id": "a754b6cfd0"
 },
 {
+"title": "Lieder zur Nacht in St. Benedikt",
+"subtitle": "Konzert mit dem Ensemble Stimmglanz",
+"date": "2027-01-10",
+"end_date": null,
+"time": "17:00",
+"venue": "Kath. Kirche und Gemeindezentrum St. Benedikt, Odenwaldstraße 4–10",
+"organizer": "KEB St. Benedikt",
+"category": "Klassik",
+"tags": [
+"Kunstlied",
+"Vokalensemble",
+"Romantik bis Moderne",
+"Eintritt frei"
+],
+"description": "Das Vokalensemble Stimmglanz (vier Sängerinnen, am Klavier Larisa Eger) singt Kunstlieder von der Romantik bis zur Moderne.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://st-benedikt-bayreuth.de/aktuelles/termine-und-veranstaltungen",
+"termine": null,
+"sources": [
+"KEB St. Benedikt"
+],
+"house": "Das Zentrum",
+"id": "c6ee1acffb"
+},
+{
 "title": "Die Zauberflöte – Marionettenoper",
 "subtitle": "W. A. Mozart im Marionettentheater Operla – alle Vorstellungen ausverkauft",
 "date": "2027-01-10",
@@ -5925,7 +5940,7 @@
 "id": "263526607e"
 },
 {
-"title": "Erzählcafé: Weihnachtszeit",
+"title": "Erzählcafé: Wünsche",
 "subtitle": null,
 "date": "2027-01-13",
 "end_date": null,
@@ -5945,7 +5960,7 @@
 "vhs Bayreuth"
 ],
 "house": "RW21",
-"id": "0445b3f1ea"
+"id": "827efd0470"
 },
 {
 "title": "The Magical Music of Harry Potter – Live in Concert",
@@ -6017,6 +6032,46 @@
 ],
 "house": "Kino",
 "id": "bbac21eaf6"
+},
+{
+"title": "Tanzhaus im ZENTRUM",
+"subtitle": "Internationale Folkloretänze zum Mitmachen",
+"date": "2027-01-13",
+"end_date": "2027-02-03",
+"time": "20:00",
+"venue": "DAS ZENTRUM – Seminarraum 6 (2. OG), Äußere Badstraße 7a",
+"organizer": "Tanzhaus im ZENTRUM (Dr. Wolfgang Richter)",
+"category": "Tanz",
+"tags": [
+"Folkloretanz",
+"Mitmachen",
+"ohne Partner"
+],
+"description": "Offener Tanzabend mit überwiegend einfachen Folkloretänzen aus vielen Ländern zu Originalmusik; Partner und Vorkenntnisse sind nicht nötig.",
+"price": "4 € pro Abend (Semesterbeitrag 25 €)",
+"url": "https://region-bayreuth.de/veranstaltung/tanzhaus-im-zentrum-bayreuth-95448-d0ivv0",
+"termine": [
+{
+"date": "2027-01-13",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-27",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-03",
+"time": "20:00",
+"hinweis": null
+}
+],
+"sources": [
+"Tanzhaus im ZENTRUM (nur Stadt, Land, Leben)"
+],
+"house": "Das Zentrum",
+"id": "dc87b1527a"
 },
 {
 "title": "Roland Jankowsky – Krimilesung „Wenn Overbeck kommt“",
@@ -7171,7 +7226,7 @@
 "title": "Allgemeine Führung durch das Friedrichsforum",
 "subtitle": "Das Friedrichsforum erleben, entdecken und verstehen",
 "date": "2027-01-25",
-"end_date": null,
+"end_date": "2027-02-15",
 "time": "17:00",
 "venue": "Friedrichsforum",
 "organizer": "Friedrichsforum",
@@ -7188,7 +7243,19 @@
 "Friedrichsforum"
 ],
 "house": "Friedrichsforum",
-"id": "2988345583"
+"id": "2988345583",
+"termine": [
+{
+"date": "2027-01-25",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-15",
+"time": "17:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Bridgerton – Musik bei Kerzenschein",
@@ -7775,7 +7842,7 @@
 "handgemacht"
 ],
 "description": "Vier Musiker aus Nordostoberfranken spielen Rock- und Popsongs vom Klassiker bis zum fast vergessenen Stück, frei interpretiert statt originalgetreu nachgespielt. Der Bechersaal ist nicht barrierefrei.",
-"price": null,
+"price": "ab 28,30 €",
 "url": "https://www.motion-kommunikation.de/event/frankorigines-mir-welln-doch-bluss-spilln/",
 "termine": null,
 "sources": [
@@ -8234,6 +8301,30 @@
 "id": "433a79f16f"
 },
 {
+"title": "Erzählcafé: Feste & Feierlichkeiten",
+"subtitle": null,
+"date": "2027-02-10",
+"end_date": null,
+"time": "14:30",
+"venue": "RW21 Stadtbibliothek – Kreativwerkstatt (EG), Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Literatur",
+"tags": [
+"Erzählcafé",
+"Erinnerungen",
+"Gespräch"
+],
+"description": "Monatliche Gesprächsrunde mit Wolfgang Roth, in der bei Kaffee und Kuchen Erinnerungen zum Thema Feste und Feierlichkeiten ausgetauscht werden.",
+"price": null,
+"url": "https://region-bayreuth.de/veranstaltung/erzaehlcafe-bayreuth-95444-pjr6k9",
+"termine": null,
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "bdaed5796e"
+},
+{
 "title": "Öffentliche Führung: A. D. Trantenroth – Objekte und Gedanken aus dem Künstlernachlass",
 "subtitle": "Mit Dr. Beatrice Trost",
 "date": "2027-02-10",
@@ -8329,6 +8420,30 @@
 ],
 "house": "Steingraeber Haus",
 "id": "190212e366"
+},
+{
+"title": "27. kontrast Filmfest",
+"subtitle": null,
+"date": "2027-02-12",
+"end_date": "2027-02-14",
+"time": "19:00",
+"venue": "DAS ZENTRUM, Äußere Badstraße 7a",
+"organizer": "kontrast Filmfest",
+"category": "Film",
+"tags": [
+"Kurzfilm",
+"Filmfestival",
+"Wettbewerb"
+],
+"description": "Das Bayreuther Kurzfilmfestival zeigt an drei Tagen ausgewählte Kurzfilme in mehreren Programmblöcken, dazu ein Rahmenprogramm. Der Eröffnungsblock beginnt am Freitag um 19 Uhr; das Programm erscheint im Januar.",
+"price": "Einzelkarte 7 € (Studierende 5 €), Viererkarte 25 € (Studierende 17 €)",
+"url": "https://www.kontrast-filmfest.de/",
+"termine": null,
+"sources": [
+"kontrast Filmfest"
+],
+"house": "Das Zentrum",
+"id": "7e3ce6c2d7"
 },
 {
 "title": "Zwischen Himmel und Unendlichkeit",
