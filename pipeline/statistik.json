@@ -1,8 +1,8 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-16T00:28+01:00",
+ "abgerufen": "2026-12-16T15:37+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 0,
+ "heute_bis_abruf": 9,
  "gestern": {
   "von": "2026-12-15",
   "bis": "2026-12-15",
@@ -308,11 +308,11 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 171
+    "besucher": 175
    },
    {
     "name": "Safari",
-    "besucher": 158
+    "besucher": 163
    },
    {
     "name": "Firefox",
@@ -322,19 +322,19 @@
   "systeme": [
    {
     "name": "iOS",
-    "besucher": 143
+    "besucher": 147
    },
    {
     "name": "Android",
-    "besucher": 126
+    "besucher": 128
    },
    {
     "name": "Windows",
-    "besucher": 64
+    "besucher": 66
    },
    {
     "name": "macOS",
-    "besucher": 21
+    "besucher": 22
    },
    {
     "name": "Linux",
@@ -344,7 +344,7 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 264
+    "besucher": 270
    },
    {
     "name": "",
@@ -352,11 +352,11 @@
    },
    {
     "name": "",
-    "besucher": 63
+    "besucher": 65
    },
    {
     "name": "",
-    "besucher": 14
+    "besucher": 15
    },
    {
     "name": "",
@@ -366,7 +366,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 343
+    "besucher": 352
    },
    {
     "name": "United States",
