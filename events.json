@@ -1051,9 +1051,17 @@
 {
 "name": "Motion – Leselust 2027",
 "url": "https://www.motion-kommunikation.de/events/kategorie/literatur/leselust-2027/"
+},
+{
+"name": "Evang.-Luth. Kirchengemeinde St. Johannis (Lieder auf Kanz)",
+"url": "https://www.stjohannis-bayreuth.de/"
+},
+{
+"name": "Evang.-reformierte Gemeinde – Terminliste",
+"url": "https://reformiert-bayreuth.de/termine/liste/"
 }
 ],
-"updated": "2026-12-18T01:00+01:00",
+"updated": "2026-12-19T00:52+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1200,30 +1208,6 @@
 ],
 "house": "Iwalewahaus",
 "id": "36f742ccbb"
-},
-{
-"title": "The Creative Life of Research: Encounters with African Worlds",
-"subtitle": "Ausstellung der Graduiertenschule BIGSAS",
-"date": "2026-10-28",
-"end_date": "2026-12-18",
-"time": null,
-"venue": "Universität Bayreuth – FZA (Forschungszentrum Afrika), Iwalewa Gallery",
-"organizer": "BIGSAS / Exzellenzcluster Africa Multiple, Universität Bayreuth",
-"category": "Ausstellung",
-"tags": [
-"Afrika",
-"Wissenschaft",
-"Universität"
-],
-"description": "Ausstellung der Bayreuth International Graduate School of African Studies, die Forschung zu afrikanischen Lebenswelten in kreativer Form zeigt. Öffnungszeiten sind nicht veröffentlicht.",
-"price": null,
-"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2026-10-28_BIGSAS-Exhibition/index.html",
-"termine": null,
-"sources": [
-"Exzellenzcluster Africa Multiple, Universität Bayreuth"
-],
-"house": "Iwalewahaus",
-"id": "dd10136ae0"
 },
 {
 "title": "Der Welt eine Bühne",
@@ -1450,7 +1434,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-18",
+"date": "2026-12-19",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1473,13 +1457,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "51cd66af05",
+"id": "3153c1f7ff",
 "termine": [
-{
-"date": "2026-12-18",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-19",
 "time": "10:30",
@@ -1566,728 +1545,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Bilderbuchkino im Dezember: Drachenstarke Weihnachtsnacht",
-"subtitle": "Für Kinder ab 4 Jahren",
-"date": "2026-12-18",
-"end_date": null,
-"time": "15:00",
-"venue": "RW21 Stadtbibliothek – Black Box (UG), Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Kinder & Familie",
-"tags": [
-"Bilderbuchkino",
-"Weihnachten",
-"ab 4 Jahren"
-],
-"description": "Halbstündiges Bilderbuchkino mit der gereimten Weihnachtsgeschichte von Stefan Gemmel und Stefanie Reich über einen Drachen, der die Waldtiere heimlich beschenkt.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/bilderbuchkino-im-dezember-kinder-4-jahren-bayreuth-95444-ursgdy",
-"termine": null,
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "ed0df3ac08"
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-12-18",
-"end_date": "2027-02-14",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-24",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-14",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "54ccaeaaa8"
-},
-{
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": "2027-01-03",
-"time": "16:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "eeac45e556",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "16:00",
-"hinweis": "Premiere"
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-12-18",
-"end_date": "2026-12-29",
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "a1e297b491",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Mit-Sing-Projekt „LichtBlick“ – Adventskonzert",
-"subtitle": "Kirchenchor der Christuskirche mit Projektsängerinnen und -sängern",
-"date": "2026-12-18",
-"end_date": null,
-"time": "18:00",
-"venue": "Gemeindesaal der Christuskirche Bayreuth, Nibelungenstraße 2",
-"organizer": "Ev.-Luth. Kirchengemeinde Christuskirche Bayreuth",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Advent",
-"Mitsingprojekt"
-],
-"description": "Der Kirchenchor der Christuskirche präsentiert zusammen mit den Teilnehmenden seines offenen Mitsingprojekts ein adventliches Chorprogramm, das seit November geprobt wurde.",
-"price": null,
-"url": "https://christuskirche-bayreuth.de/mit-sing-projekt-lichtblick",
-"termine": null,
-"sources": [
-"Christuskirche Bayreuth"
-],
-"house": "Kirchen",
-"id": "fcd837f5a2"
-},
-{
-"title": "LOVEBEATZ im Liebesbier",
-"subtitle": "Bar-DJing",
-"date": "2026-12-18",
-"end_date": null,
-"time": "18:00",
-"venue": "Liebesbier (Maisel & Friends) – Barbereich, Andreas-Maisel-Weg 1",
-"organizer": "Liebesbier",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Bar",
-"Afterwork",
-"Bar-DJ"
-],
-"description": "DJ Yanwave legt ab 18 Uhr im Rahmen der After-Work-Reihe „Sunset“ im Liebesbier auf.",
-"price": null,
-"url": "https://www.maiselandfriends.com/de/termine-und-events/alle-events/sunset-im-liebesbier-041226-5245/",
-"sources": [
-"Maisel & Friends / Liebesbier"
-],
-"house": "Liebesbier",
-"id": "a3a10fbc83",
-"hinweis": "DJ Yanwave"
-},
-{
-"title": "Adventssingen der Gruppe Luther",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": null,
-"time": "18:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Adventslieder",
-"Chor",
-"Christkindlesmarkt"
-],
-"description": "Sängerinnen und Sänger des Evang.-Luth. Dekanats Bayreuth singen an vier Freitagabenden Advents- und Weihnachtslieder (27.11., 4.12., 11.12., 18.12.).",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/adventssingen-gruppe-luther-bayreuth-95444-fbjod3",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)",
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "35f7ac99d4"
-},
-{
-"title": "Die lebendige Linie: Aktzeichnen",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": null,
-"time": "18:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e.V.",
-"category": "Ausstellung",
-"tags": [
-"Zeichnen",
-"Aktmodell",
-"Mitmachen"
-],
-"description": "Freies Zeichnen nach Aktmodell mit wechselnden Kurz- und Langposen, ohne Anleitung, bis etwa 20.30 Uhr. Material selbst mitbringen, Einlass von 18.30 bis 18.45 Uhr.",
-"price": "5 €",
-"url": "https://www.neuneinhalb.org/veranstaltungen/die-lebendige-linie-aktzeichnen-39/edate/2026-12-18",
-"sources": [
-"Neuneinhalb e. V."
-],
-"house": "Neuneinhalb",
-"id": "ae888a8ed2"
-},
-{
-"title": "Vereinsabend: Von Maurenbrunnen und Weinbrunnen – Jakobsweg in Spanien (Teil 2)",
-"subtitle": "Bildvortrag von Michael Thein",
-"date": "2026-12-18",
-"end_date": null,
-"time": "19:00",
-"venue": "Evangelisches Gemeindehaus Bayreuth-Altstadt (Erlöserkirche), Dietrich-Bonhoeffer-Straße 1",
-"organizer": "Fichtelgebirgsverein, Ortsgruppe Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Reisebericht",
-"Jakobsweg",
-"Bildvortrag"
-],
-"description": "Zweiter Teil des Bildvortrags über den spanischen Jakobsweg, diesmal von Puente la Reina nach Logroño. Eintritt frei, Spenden erbeten.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://www.fichtelgebirgsverein-bayreuth.de/wanderungen",
-"sources": [
-"Fichtelgebirgsverein Bayreuth"
-],
-"house": "Kirchen",
-"id": "9c49f3a9ae"
-},
-{
-"title": "Lieder auf Kanz: Hannes Wölfel und Stefan Haußner",
-"subtitle": "Songs und Stories",
-"date": "2026-12-18",
-"end_date": null,
-"time": "19:30",
-"venue": "Neues Gemeindehaus St. Johannis, Altentrebgastplatz 4",
-"organizer": "Gemeindeförderverein St. Johannis e. V.",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Akustik",
-"Weihnachtslieder",
-"Singer-Songwriter"
-],
-"description": "Akustikkonzert der neuen Reihe „Lieder auf Kanz“: Hannes Wölfel und Stefan Haußner verbinden Weihnachtslieder, Popsongs und eigene Stücke mit Geschichten.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://region-bayreuth.de/veranstaltung/lieder-kanz-hannes-woelfel-stefan-haussner-bayreuth-95448-73m1q7",
-"termine": null,
-"sources": [
-"Gemeindeförderverein St. Johannis (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "0ee57a8a54"
-},
-{
-"title": "Der Messias",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": "2027-01-10",
-"time": "20:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Weihnachten",
-"Zwei-Personen-Stück"
-],
-"description": "Komödie, in der zwei Darsteller die ganze Weihnachtsgeschichte allein spielen wollen und dabei im Chaos landen.",
-"price": "12–22 €",
-"url": "https://dienaturbuehne.de/produkt/der-messias-2026-11-27/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "a6024d5ecf",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Die Verwirrungen des Zöglings Törless",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": "2027-02-18",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
-"organizer": "Studiobühne Bayreuth e.V.",
-"category": "Theater",
-"tags": [
-"Musil",
-"Schauspiel",
-"Romanadaption"
-],
-"description": "Uraufführung von Uwe Hoppes Bühnenfassung nach Robert Musils Roman über Demütigung und Gewalt unter Internatsschülern.",
-"price": "20 €, ermäßigt 13 €",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2164&collection_code=produktionen",
-"sources": [
-"Studiobühne Bayreuth"
-],
-"house": "Studiobühne",
-"id": "a19786cfce",
-"hinweis": "Premiere",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "20:00",
-"hinweis": "Premiere"
-},
-{
-"date": "2026-12-27",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-19",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-24",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-28",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-02-03",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-02-18",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "HUEBNOTIX & The Red River Horns",
-"subtitle": "The X-Mas Concerts",
-"date": "2026-12-18",
-"end_date": "2026-12-20",
-"time": "20:00",
-"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
-"organizer": "DAS ZENTRUM Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Weihnachtskonzert",
-"Coverband",
-"Bläser"
-],
-"description": "Die Bayreuther Band HUEBNOTIX spielt ihr traditionelles Weihnachtskonzert, diesmal verstärkt durch den Bläsersatz Red River Horns mit Trompete, Posaune und Saxophon. Drei Konzerte (18., 19. und Zusatztermin 20. Dezember), jeweils 20 Uhr, Einlass 19 Uhr. Die Konzerte am 18. und 19. Dezember sind ausverkauft.",
-"price": "33,81 €",
-"url": "https://www.das-zentrum.de/veranstaltung/huebnotix-the-red-river-horns-the-x-mas-concerts/",
-"sources": [
-"DAS ZENTRUM"
-],
-"house": "Das Zentrum",
-"id": "50007d4671",
-"termine": [
-{
-"date": "2026-12-18",
-"time": "20:00",
-"hinweis": "ausverkauft"
-},
-{
-"date": "2026-12-19",
-"time": "20:00",
-"hinweis": "ausverkauft"
-},
-{
-"date": "2026-12-20",
-"time": "20:00",
-"hinweis": "Zusatztermin"
-}
-]
-},
-{
-"title": "Auftritt des Sängers Michael Lane",
-"subtitle": null,
-"date": "2026-12-18",
-"end_date": null,
-"time": "20:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Christkindlesmarkt",
-"Gesang",
-"Live"
-],
-"description": "Der Sänger Michael Lane tritt eine Stunde lang auf der Aktionsbühne des Christkindlesmarkts auf.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/auftritt-saengers-michael-lane-bayreuth-95444-64q67l",
-"sources": [
-"Stadt Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "410d63a855"
-},
-{
-"title": "Frisco Meets Techno",
-"subtitle": "mit Milan Milano und DJ Patrick Hero",
-"date": "2026-12-18",
-"end_date": null,
-"time": "23:00",
-"venue": "Club Frisco, Bamberger Straße 27",
-"organizer": null,
-"category": "Club & Party",
-"tags": [
-"Club",
-"Live-Auftritt"
-],
-"description": "Milan Milano und DJ Patrick Hero legen im Club Frisco Techno auf, Einlass ab 23 Uhr. Die Angaben stammen von Ticket- und Veranstaltungsportalen, eine Ankündigung des Clubs liegt nicht vor.",
-"price": null,
-"url": "https://www.frankfurtticket.de/tickets/frisco-meets-techno-4270237.22321057/",
-"termine": null,
-"sources": [
-"Hinweis: Frankfurt Ticket (Eventim)"
-],
-"house": "Clubs",
-"id": "835d2534fe"
-},
-{
-"title": "FABRIK pres. Felix Kröcher",
-"subtitle": "Technofabrik",
-"date": "2026-12-18",
-"end_date": null,
-"time": null,
-"venue": "FABRIK Bayreuth",
-"organizer": "FABRIK Bayreuth",
-"category": "Club & Party",
-"tags": [
-"Techno",
-"DJ",
-"Club"
-],
-"description": "Technoabend mit DJ Felix Kröcher, dazu Matt Hyber und Inkan.",
-"price": null,
-"url": "https://fabrik-bayreuth.com/events",
-"termine": null,
-"sources": [
-"FABRIK Bayreuth"
-],
-"house": "Clubs",
-"id": "70d3f5563a"
 },
 {
 "title": "Vorlesestunden für Kinder ab 4 Jahren",
@@ -2582,6 +1839,268 @@
 "id": "8b4efb703d"
 },
 {
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-12-19",
+"end_date": "2027-02-14",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-12-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-14",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "5bdbd5fc8f"
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-19",
+"end_date": "2027-01-03",
+"time": "16:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "317ba82634",
+"termine": [
+{
+"date": "2026-12-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
 "title": "Kinderzauberflöte",
 "subtitle": "Marionettentheater für Kinder",
 "date": "2026-12-19",
@@ -2717,6 +2236,47 @@
 ]
 },
 {
+"title": "DJ-Abende im Winterdorf",
+"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
+"date": "2026-12-19",
+"end_date": "2026-12-29",
+"time": "19:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Schlager",
+"Charts",
+"Eintritt frei"
+],
+"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
+"price": "Eintritt frei",
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "bf2454cf9f",
+"termine": [
+{
+"date": "2026-12-19",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Weihnachtskonzert: Joy in Belief",
 "subtitle": "Gospelchor Joy in Belief",
 "date": "2026-12-19",
@@ -2787,6 +2347,41 @@
 ],
 "house": "Friedrichsforum",
 "id": "5b5a13eea7"
+},
+{
+"title": "HUEBNOTIX & The Red River Horns",
+"subtitle": "The X-Mas Concerts",
+"date": "2026-12-19",
+"end_date": "2026-12-20",
+"time": "20:00",
+"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
+"organizer": "DAS ZENTRUM Bayreuth",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Weihnachtskonzert",
+"Coverband",
+"Bläser"
+],
+"description": "Die Bayreuther Band HUEBNOTIX spielt ihr traditionelles Weihnachtskonzert, diesmal verstärkt durch den Bläsersatz Red River Horns mit Trompete, Posaune und Saxophon. Drei Konzerte (18., 19. und Zusatztermin 20. Dezember), jeweils 20 Uhr, Einlass 19 Uhr. Die Konzerte am 18. und 19. Dezember sind ausverkauft.",
+"price": "33,81 €",
+"url": "https://www.das-zentrum.de/veranstaltung/huebnotix-the-red-river-horns-the-x-mas-concerts/",
+"sources": [
+"DAS ZENTRUM"
+],
+"house": "Das Zentrum",
+"id": "70c5abaa93",
+"termine": [
+{
+"date": "2026-12-19",
+"time": "20:00",
+"hinweis": "ausverkauft"
+},
+{
+"date": "2026-12-20",
+"time": "20:00",
+"hinweis": "Zusatztermin"
+}
+]
 },
 {
 "title": "Tannöd – Ein Kriminalfall",
@@ -3234,6 +2829,52 @@
 ],
 "house": "Kirchen",
 "id": "bfe9513c7b"
+},
+{
+"title": "Der Messias",
+"subtitle": null,
+"date": "2026-12-20",
+"end_date": "2027-01-10",
+"time": "17:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Weihnachten",
+"Zwei-Personen-Stück"
+],
+"description": "Komödie, in der zwei Darsteller die ganze Weihnachtsgeschichte allein spielen wollen und dabei im Chaos landen.",
+"price": "12–22 €",
+"url": "https://dienaturbuehne.de/produkt/der-messias-2026-11-27/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "b3ade827c4",
+"termine": [
+{
+"date": "2026-12-20",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "17:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Weihnachtssingen im Städtischen Stadion",
@@ -4089,6 +3730,77 @@
 ],
 "house": "Kirchen",
 "id": "98a95bc0c1"
+},
+{
+"title": "Die Verwirrungen des Zöglings Törless",
+"subtitle": null,
+"date": "2026-12-27",
+"end_date": "2027-02-18",
+"time": "17:00",
+"venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
+"organizer": "Studiobühne Bayreuth e.V.",
+"category": "Theater",
+"tags": [
+"Musil",
+"Schauspiel",
+"Romanadaption"
+],
+"description": "Uraufführung von Uwe Hoppes Bühnenfassung nach Robert Musils Roman über Demütigung und Gewalt unter Internatsschülern.",
+"price": "20 €, ermäßigt 13 €",
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2164&collection_code=produktionen",
+"sources": [
+"Studiobühne Bayreuth"
+],
+"house": "Studiobühne",
+"id": "0f79804ba4",
+"hinweis": "Premiere",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-19",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-28",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-03",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-18",
+"time": "20:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Annäherung an Rainer Maria Rilke",
@@ -5091,6 +4803,30 @@
 "id": "a754b6cfd0"
 },
 {
+"title": "Lieder auf Kanz: Neujahrskonzert",
+"subtitle": null,
+"date": "2027-01-10",
+"end_date": null,
+"time": "17:00",
+"venue": "Katharina-von-Bora-Kirche Bayreuth",
+"organizer": "Gemeindeförderverein und Evang.-Luth. Kirchengemeinde St. Johannis",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Liedermacher",
+"Neujahr",
+"Kirchengemeinde"
+],
+"description": "Neujahrskonzert der neuen Reihe „Lieder auf Kanz“ der Kirchengemeinde St. Johannis. Mitwirkende und Eintritt sind noch nicht bekannt gegeben.",
+"price": null,
+"url": "https://www.stjohannis-bayreuth.de/",
+"termine": null,
+"sources": [
+"Evang.-Luth. Kirchengemeinde St. Johannis (Termin laut Sonntagsblatt)"
+],
+"house": "Kirchen",
+"id": "490d960727"
+},
+{
 "title": "Lieder zur Nacht in St. Benedikt",
 "subtitle": "Konzert mit dem Ensemble Stimmglanz",
 "date": "2027-01-10",
@@ -5280,6 +5016,30 @@
 ],
 "house": "Kunstmuseum",
 "id": "b1ff5f452e"
+},
+{
+"title": "Exkursion ins Bayreuther Stadtarchiv",
+"subtitle": "Offener Arbeitskreis Familiengeschichtsforschung",
+"date": "2027-01-12",
+"end_date": null,
+"time": "17:30",
+"venue": "Stadtarchiv Bayreuth, Seestraße 1",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Führung",
+"tags": [
+"Stadtarchiv",
+"Familienforschung",
+"Stadtgeschichte"
+],
+"description": "Archivleiterin Carolin Baumann gibt Einblick in die Arbeit des Stadtarchivs und zeigt Wege der historischen und familiengeschichtlichen Recherche. Anmeldung bis 07.01.2027 beim EBW.",
+"price": "Eintritt frei, Spenden erwünscht",
+"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/exkursion-ins-bayreuther-stadtarchiv/",
+"termine": null,
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Weitere Orte",
+"id": "f065f1abba"
 },
 {
 "title": "Führung durch die Ausstellung „Beyond the Sweet and Obvious“",
@@ -6013,6 +5773,30 @@
 "id": "d414f1bb19"
 },
 {
+"title": "Stadtball Bayreuth 2027",
+"subtitle": null,
+"date": "2027-01-16",
+"end_date": null,
+"time": "20:00",
+"venue": "Markgrafen-Säle (ehem. Webatex-Halle), Tunnelstraße 6",
+"organizer": "Bayreuth Event und Festival e.V.",
+"category": "Club & Party",
+"tags": [
+"Ball",
+"Tanz",
+"Livemusik"
+],
+"description": "Ein Verein Bayreuther Ehrenamtlicher richtet den Stadtball aus, weil der städtische Ball der Stadt 2027 ausfällt. Es spielen JJFETZERANDFRIENDS und die KingSize Combo in zwei Sälen, dazu ein DJ.",
+"price": "ab 39 €",
+"url": "https://www.reservix.de/p/reservix/event/2625070",
+"termine": null,
+"sources": [
+"Bayreuth Event und Festival e.V. (nur Ticketshop Reservix)"
+],
+"house": "Weitere Orte",
+"id": "6fab322dfa"
+},
+{
 "title": "Persische Kunst",
 "subtitle": "Die Schönheit orientalischer Ornamente entdecken",
 "date": "2027-01-17",
@@ -6065,7 +5849,7 @@
 "title": "Abendglanz",
 "subtitle": "Sonntagabende mit Livemusik und Impulsen zum Thema „echter Wohlstand“",
 "date": "2027-01-17",
-"end_date": null,
+"end_date": "2027-02-14",
 "time": "18:00",
 "venue": "Ev.-reformierte Kirche, Erlanger Straße 29",
 "organizer": "Evangelisch-reformierte Gemeinde Bayreuth / Andy Lang",
@@ -6082,7 +5866,19 @@
 "Evangelisch-reformierte Gemeinde Bayreuth"
 ],
 "house": "Kirchen",
-"id": "a4fa84be64"
+"id": "a4fa84be64",
+"termine": [
+{
+"date": "2027-01-17",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2027-02-14",
+"time": "18:00",
+"hinweis": null
+}
+]
 },
 {
 "subtitle": null,
@@ -8186,7 +7982,7 @@
 ],
 "description": "Die US-Band Snake Wine spielt energiegeladenen Garage- und Proto-Punk mit Rock-'n'-Roll-Einschlag; Konzert im Rahmen ihrer Europatournee. Einlass ab 19 Uhr, Beginn gegen 20:30 Uhr.",
 "price": "Zahl, was du kannst",
-"url": "https://www.schoko-bayreuth.de/event/concert-dates-2027/",
+"url": "https://www.schoko-bayreuth.de/event/konzert-snake-wine-usa/",
 "termine": null,
 "sources": [
 "Schokofabrik Bayreuth"
@@ -8702,6 +8498,30 @@
 "id": "33e06a360d"
 },
 {
+"title": "„Italien übertrifft alles, was man mir darüber gesagt hat“",
+"subtitle": "Wilhelmine von Bayreuth und Friedrich II. im Briefdialog über die Italienreise der Markgräfin",
+"date": "2027-02-18",
+"end_date": null,
+"time": "19:30",
+"venue": "Kunstmuseum Bayreuth – Historischer Sitzungssaal, Maximilianstraße 33",
+"organizer": "Historischer Verein für Oberfranken",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Wilhelmine",
+"Briefe"
+],
+"description": "Prof. Dr. Günter Berger und Angela Danner lesen aus den Briefen, die Markgräfin Wilhelmine und ihr Bruder Friedrich II. über ihre Italienreise wechselten.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/italien-uebertrifft-alles-man-gesagt-hat-wilhelmine-v-bth-u-friedrich-ii-im-briefdialog-ueber-italienreise-2m4h3x",
+"termine": null,
+"sources": [
+"Historischer Verein für Oberfranken (nur Stadt, Land, Leben)"
+],
+"house": "Kunstmuseum",
+"id": "1f3f1f58d2"
+},
+{
 "title": "Matthias Brandt & Jens Thomas",
 "subtitle": "„PSYCHO – Fantasie über das kalte Entsetzen“ – Eine Wort-Musik-Collage",
 "date": "2027-02-18",
@@ -8773,6 +8593,79 @@
 ],
 "house": "Becher Bräu",
 "id": "3cc5deceb2"
+},
+{
+"title": "Generation 50Plus Kunst",
+"subtitle": "Ein Freitagnachmittag bei Kunst und Kaffee",
+"date": "2027-02-19",
+"end_date": null,
+"time": "14:00",
+"venue": "Kunstmuseum Bayreuth – Ausstellungshalle im Neuen Rathaus, Luitpoldplatz 13",
+"organizer": "Kunstmuseum Bayreuth",
+"category": "Führung",
+"tags": [
+"Kunstmuseum",
+"Generation 50+",
+"Trantenroth",
+"Kaffee"
+],
+"description": "Rundgang mit Dr. Beatrice Trost durch die Trantenroth-Ausstellung für Menschen ab 50, danach Gespräch über das Gesehene bei Kaffee und Kuchen (bis etwa 18 Uhr).",
+"price": "5 € (Kaffee nicht inbegriffen)",
+"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-kunst-und-kaffee-20270219-1400",
+"termine": null,
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "e317c40526"
+},
+{
+"title": "Mamaladnamala – Die Impro-Show",
+"subtitle": null,
+"date": "2027-02-19",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "Mamaladnamala",
+"category": "Theater",
+"tags": [
+"Improtheater",
+"Comedy",
+"Mamaladnamala"
+],
+"description": "Die Bayreuther Improgruppe Mamaladnamala spielt Szenen, die aus Vorgaben des Publikums spontan entstehen.",
+"price": "11,34 €",
+"url": "https://www.das-zentrum.de/veranstaltung/mamaladnamala-die-impro-show-6/",
+"termine": null,
+"sources": [
+"Das Zentrum"
+],
+"house": "Das Zentrum",
+"id": "3645701b76"
+},
+{
+"title": "Comedyflash – Die Stand-up-Comedy-Show",
+"subtitle": null,
+"date": "2027-02-19",
+"end_date": null,
+"time": "20:00",
+"venue": "Liebesbier – Brausaal, Andreas-Maisel-Weg 1",
+"organizer": null,
+"category": "Kabarett & Comedy",
+"tags": [
+"Stand-up",
+"Comedy",
+"Mixed Show"
+],
+"description": "Monatlicher Stand-up-Abend mit mehreren Comedians im Brausaal von Maisel & Friends.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/comedy-flash-190227-5380/",
+"termine": null,
+"sources": [
+"Maisel & Friends / Liebesbier"
+],
+"house": "Liebesbier",
+"id": "d6b242fc86"
 }
 ]
 }
