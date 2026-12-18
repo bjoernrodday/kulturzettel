@@ -1043,9 +1043,17 @@
 {
 "name": "Hochschule für ev. Kirchenmusik – Startseite (nächste Termine)",
 "url": "https://www.hfk-bayreuth.de/"
+},
+{
+"name": "Motion – Becherbräu",
+"url": "https://www.motion-kommunikation.de/events/kategorie/becherbraeu/liste/"
+},
+{
+"name": "Motion – Leselust 2027",
+"url": "https://www.motion-kommunikation.de/events/kategorie/literatur/leselust-2027/"
 }
 ],
-"updated": "2026-12-17T00:49+01:00",
+"updated": "2026-12-18T01:00+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1269,29 +1277,6 @@
 "id": "46423ecb83"
 },
 {
-"title": "Die »Schönsten Deutschen Bücher« 2026",
-"subtitle": "Ausstellung der Stiftung Buchkunst",
-"date": "2026-11-17",
-"end_date": "2026-12-17",
-"time": "10:00",
-"venue": "RW21 Stadtbibliothek – Galerie (1. OG), Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek mit der Stiftung Buchkunst",
-"category": "Ausstellung",
-"tags": [
-"Buchgestaltung",
-"Typografie",
-"Buchkunst"
-],
-"description": "Gezeigt werden die 25 von der Stiftung Buchkunst prämierten, am besten gestalteten Bücher des Jahres aus fünf Kategorien von Belletristik bis Kinderbuch. Zu den Öffnungszeiten der Bibliothek.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/ausstellung-schoensten-deutschen-buecher-2026-bayreuth-95444-q1b2ya",
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "d195e686bf"
-},
-{
 "title": "#NahAmMensch – Gemeinschaftsausstellung von KunstHERZ",
 "subtitle": "Kunst im Klinikum Bayreuth",
 "date": "2026-11-19",
@@ -1438,60 +1423,34 @@
 "id": "836bf0b874"
 },
 {
-"title": "Drei Nüsse für Aschenbrödel",
-"subtitle": null,
+"title": "Frau Stemmler's wundersame Weihnachtswelt",
+"subtitle": "DIY-Ausstellung von Gabriele Stemmler",
 "date": "2026-12-17",
-"end_date": "2027-01-09",
-"time": "10:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Kinder & Familie",
+"end_date": "2026-12-26",
+"time": "19:00",
+"venue": "Jean Paul Artspace, Friedrichstraße 5",
+"organizer": "Jean Paul Kulturverein Bayreuth",
+"category": "Ausstellung",
 "tags": [
-"Märchen",
-"Familienstück",
-"Wintermärchen"
+"Handarbeit",
+"Puppen",
+"Weihnachten",
+"Familie"
 ],
-"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
-"price": "10–15 €",
-"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
+"description": "Gabriele Stemmler aus der Bayreuther Spielwarenhändler-Familie zeigt Puppen, Filz-, Strick- und Stickarbeiten aus rund 80 Jahren; zu den Stücken gibt es per QR-Code abrufbare Geschichten. Vernissage am 17.12. um 19 Uhr, danach 18.–23.12. und 26.12. täglich 14–18 Uhr, Mittwoch bis Freitag zusätzlich 18–22 Uhr.",
+"price": null,
+"url": "https://jean-paul-kulturverein.de/portfolio-items/die-wundersame-weihnachtswelt-im-jean-paul-artspace/",
+"termine": null,
 "sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
+"Jean Paul Kulturverein Bayreuth"
 ],
-"house": "Kulturbühne Reichshof",
-"id": "d013b0c31f",
-"termine": [
-{
-"date": "2026-12-17",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "15:00",
-"hinweis": null
-}
-]
+"house": "Weitere Orte",
+"id": "8948594328"
 },
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-17",
+"date": "2026-12-18",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1514,13 +1473,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "af5229f180",
+"id": "51cd66af05",
 "termine": [
-{
-"date": "2026-12-17",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-18",
 "time": "10:30",
@@ -1612,245 +1566,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Spieletreff",
-"subtitle": "Offene Runde für Karten- und Brettspiele",
-"date": "2026-12-17",
-"end_date": null,
-"time": "14:00",
-"venue": "Bürgerbegegnungsstätte, Am Sendelbach 1–3",
-"organizer": "Stadt Bayreuth – Seniorenamt",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Kartenspiele",
-"Senioren"
-],
-"description": "Offener Spielenachmittag in der Bürgerbegegnungsstätte mit Karten-, Brett- und Würfelspielen, jeden Donnerstag von 14 bis 16 Uhr.",
-"price": null,
-"url": "https://region-bayreuth.de/veranstaltung/spieletreff-bayreuth-95445-jjcqqo",
-"sources": [
-"Stadt Bayreuth – Seniorenamt (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "40f14216b3"
-},
-{
-"title": "Weihnachtslieder – Auftritt der Mittelschule Bayreuth-Altstadt",
-"subtitle": null,
-"date": "2026-12-17",
-"end_date": null,
-"time": "17:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Kinder & Familie",
-"tags": [
-"Schule",
-"Weihnachtslieder",
-"Christkindlesmarkt"
-],
-"description": "Schülerinnen und Schüler der Mittelschule Bayreuth-Altstadt tragen Weihnachtslieder, kleine Geschichten und Gedichte auf der Aktionsbühne vor.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/weihnachtslieder-auftritt-mittelschule-bayreuth-altstadt-bayreuth-95444-g6ah5u",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "67459b7f2c"
-},
-{
-"title": "Keplerband – Johannes-Kepler-Realschule",
-"subtitle": null,
-"date": "2026-12-17",
-"end_date": null,
-"time": "17:30",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Schulband",
-"Live-Musik",
-"Christkindlesmarkt"
-],
-"description": "Die Schulband der Johannes-Kepler-Realschule spielt auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/keplerband-johanes-kepler-realschule-bayreuth-95444-b8zzeb",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "97eb662346"
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-12-17",
-"end_date": "2026-12-29",
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "5833512658",
-"termine": [
-{
-"date": "2026-12-17",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-18",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Gesprächskonzert: Richie Musambasi – Tambo",
-"subtitle": null,
-"date": "2026-12-17",
-"end_date": null,
-"time": "18:00",
-"venue": "Iwalewahaus, Wölfelstraße 2",
-"organizer": "Exzellenzcluster Africa Multiple, Universität Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Gesprächskonzert",
-"Afrika",
-"Musik",
-"Universität"
-],
-"description": "Lecture Concert des Musikers Richie Musambasi unter dem Titel „Tambo“ im Iwalewahaus, veranstaltet vom Exzellenzcluster Africa Multiple.",
-"price": null,
-"url": "https://www.africamultiple.uni-bayreuth.de/en/Important-Dates/2026-12-17_Concert/index.html",
-"termine": null,
-"sources": [
-"Africa Multiple (Universität Bayreuth)"
-],
-"house": "Iwalewahaus",
-"id": "42c5630993"
-},
-{
-"title": "Fairtrade-Kneipenquiz",
-"subtitle": null,
-"date": "2026-12-17",
-"end_date": null,
-"time": "18:00",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Fairtrade-Jugendbotschafterinnen der Stadt und des Landkreises Bayreuth",
-"category": "Games",
-"tags": [
-"Quiz",
-"Fairer Handel",
-"Mitmachen"
-],
-"description": "Quizabend rund um fairen Handel in der Neuneinhalb, ausgerichtet von den Fairtrade-Jugendbotschafterinnen aus Stadt und Landkreis Bayreuth. Es gibt Preise zu gewinnen.",
-"price": "frei",
-"url": "https://www.neuneinhalb.org/veranstaltungen/pubquiz-fairtrade/edate/2026-12-17",
-"sources": [
-"Fairtrade-Jugendbotschafterinnen (Einladung)"
-],
-"house": "Neuneinhalb",
-"id": "e0781d6a47"
-},
-{
-"title": "Frau Stemmler's wundersame Weihnachtswelt",
-"subtitle": "DIY-Ausstellung von Gabriele Stemmler",
-"date": "2026-12-17",
-"end_date": "2026-12-26",
-"time": "19:00",
-"venue": "Jean Paul Artspace, Friedrichstraße 5",
-"organizer": "Jean Paul Kulturverein Bayreuth",
-"category": "Ausstellung",
-"tags": [
-"Handarbeit",
-"Puppen",
-"Weihnachten",
-"Familie"
-],
-"description": "Gabriele Stemmler aus der Bayreuther Spielwarenhändler-Familie zeigt Puppen, Filz-, Strick- und Stickarbeiten aus rund 80 Jahren; zu den Stücken gibt es per QR-Code abrufbare Geschichten. Vernissage am 17.12. um 19 Uhr, danach 18.–23.12. und 26.12. täglich 14–18 Uhr, Mittwoch bis Freitag zusätzlich 18–22 Uhr.",
-"price": null,
-"url": "https://jean-paul-kulturverein.de/portfolio-items/die-wundersame-weihnachtswelt-im-jean-paul-artspace/",
-"termine": null,
-"sources": [
-"Jean Paul Kulturverein Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "8948594328"
-},
-{
-"title": "Weihnachtskonzert des Robert-Eller-Chors",
-"subtitle": "„TannenZauber“ – mit dem Posaunenchor St. Georgen",
-"date": "2026-12-17",
-"end_date": null,
-"time": "19:00",
-"venue": "Ordenskirche St. Georgen, Bayreuth",
-"organizer": "Robert-Eller-Chor Bayreuth",
-"category": "Klassik",
-"tags": [
-"Chor",
-"Weihnachten",
-"Posaunenchor"
-],
-"description": "Weihnachtskonzert „TannenZauber“ des Robert-Eller-Chors unter Leitung von Robert Eller mit adventlichen und weihnachtlichen Liedern aus verschiedenen Ländern, auch zum Mitsingen; der Posaunenchor St. Georgen wirkt mit. Die Spenden kommen dem Kinderschutzbund Bayreuth zugute.",
-"price": "Eintritt frei (Spenden erbeten)",
-"url": "https://www.robert-eller-chor.de/nächste-auftritte/",
-"sources": [
-"Robert-Eller-Chor"
-],
-"house": "Kirchen",
-"id": "db9947cd4d"
-},
-{
-"title": "Semino Rossi – Feliz Navidad Tour 2026",
-"subtitle": null,
-"date": "2026-12-17",
-"end_date": null,
-"time": "19:30",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": null,
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Schlager",
-"Weihnachten",
-"Konzert"
-],
-"description": "Der argentinische Schlagersänger Semino Rossi gastiert mit seinem weihnachtlichen Tourprogramm im Großen Saal des Friedrichsforums.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261217-semino-rossi-feliz-navidad-tour-2026",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "28b110ac75"
 },
 {
 "title": "Bilderbuchkino im Dezember: Drachenstarke Weihnachtsnacht",
@@ -2149,6 +1864,52 @@
 ]
 },
 {
+"title": "DJ-Abende im Winterdorf",
+"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
+"date": "2026-12-18",
+"end_date": "2026-12-29",
+"time": "18:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Schlager",
+"Charts",
+"Eintritt frei"
+],
+"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
+"price": "Eintritt frei",
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "a1e297b491",
+"termine": [
+{
+"date": "2026-12-18",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-22",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Mit-Sing-Projekt „LichtBlick“ – Adventskonzert",
 "subtitle": "Kirchenchor der Christuskirche mit Projektsängerinnen und -sängern",
 "date": "2026-12-18",
@@ -2226,7 +1987,7 @@
 "subtitle": null,
 "date": "2026-12-18",
 "end_date": null,
-"time": "18:45",
+"time": "18:30",
 "venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
 "organizer": "Neuneinhalb e.V.",
 "category": "Ausstellung",
@@ -2346,7 +2107,7 @@
 "title": "Die Verwirrungen des Zöglings Törless",
 "subtitle": null,
 "date": "2026-12-18",
-"end_date": "2027-02-03",
+"end_date": "2027-02-18",
 "time": "20:00",
 "venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
 "organizer": "Studiobühne Bayreuth e.V.",
@@ -2410,6 +2171,11 @@
 "date": "2027-02-03",
 "time": "20:00",
 "hinweis": null
+},
+{
+"date": "2027-02-18",
+"time": "20:00",
+"hinweis": null
 }
 ]
 },
@@ -2439,12 +2205,12 @@
 {
 "date": "2026-12-18",
 "time": "20:00",
-"hinweis": null
+"hinweis": "ausverkauft"
 },
 {
 "date": "2026-12-19",
 "time": "20:00",
-"hinweis": null
+"hinweis": "ausverkauft"
 },
 {
 "date": "2026-12-20",
@@ -2478,7 +2244,7 @@
 },
 {
 "title": "Frisco Meets Techno",
-"subtitle": "mit DJ Milan Milano",
+"subtitle": "mit Milan Milano und DJ Patrick Hero",
 "date": "2026-12-18",
 "end_date": null,
 "time": "23:00",
@@ -2489,12 +2255,12 @@
 "Club",
 "Live-Auftritt"
 ],
-"description": "DJ Milan Milano legt im Club Frisco auf. Die Angaben stammen von Veranstaltungsportalen, eine Ankündigung des Clubs liegt nicht vor.",
+"description": "Milan Milano und DJ Patrick Hero legen im Club Frisco Techno auf, Einlass ab 23 Uhr. Die Angaben stammen von Ticket- und Veranstaltungsportalen, eine Ankündigung des Clubs liegt nicht vor.",
 "price": null,
-"url": "https://app.songkick.com/metro-areas/28439-germany-bayreuth/2026",
+"url": "https://www.frankfurtticket.de/tickets/frisco-meets-techno-4270237.22321057/",
 "termine": null,
 "sources": [
-"Hinweis: Songkick"
+"Hinweis: Frankfurt Ticket (Eventim)"
 ],
 "house": "Clubs",
 "id": "835d2534fe"
@@ -4206,6 +3972,52 @@
 "id": "2de6ba4e78"
 },
 {
+"title": "Drei Nüsse für Aschenbrödel",
+"subtitle": null,
+"date": "2026-12-27",
+"end_date": "2027-01-09",
+"time": "10:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Familienstück",
+"Wintermärchen"
+],
+"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
+"price": "10–15 €",
+"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "8524113081",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Disney-Hits in Musical Dreams on Ice",
 "subtitle": null,
 "date": "2026-12-27",
@@ -4252,6 +4064,31 @@
 ],
 "house": "Becher Bräu",
 "id": "97bfd550d3"
+},
+{
+"title": "Spanische Weihnacht in St. Benedikt",
+"subtitle": "Weihnachtskonzert mit dem Gitarren- und Mandolinenensemble „Vielsaitig“",
+"date": "2026-12-27",
+"end_date": null,
+"time": "16:00",
+"venue": "Kath. Kirche St. Benedikt mit Gemeindesaal, Odenwaldstraße 4–10",
+"organizer": "KEB St. Benedikt",
+"category": "Klassik",
+"tags": [
+"Gitarre",
+"Mandoline",
+"Weihnachtskonzert",
+"Eintritt frei"
+],
+"description": "Das Zupfensemble „Vielsaitig“ (St. Benediktzupfer) unter Leitung von Günter Münch spielt spanische Weihnachtslieder sowie Gitarrenwerke von Albéniz, Sor, Tárrega, Bach und Svoboda.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://st-benedikt-bayreuth.de/aktuelles/termine-und-veranstaltungen",
+"termine": null,
+"sources": [
+"KEB St. Benedikt"
+],
+"house": "Kirchen",
+"id": "98a95bc0c1"
 },
 {
 "title": "Annäherung an Rainer Maria Rilke",
@@ -4352,31 +4189,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Spanische Weihnacht in St. Benedikt",
-"subtitle": "Weihnachtskonzert mit dem Gitarren- und Mandolinenensemble „Vielsaitig“",
-"date": "2026-12-27",
-"end_date": null,
-"time": null,
-"venue": "Gemeindesaal St. Benedikt (kath. Kirche), Odenwaldstraße 10",
-"organizer": "KEB St. Benedikt",
-"category": "Klassik",
-"tags": [
-"Gitarre",
-"Mandoline",
-"Weihnachtskonzert",
-"Eintritt frei"
-],
-"description": "Das Zupfensemble „Vielsaitig“ (St. Benediktzupfer) unter Leitung von Günter Münch spielt spanische Weihnachtslieder sowie Gitarrenwerke von Albéniz, Sor, Tárrega, Bach und Svoboda. Beginn laut Website der Pfarrei 16 Uhr, laut Stadt, Land, Leben 17 Uhr.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://st-benedikt-bayreuth.de/aktuelles/termine-und-veranstaltungen",
-"termine": null,
-"sources": [
-"KEB St. Benedikt"
-],
-"house": "Kirchen",
-"id": "98a95bc0c1"
 },
 {
 "title": "Vom Alten Fritz bis Checker Tobi – Berühmte Gäste im Opernhaus",
@@ -6553,6 +6365,30 @@
 "id": "d089b23362"
 },
 {
+"title": "Basiswissen Depression: Was ist Depression?",
+"subtitle": "Infoabend, vor Ort und online",
+"date": "2027-01-21",
+"end_date": null,
+"time": "19:00",
+"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte mit „Gemeinsam gegen Depression – Initiative Bayreuth“",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Gesundheit",
+"Depression",
+"Eintritt frei"
+],
+"description": "Auftakt der Reihe „Basiswissen Depression“ im neuen Jahr mit Grundinformationen zum Krankheitsbild für Betroffene und Angehörige; hybrid, ohne Anmeldung (19–20.30 Uhr).",
+"price": "Eintritt frei, Spenden erwünscht",
+"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
+"termine": null,
+"sources": [
+"EBW Oberfranken-Mitte (Programmheft Herbst/Winter 2026/27)"
+],
+"house": "Weitere Orte",
+"id": "d25d8c0a92"
+},
+{
 "title": "Schreibkreis: Thoughts to Page",
 "subtitle": null,
 "date": "2027-01-21",
@@ -7911,6 +7747,30 @@
 "id": "aa582f1afb"
 },
 {
+"title": "scheitern.dreitausend",
+"subtitle": "Unentschieden für immer Tour 2027",
+"date": "2027-02-03",
+"end_date": null,
+"time": "20:00",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": null,
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Indie",
+"Punk",
+"Live-Konzert"
+],
+"description": "Die Band scheitern.dreitausend spielt auf ihrer Tour zum Album „Unentschieden für immer“ im Neuneinhalb. Angaben nur aus Veranstaltungsportalen, eine Ankündigung des Hauses lag nicht vor.",
+"price": null,
+"url": "https://www.eventfinder.de/bayreuth/veranstaltungen/februar/",
+"termine": null,
+"sources": [
+"Hinweis: eventfinder"
+],
+"house": "Neuneinhalb",
+"id": "4c2bbe9ade"
+},
+{
 "title": "Maxi Gstettenbauer – Komplett absurd",
 "subtitle": null,
 "date": "2027-02-03",
@@ -8079,6 +7939,30 @@
 "id": "d066d77938"
 },
 {
+"title": "Kissneyland – Channel your inner child",
+"subtitle": "Serienintros, Disney-Songs und Kindheitsfilme",
+"date": "2027-02-05",
+"end_date": null,
+"time": "19:00",
+"venue": "Friedrichsforum – Lounge",
+"organizer": "Friedrichsforum",
+"category": "Club & Party",
+"tags": [
+"Party",
+"Disney",
+"Kostüm"
+],
+"description": "Party für Erwachsene mit Titelmelodien aus Zeichentrickserien, Disney-Songs und Kinderfilm-Hits; Verkleidung erwünscht, mit Fotobox und Happy Hour von 19 bis 21 Uhr. Ab 18 Jahren.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20270205-kissneyland-channel-your-inner-child",
+"termine": null,
+"sources": [
+"Friedrichsforum Bayreuth"
+],
+"house": "Friedrichsforum",
+"id": "4e6b4bbf5a"
+},
+{
 "title": "Fabian Lampert",
 "subtitle": null,
 "date": "2027-02-05",
@@ -8124,6 +8008,30 @@
 ],
 "house": "Das Zentrum",
 "id": "257b39e63d"
+},
+{
+"title": "Ball der Universität",
+"subtitle": "Getanzt wird auf der Bühne",
+"date": "2027-02-06",
+"end_date": null,
+"time": "18:00",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Universitätsverein Bayreuth e.V. mit der Universität Bayreuth",
+"category": "Club & Party",
+"tags": [
+"Ball",
+"Tanz",
+"Live-Band"
+],
+"description": "Öffentlicher Ball mit Eröffnungswalzer, danach spielt The Bowtie Band Pop und Rock aus sechs Jahrzehnten, in der Lounge legt ein DJ auf; Moderation Christian Höreth. Eine Universitätszugehörigkeit ist nicht nötig, Einlass 17 Uhr.",
+"price": "Tischkarte 44 €, Laufkarte 29 €",
+"url": "https://www.friedrichsforum.de/veranstaltung/20270206-ball-der-universitaet-getanzt-wird-auf-der-buehne",
+"termine": null,
+"sources": [
+"Friedrichsforum Bayreuth"
+],
+"house": "Friedrichsforum",
+"id": "e179723bb9"
 },
 {
 "title": "SAVE YOUR TEARS – Vol. 9",
@@ -8543,7 +8451,7 @@
 "Solo"
 ],
 "description": "Heinz Rudolf Kunze spielt allein mit Gitarre und Klavier Lieder aus seinem aktuellen Album „Angebot und Nachfrage“ und bekannte Stücke in reduzierter Fassung.",
-"price": null,
+"price": "ab 58,25 €",
 "url": "https://www.friedrichsforum.de/veranstaltung/20270213-heinz-rudolf-kunze/",
 "termine": null,
 "sources": [
@@ -8625,6 +8533,30 @@
 "id": "7f77ac3f7b"
 },
 {
+"title": "Bildbetrachtungen",
+"subtitle": "In der Ausstellung A. D. Trantenroth",
+"date": "2027-02-16",
+"end_date": null,
+"time": "15:00",
+"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "Kunstmuseum Bayreuth",
+"category": "Führung",
+"tags": [
+"Kunstmuseum",
+"Konkrete Kunst",
+"Führung"
+],
+"description": "Ursula Leibinger-Hasibether betrachtet mit den Teilnehmenden ausgewählte Werke der Trantenroth-Ausstellung genauer und erläutert Merkmale und Bedeutung der konkreten Kunst.",
+"price": "5 €",
+"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-bildbetrachtungen-20270216-1500",
+"termine": null,
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "ec5970d265"
+},
+{
 "title": "Don Tristano und Donna Isotta – öffentliche Probe",
 "subtitle": "Komödie von Herbert Rosendorfer",
 "date": "2027-02-16",
@@ -8673,6 +8605,55 @@
 "id": "04b7bdfa76"
 },
 {
+"title": "Bilder und Bücher – Kunst verbindet – wir besuchen uns",
+"subtitle": "Kooperation von Kunstmuseum und Stadtbibliothek",
+"date": "2027-02-17",
+"end_date": null,
+"time": "15:00",
+"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "Kunstmuseum Bayreuth und RW21 Stadtbibliothek",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Kunst",
+"Bücher",
+"Gespräch",
+"Eintritt frei"
+],
+"description": "Kathrin Kellner und Dr. Beatrice Trost bringen Kunst und Bücher zusammen; dieser Termin der gemeinsamen Reihe findet im Kunstmuseum statt (15–17 Uhr).",
+"price": "Eintritt frei",
+"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-bilder-und-buecher-20270217-1500",
+"termine": null,
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "ca9d068b9a"
+},
+{
+"title": "Ein Leben für die Demokratie",
+"subtitle": "Führung in der Wilhelm-Leuschner-Gedenkstätte",
+"date": "2027-02-17",
+"end_date": null,
+"time": "17:30",
+"venue": "Wilhelm-Leuschner-Gedenkstätte, Moritzhöfen 25",
+"organizer": "Stadt Bayreuth",
+"category": "Führung",
+"tags": [
+"Wilhelm Leuschner",
+"Widerstand",
+"Gedenkstätte"
+],
+"description": "Rundgang durch die Gedenkstätte über Wilhelm Leuschner, der seine Jugend in Bayreuth verbrachte, als Politiker gegen den Nationalsozialismus kämpfte und zum Widerstand gehörte.",
+"price": "1 €",
+"url": "https://region-bayreuth.de/veranstaltung/leben-demokratie-fuehrung-wilhelm-leuschner-gedenkstaette-bayreuth-95444-x24m5x",
+"termine": null,
+"sources": [
+"Wilhelm-Leuschner-Gedenkstätte (nur Stadt, Land, Leben)"
+],
+"house": "Weitere Orte",
+"id": "05e7565dc8"
+},
+{
 "title": "Bodo Wartke",
 "subtitle": "Was, wenn doch? Zum letzten Mal!",
 "date": "2027-02-17",
@@ -8687,7 +8668,7 @@
 "Solo"
 ],
 "description": "Bodo Wartke zeigt sein gereimtes Klavierkabarett „Was, wenn doch?“ in der letzten Spielrunde. Es geht um das Miteinander im Alltag, um Wandel, Angst und Liebe.",
-"price": null,
+"price": "ab 47,30 €",
 "url": "https://www.friedrichsforum.de/veranstaltung/20270217-bodo-wartke/",
 "termine": null,
 "sources": [
@@ -8695,6 +8676,103 @@
 ],
 "house": "Friedrichsforum",
 "id": "a83e5ccde9"
+},
+{
+"title": "Basiswissen Depression: Medikamente und Depression?",
+"subtitle": "Infoabend, vor Ort und online",
+"date": "2027-02-18",
+"end_date": null,
+"time": "19:00",
+"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte mit „Gemeinsam gegen Depression – Initiative Bayreuth“",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Gesundheit",
+"Depression",
+"Eintritt frei"
+],
+"description": "Informationsabend der Reihe „Basiswissen Depression“ zur Rolle von Medikamenten, mit Gelegenheit zum Austausch mit Fachleuten; hybrid, ohne Anmeldung (19–20.30 Uhr).",
+"price": "Eintritt frei, Spenden erwünscht",
+"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
+"termine": null,
+"sources": [
+"EBW Oberfranken-Mitte (Programmheft Herbst/Winter 2026/27)"
+],
+"house": "Weitere Orte",
+"id": "33e06a360d"
+},
+{
+"title": "Matthias Brandt & Jens Thomas",
+"subtitle": "„PSYCHO – Fantasie über das kalte Entsetzen“ – Eine Wort-Musik-Collage",
+"date": "2027-02-18",
+"end_date": null,
+"time": "20:00",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Hitchcock",
+"Improvisation",
+"Klavier"
+],
+"description": "Schauspieler Matthias Brandt liest eine eigene Fassung von Hitchcocks „Psycho“ mit Elementen der Romanvorlage, Pianist und Sänger Jens Thomas improvisiert dazu live den Soundtrack. Einlass ins Haus 19 Uhr, in den Saal 19:30 Uhr.",
+"price": "ab 34,45 €",
+"url": "https://www.friedrichsforum.de/veranstaltung/20270218-matthias-brandt-jens-thomas",
+"termine": null,
+"sources": [
+"Friedrichsforum Bayreuth"
+],
+"house": "Friedrichsforum",
+"id": "ce17d8267b"
+},
+{
+"title": "GTD Comedy Slam",
+"subtitle": "Der größte Comedy-Slam Deutschlands",
+"date": "2027-02-18",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "GTD Comedy Slam (Gag Test Dummies)",
+"category": "Kabarett & Comedy",
+"tags": [
+"Comedy",
+"Wettbewerb",
+"Stand-up"
+],
+"description": "Mindestens vier Comedians haben je zehn Minuten für eigene Gags, Ablesen ist verboten, das Publikum kürt den Sieger; Moderation Andy Sauerwein. Einlass 19:30 Uhr.",
+"price": "15,48 €",
+"url": "https://www.das-zentrum.de/veranstaltung/gtd-comedy-slam-der-groesste-comedy-slam-deutschlands-2/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM"
+],
+"house": "Das Zentrum",
+"id": "ec9a9fc954"
+},
+{
+"title": "Fredl Fesl Abend mit Gery Gerspitzer",
+"subtitle": null,
+"date": "2027-02-18",
+"end_date": null,
+"time": "20:00",
+"venue": "Gaststätte Becher – Bechersaal, St.-Nikolaus-Straße 25",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Kabarett & Comedy",
+"tags": [
+"Liedermacher",
+"Fredl Fesl",
+"Mundart"
+],
+"description": "Der Hofer Musiker und Radiomoderator Gery Gerspitzer singt in seinem Soloprogramm die bekanntesten Lieder des bayerischen Liedermachers Fredl Fesl, etwa das „Fußballlied“ und den „Königsjodler“. Der Bechersaal ist nicht barrierefrei.",
+"price": null,
+"url": "https://www.motion-kommunikation.de/event/fredl-fesl-abend-mit-gery-gerspitzer/",
+"termine": null,
+"sources": [
+"Motion Kommunikation"
+],
+"house": "Becher Bräu",
+"id": "3cc5deceb2"
 }
 ]
 }
