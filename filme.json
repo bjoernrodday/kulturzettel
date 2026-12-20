@@ -1,5 +1,30 @@
 {
- "date": "2026-12-19",
- "updated": "2026-12-19T00:53+01:00",
- "films": []
+ "date": "2026-12-20",
+ "updated": "2026-12-20T01:05+01:00",
+ "films": [
+  {
+   "title": "Lichtspielhaus: Weihnachtsfilme (Publikumswahl)",
+   "venue": "Glashaus, Universitätsstraße 30",
+   "runtime": null,
+   "fsk": null,
+   "genres": [],
+   "genres_raw": [
+    "Weihnachtsfilme"
+   ],
+   "badges": [],
+   "week": null,
+   "shows": [
+    {
+     "time": "19:00",
+     "room": null,
+     "site": null,
+     "flags": []
+    }
+   ],
+   "more": false,
+   "note": "Kein Filmtitel veröffentlicht: Das Glashaus stellt drei Weihnachtsfilme vor, das Publikum wählt vor Ort einen aus. Wenn möglich Originalfassung mit englischen Untertiteln. Einlass 18:30, ab 18 Jahren, Eintritt frei mit Glashaus-Mitgliedschaft (1 €/Monat oder 6 €/Jahr, an der Abendkasse).",
+   "url": "https://www.glashaus.org/programm/lichtspielhaus-260308-2-2-2-2-2-2-2-2",
+   "source": "Glashaus e.V."
+  }
+ ]
 }
