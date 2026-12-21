@@ -1095,9 +1095,29 @@
 {
 "name": "Schlosskirchenmusik Bayreuth – Startseite",
 "url": "https://schlosskirchenmusik-bayreuth.de/index.html"
+},
+{
+"name": "Bayreuther Stadtgespräche (Universität)",
+"url": "https://www.uni-bayreuth.de/en/city-talks"
+},
+{
+"name": "Haus des Spiels – Spielecafé",
+"url": "https://wundersam-anders.de/2026/11/03/spielecafe/"
+},
+{
+"name": "okticket – Bayreuth 95445 (Absagen/Ausverkauf)",
+"url": "https://okticket.de/tickets-bayreuth-p95445?plz=95445&cookiecheck=true"
+},
+{
+"name": "okticket – Bayreuth 95444",
+"url": "https://okticket.de/tickets-bayreuth-p95444?plz=95444&cookiecheck=true"
+},
+{
+"name": "BUND Naturschutz Bayreuth – Termine",
+"url": "https://bayreuth.bund-naturschutz.de/termine"
 }
 ],
-"updated": "2026-12-21T00:51+01:00",
+"updated": "2026-12-22T00:58+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1470,7 +1490,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-21",
+"date": "2026-12-22",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1493,13 +1513,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "b1444a7f41",
+"id": "7b741272f7",
 "termine": [
-{
-"date": "2026-12-21",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-22",
 "time": "10:30",
@@ -1573,9 +1588,33 @@
 ]
 },
 {
+"title": "Spielecafé im Haus des Spiels",
+"subtitle": null,
+"date": "2026-12-22",
+"end_date": "2027-02-16",
+"time": "15:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "Wundersam Anders e.V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"offener Treff",
+"Spielecafé"
+],
+"description": "Wöchentliches Brettspielcafé am Dienstagnachmittag (15–18 Uhr) mit einer Sammlung von über 1.300 Spielen und Heißgetränken; offen für alle. Winterpause des Hauses vom 24.12. bis 10.01.",
+"price": null,
+"url": "https://wundersam-anders.de/2026/11/03/spielecafe/",
+"termine": null,
+"sources": [
+"Wundersam Anders e.V."
+],
+"house": "Weitere Orte",
+"id": "8fd14132d6"
+},
+{
 "title": "Bayreuther Weihnachtscircus 2026/27",
 "subtitle": null,
-"date": "2026-12-21",
+"date": "2026-12-22",
 "end_date": "2027-01-03",
 "time": "16:00",
 "venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
@@ -1594,13 +1633,8 @@
 "Bayreuther Weihnachtscircus"
 ],
 "house": "Weitere Orte",
-"id": "e09555e097",
+"id": "a54c3dcb41",
 "termine": [
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
 {
 "date": "2026-12-22",
 "time": "16:00",
@@ -1676,8 +1710,8 @@
 {
 "title": "Kunst & Krümel",
 "subtitle": null,
-"date": "2026-12-21",
-"end_date": "2026-12-22",
+"date": "2026-12-22",
+"end_date": null,
 "time": "16:00",
 "venue": "Haus des Spiels, Bernecker Straße 15",
 "organizer": "wundersam anders e.V.",
@@ -1690,174 +1724,11 @@
 "description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
 "price": null,
 "url": "https://wundersam-anders.de/kalender/",
-"termine": [
-{
-"date": "2026-12-21",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-}
-],
 "sources": [
 "Haus des Spiels (wundersam anders e.V.)"
 ],
 "house": "Weitere Orte",
-"id": "a1390f848e"
-},
-{
-"title": "Posaunenchor der Stadtkirche",
-"subtitle": null,
-"date": "2026-12-21",
-"end_date": null,
-"time": "18:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Bläser",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Der Posaunenchor der Stadtkirche spielt rund eine halbe Stunde auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/posaunenchor-stadtkirche-bayreuth-95444-yi4dfu",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "22b6e8fa68"
-},
-{
-"title": "Brettspielabend 2.0 im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-21",
-"end_date": "2027-01-25",
-"time": "19:00",
-"venue": "Haus des Spiels, Berneckerstraße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"Spieleabend",
-"offener Treff"
-],
-"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit.",
-"price": "frei",
-"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
-"sources": [
-"wundersam anders e. V.",
-"Wundersam anders e.V. (Haus des Spiels)",
-"wundersam anders e.V."
-],
-"house": "Weitere Orte",
-"id": "f5659d90a0",
-"termine": [
-{
-"date": "2026-12-21",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-04",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-11",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-18",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-25",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Weihnachtliche Kunstbetrachtung",
-"subtitle": "Vortrag mit Kunstbetrachtungen zu den christlichen Jahresfesten",
-"date": "2026-12-21",
-"end_date": null,
-"time": "19:00",
-"venue": "Rudolf Steiner Haus, Zeppelinstraße 18",
-"organizer": "Anthroposophische Gesellschaft Bayreuth",
-"category": "Vortrag & Diskurs",
-"tags": [
-"Kunstbetrachtung",
-"Weihnachten",
-"Vortrag"
-],
-"description": "Christa Pfannmüller betrachtet zum Weihnachtsfest ausgewählte Kunstwerke; Teil der Reihe zu den christlichen Jahresfesten der Anthroposophischen Gesellschaft.",
-"price": null,
-"url": "https://anthroposophie-bayreuth.de/?page_id=3880",
-"termine": null,
-"sources": [
-"Anthroposophische Gesellschaft Bayreuth"
-],
-"house": "Weitere Orte",
-"id": "d994944cb1"
-},
-{
-"title": "Dokufilmreihe „Wirklichkeiten“: Im Prinzip Familie",
-"subtitle": "Dokumentarfilm von Daniel Abma (D 2024)",
-"date": "2026-12-21",
-"end_date": null,
-"time": "19:00",
-"venue": "Friedrichsforum – Kleiner Saal",
-"organizer": "Friedrichsforum",
-"category": "Film",
-"tags": [
-"Dokumentarfilm",
-"Jugendhilfe",
-"Filmreihe"
-],
-"description": "Der Dokumentarfilm begleitet ein Jahr lang eine Wohngruppe mit fünf Kindern und ihren Betreuerinnen und Betreuern und zeigt den Alltag der Kinder- und Jugendhilfe.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261221-dokufilmreihe-wirklichkeiten-im-prinzip-familie",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "8064a8796c"
-},
-{
-"title": "Kurzfilmtag: „Tanz!“",
-"subtitle": null,
-"date": "2026-12-21",
-"end_date": null,
-"time": "20:00",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": null,
-"category": "Film",
-"tags": [
-"Kurzfilm",
-"Kurzfilmtag",
-"Tanz"
-],
-"description": "Zum bundesweiten Kurzfilmtag am kürzesten Tag des Jahres zeigt Kino ist Programm acht internationale Kurzfilme über Körpersprache, Rhythmus und Bewegung, zusammengestellt von den Internationalen Kurzfilmtagen Oberhausen. Kein Vorverkauf, Reservierung per E-Mail möglich.",
-"price": "Eintritt frei, Spenden willkommen",
-"url": "https://kino-ist-programm.de/kurzfilmtag-am-21-dezember-tanz/",
-"termine": null,
-"sources": [
-"Kino ist Programm"
-],
-"house": "Neuneinhalb",
-"id": "24c6188d52"
+"id": "386a090228"
 },
 {
 "title": "Kinderzauberflöte",
@@ -2215,16 +2086,6 @@
 "hinweis": null
 },
 {
-"date": "2026-12-30",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "19:00",
-"hinweis": null
-},
-{
 "date": "2027-01-13",
 "time": "19:00",
 "hinweis": null
@@ -2400,7 +2261,7 @@
 "title": "Bayreuther Katakomben – Führung",
 "subtitle": "Die Stadt unter der Stadt",
 "date": "2026-12-25",
-"end_date": "2027-02-14",
+"end_date": "2027-02-21",
 "time": "16:00",
 "venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
 "organizer": "Maisel & Friends",
@@ -2526,7 +2387,27 @@
 "hinweis": null
 },
 {
+"date": "2027-02-13",
+"time": "16:00",
+"hinweis": null
+},
+{
 "date": "2027-02-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-21",
 "time": "16:00",
 "hinweis": null
 }
@@ -2626,7 +2507,7 @@
 "title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
 "subtitle": null,
 "date": "2026-12-26",
-"end_date": "2027-01-02",
+"end_date": "2027-01-09",
 "time": "11:00",
 "venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
 "organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
@@ -2647,6 +2528,11 @@
 },
 {
 "date": "2027-01-02",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
 "time": "11:00",
 "hinweis": null
 }
@@ -3175,83 +3061,6 @@
 {
 "date": "2027-02-13",
 "time": "11:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Kinderführung",
-"subtitle": "Stadtgeschichte für Kinder",
-"date": "2026-12-29",
-"end_date": "2027-02-11",
-"time": "14:30",
-"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
-"organizer": "Bayreuth Marketing & Tourismus",
-"category": "Kinder & Familie",
-"tags": [
-"Kinderführung",
-"Stadtgeschichte",
-"Familie"
-],
-"description": "Kindgerechte Stadtführung für Kinder im Vorschul- und Grundschulalter mit Begleitung, mit Anekdoten und Geschichten aus Bayreuths Vergangenheit. Treffpunkt Tourist-Information.",
-"price": "10 € / Kinder 4 €",
-"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/kinderfuehrung/",
-"sources": [
-"Bayreuth Tourismus",
-"Bayreuth Marketing & Tourismus",
-"Bayreuth Marketing & Tourismus (Führungsprogramm 2026)"
-],
-"house": "Stadtführungen",
-"id": "9a8f4dc383",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2027-02-11",
-"time": "14:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Gedankenspiele",
-"subtitle": null,
-"date": "2026-12-29",
-"end_date": "2027-01-26",
-"time": "19:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Games",
-"tags": [
-"Denkspiele",
-"Austausch",
-"Spieleabend"
-],
-"description": "Gesprächsabend im Haus des Spiels, bei dem zu „Was wäre, wenn …?“-Fragen frei philosophiert wird; Zuhören und Mitreden sind gleichermaßen möglich.",
-"price": "Eintritt frei",
-"url": "https://wundersam-anders.de/gedankenspiele/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "f5f712037b",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-26",
-"time": "19:00",
 "hinweis": null
 }
 ]
@@ -3901,6 +3710,43 @@
 ]
 },
 {
+"title": "Kinderführung",
+"subtitle": "Stadtgeschichte für Kinder",
+"date": "2027-01-06",
+"end_date": "2027-02-11",
+"time": "14:30",
+"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
+"organizer": "Bayreuth Marketing & Tourismus",
+"category": "Kinder & Familie",
+"tags": [
+"Kinderführung",
+"Stadtgeschichte",
+"Familie"
+],
+"description": "Kindgerechte Stadtführung für Kinder im Vorschul- und Grundschulalter mit Begleitung, mit Anekdoten und Geschichten aus Bayreuths Vergangenheit. Treffpunkt Tourist-Information.",
+"price": "10 € / Kinder 4 €",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/kinderfuehrung/",
+"sources": [
+"Bayreuth Tourismus",
+"Bayreuth Marketing & Tourismus",
+"Bayreuth Marketing & Tourismus (Führungsprogramm 2026)"
+],
+"house": "Stadtführungen",
+"id": "4fb4e45aa4",
+"termine": [
+{
+"date": "2027-01-06",
+"time": "14:30",
+"hinweis": null
+},
+{
+"date": "2027-02-11",
+"time": "14:30",
+"hinweis": null
+}
+]
+},
+{
 "title": "Abenteuer Opernhaus – Führung hinter die Kulissen",
 "subtitle": "Familienführung für Kinder von 6–12 Jahren",
 "date": "2027-01-08",
@@ -4434,6 +4280,48 @@
 ],
 "house": "Das Zentrum",
 "id": "5a671dbe4f"
+},
+{
+"title": "Brettspielabend 2.0 im Haus des Spiels",
+"subtitle": null,
+"date": "2027-01-11",
+"end_date": "2027-01-25",
+"time": "19:00",
+"venue": "Haus des Spiels, Berneckerstraße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"Spieleabend",
+"offener Treff"
+],
+"description": "Offener Brettspielabend montags ab 19 Uhr im Haus des Spiels mit großer Spielesammlung; an einzelnen Abenden bringt der Verlag Frosted Games Prototypen zum Testen mit. Winterpause vom 24.12. bis 10.01.",
+"price": "frei",
+"url": "https://wundersam-anders.de/2026/10/28/montags-spieleabend/",
+"sources": [
+"wundersam anders e. V.",
+"Wundersam anders e.V. (Haus des Spiels)",
+"wundersam anders e.V."
+],
+"house": "Weitere Orte",
+"id": "b5960b3b52",
+"termine": [
+{
+"date": "2027-01-11",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Vortrag mit Adrian Roßner",
@@ -5335,6 +5223,81 @@
 "id": "d414f1bb19"
 },
 {
+"title": "Actress 4.1",
+"subtitle": "Komödie von Rainer Dohlus",
+"date": "2027-01-16",
+"end_date": "2027-02-21",
+"time": "20:00",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl e.V.",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Vereinsbühne",
+"Roboter"
+],
+"description": "Ein alternder Regisseur probt mit einer Ersatzschauspielerin und merkt, dass sie ein menschenähnlicher Roboter ist. Regie: Gordian Beck, Dauer etwa 90 Minuten plus Pause.",
+"price": null,
+"url": "https://okticket.de/tickets-actress-4-1-bayreuth-brandenburger-kulturstadl-e62396",
+"termine": [
+{
+"date": "2027-01-16",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-13",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-20",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-21",
+"time": "17:00",
+"hinweis": null
+}
+],
+"sources": [
+"Brandenburger Kulturstadl e.V. (eigener Ticketshop bei okticket)"
+],
+"house": "Brandenburger Kulturstadl",
+"id": "f6eca62593"
+},
+{
 "title": "Stadtball Bayreuth 2027",
 "subtitle": null,
 "date": "2027-01-16",
@@ -5481,7 +5444,7 @@
 "Klavier",
 "Kulturfreunde"
 ],
-"description": "Liederabend im Haus Wahnfried: Bariton Jonas Müller und Pianistin Akemi Murakami mit Liedern von Schubert, Schumann, Mahler und Schönberg; dritter Abend der Wahnfriedkonzerte der Kulturfreunde in der Saison 2026/27.",
+"description": "Liederabend im Haus Wahnfried: Bariton Jonas Müller und Pianistin Akemi Murakami mit Liedern von Schubert, Schumann, Mahler und Schönberg; dritter Abend der Wahnfriedkonzerte der Kulturfreunde in der Saison 2026/27. Laut Vorverkauf ausverkauft.",
 "price": null,
 "url": "https://www.kulturfreunde-bayreuth.de/haessler-murakami/",
 "termine": null,
@@ -6045,10 +6008,10 @@
 ],
 "description": "Restaurator Andree Tesch, der bei der Instandsetzung bis 2018 die Malereien rekonstruierte, führt durch das Logenhaus und berichtet über die Restaurierung. Trittsicherheit und feste Schuhe nötig, Anmeldung erforderlich (Tel. 0921 75969-22).",
 "price": "3 € zzgl. Eintritt",
-"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=2&optArt=999999&optMonat=999999&optOrt=14",
 "termine": null,
 "sources": [
-"Bayerische Schlösserverwaltung (Termin laut Stadt, Land, Leben; Folgeseiten der Führungsliste nicht abrufbar)"
+"Bayerische Schlösserverwaltung – bayreuth-wilhelmine.de (Führungen)"
 ],
 "house": "Markgräfliches Opernhaus",
 "id": "cc02ec660b"
@@ -6100,30 +6063,6 @@
 ],
 "house": "Friedrichsforum",
 "id": "270683332a"
-},
-{
-"title": "Toni Lauerer: Älter werden … die Andern",
-"subtitle": null,
-"date": "2027-01-23",
-"end_date": null,
-"time": "20:00",
-"venue": "Aula des Markgräfin-Wilhelmine-Gymnasiums, Königsallee 17",
-"organizer": "Bachsolisten-Ensemble-Bayreuth e.V.",
-"category": "Kabarett & Comedy",
-"tags": [
-"Kabarett",
-"Bairisch",
-"Humor"
-],
-"description": "Der bayerische Humorist Toni Lauerer gastiert mit seinem Programm über das Älterwerden in der Aula des Markgräfin-Wilhelmine-Gymnasiums.",
-"price": null,
-"url": "https://okticket.de/tickets-toni-lauerer-aelter-werden-die-andern-bayreuth-aula-des-markgraefin-wilhelmine-gymnasiums-2027-01-23-e60489",
-"termine": null,
-"sources": [
-"Bachsolisten-Ensemble-Bayreuth e.V. (Ticketpartner okticket)"
-],
-"house": "Weitere Orte",
-"id": "2de2fbf854"
 },
 {
 "title": "Täterorte",
@@ -6376,6 +6315,29 @@
 ],
 "house": "Weitere Orte",
 "id": "1feec98193"
+},
+{
+"title": "Gedankenspiele",
+"subtitle": null,
+"date": "2027-01-26",
+"end_date": null,
+"time": "19:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Games",
+"tags": [
+"Denkspiele",
+"Austausch",
+"Spieleabend"
+],
+"description": "Gesprächsabend im Haus des Spiels, bei dem zu „Was wäre, wenn …?“-Fragen frei philosophiert wird; Zuhören und Mitreden sind gleichermaßen möglich.",
+"price": "Eintritt frei",
+"url": "https://wundersam-anders.de/gedankenspiele/",
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "f8f4a99669"
 },
 {
 "title": "Kreativ kreativ (sein) – KÜKO-Showcase",
@@ -8401,6 +8363,31 @@
 ],
 "house": "Neuneinhalb",
 "id": "adac68a7ab"
+},
+{
+"title": "Sicherheit geht vor! Moderne Sicherheits- und Brandschutztechnik",
+"subtitle": "Führung im Markgräflichen Opernhaus (Reihe „Technik und Bau“)",
+"date": "2027-02-21",
+"end_date": null,
+"time": "14:30",
+"venue": "Markgräfliches Opernhaus, Opernstraße 14",
+"organizer": "Bayerische Schlösserverwaltung",
+"category": "Führung",
+"tags": [
+"Opernhaus",
+"Brandschutz",
+"Technik und Bau",
+"Welterbe"
+],
+"description": "Etwa 75-minütige Führung durch das Welterbe-Opernhaus mit Blick auf die moderne Sicherheits- und Brandschutztechnik im barocken Bau. Treffpunkt ist das Foyer des Museums, Anmeldung telefonisch oder an der Kasse.",
+"price": "3 € pro Person zzgl. Eintritt",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=3&optArt=999999&optOrt=14&optMonat=999999",
+"termine": null,
+"sources": [
+"Bayerische Schlösserverwaltung – bayreuth-wilhelmine.de (Führungen)"
+],
+"house": "Markgräfliches Opernhaus",
+"id": "6a068b6289"
 },
 {
 "title": "Regeneration des tropischen Regenwalds: Rückkehr der Artenvielfalt?",
