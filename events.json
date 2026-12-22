@@ -1115,9 +1115,13 @@
 {
 "name": "BUND Naturschutz Bayreuth – Termine",
 "url": "https://bayreuth.bund-naturschutz.de/termine"
+},
+{
+"name": "Deutsches Schreibmaschinenmuseum",
+"url": "https://www.deutsches-schreibmaschinenmuseum.de/startseite.html"
 }
 ],
-"updated": "2026-12-22T00:58+01:00",
+"updated": "2026-12-23T00:51+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1490,7 +1494,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1513,13 +1517,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "7b741272f7",
+"id": "85df4436b4",
 "termine": [
-{
-"date": "2026-12-22",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-23",
 "time": "10:30",
@@ -1588,33 +1587,9 @@
 ]
 },
 {
-"title": "Spielecafé im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": "2027-02-16",
-"time": "15:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "Wundersam Anders e.V.",
-"category": "Games",
-"tags": [
-"Brettspiele",
-"offener Treff",
-"Spielecafé"
-],
-"description": "Wöchentliches Brettspielcafé am Dienstagnachmittag (15–18 Uhr) mit einer Sammlung von über 1.300 Spielen und Heißgetränken; offen für alle. Winterpause des Hauses vom 24.12. bis 10.01.",
-"price": null,
-"url": "https://wundersam-anders.de/2026/11/03/spielecafe/",
-"termine": null,
-"sources": [
-"Wundersam Anders e.V."
-],
-"house": "Weitere Orte",
-"id": "8fd14132d6"
-},
-{
 "title": "Bayreuther Weihnachtscircus 2026/27",
 "subtitle": null,
-"date": "2026-12-22",
+"date": "2026-12-23",
 "end_date": "2027-01-03",
 "time": "16:00",
 "venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
@@ -1633,13 +1608,8 @@
 "Bayreuther Weihnachtscircus"
 ],
 "house": "Weitere Orte",
-"id": "a54c3dcb41",
+"id": "fa8a11b5b6",
 "termine": [
-{
-"date": "2026-12-22",
-"time": "16:00",
-"hinweis": null
-},
 {
 "date": "2026-12-23",
 "time": "16:00",
@@ -1708,307 +1678,6 @@
 ]
 },
 {
-"title": "Kunst & Krümel",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": null,
-"time": "16:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Kinder & Familie",
-"tags": [
-"Basteln",
-"Familie",
-"offenes Angebot"
-],
-"description": "Offene Kreativnachmittage für Kinder und Erwachsene: bis Weihnachten werden Kerzen gegossen, Winterkarten gestaltet und Schlüsselanhänger gebastelt.",
-"price": null,
-"url": "https://wundersam-anders.de/kalender/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "386a090228"
-},
-{
-"title": "Kinderzauberflöte",
-"subtitle": "Marionettentheater für Kinder",
-"date": "2026-12-22",
-"end_date": "2027-01-06",
-"time": "17:00",
-"venue": "Marionettentheater Operla, Sophienstraße 32",
-"organizer": "Marionettentheater Operla",
-"category": "Kinder & Familie",
-"tags": [
-"Marionetten",
-"Mozart",
-"ab 6 Jahren"
-],
-"description": "Kindgerechte Fassung von Mozarts Zauberflöte mit Marionetten im Operla-Theater; die Vorstellung am 22.12. ist ausverkauft.",
-"price": "15 €, Kinder bis 16 Jahre 12 € (alle Termine ausverkauft)",
-"url": "https://www.operla.de/produkt/kinderzauberfloete/",
-"sources": [
-"Marionettentheater Operla",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Weitere Orte",
-"id": "457d45e064",
-"termine": [
-{
-"date": "2026-12-22",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "17:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-12-22",
-"end_date": "2026-12-29",
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "53809d6614",
-"termine": [
-{
-"date": "2026-12-22",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Wiesenttaler Blechbläser",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": null,
-"time": "18:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Blechbläser",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Die Wiesenttaler Blechbläser spielen am Abend auf der Bühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/auftritt-wiesenttaler-blechblaeser-bayreuth-95444-btht7y",
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "fb8c01f9ec"
-},
-{
-"title": "Jeeps",
-"subtitle": "Komödie von Nora Abdel-Maksoud",
-"date": "2026-12-22",
-"end_date": "2026-12-28",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Erbschaft",
-"Gegenwartsdramatik",
-"Studiobühne"
-],
-"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
-"price": null,
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)",
-"Bayreuther Tagblatt / bayreuth4U"
-],
-"house": "Studiobühne",
-"id": "85f2ea43ea",
-"termine": [
-{
-"date": "2026-12-22",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"hinweis": "Zusatzvorstellung"
-},
-{
-"date": "2026-12-28",
-"time": "20:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Was? Wieder Wagner?",
-"subtitle": "Theaterwinter der Naturbühne",
-"date": "2026-12-22",
-"end_date": null,
-"time": "20:00",
-"venue": "Kulturbühne Reichshof, Maximilianstraße 28",
-"organizer": "die naturbühne gGmbH",
-"category": "Theater",
-"tags": [
-"Wagner",
-"Schauspiel",
-"Live-Musik"
-],
-"description": "Ein Seminar über Richard Wagner kippt, als der Komponist selbst das Wort ergreift; das etwa einstündige Stück mit Janek Biedermann, Anne Scherliess und Live-Musik von Markus Tautz befasst sich auch mit Wagners Antisemitismus und seiner Vereinnahmung im Nationalsozialismus. Weitere Termine nach der Premiere sind auf der Stückseite nicht genannt.",
-"price": null,
-"url": "https://dienaturbuehne.de/portfolio-items/wagner/",
-"sources": [
-"die naturbühne"
-],
-"hinweis": "Premiere",
-"house": "Kulturbühne Reichshof",
-"id": "e9961432be"
-},
-{
-"title": "Soulounge – Keep the Funk alive!",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": null,
-"time": "20:00",
-"venue": "Friedrichsforum – Balkonsaal",
-"organizer": null,
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Soul",
-"Funk",
-"Konzert"
-],
-"description": "Die Soul- und Funkband Soulounge spielt im Balkonsaal Stücke aus ihrem Programm „Keep the Funk alive“.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261222-soulounge-keep-the-funk-alive",
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "0c86008cee"
-},
-{
-"title": "Salsa-Abend",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": "2027-01-27",
-"time": "20:15",
-"venue": "Glashaus",
-"organizer": "Glashaus e.V.",
-"category": "Club & Party",
-"tags": [
-"Salsa",
-"Tanz",
-"Campus"
-],
-"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
-"price": "Eintritt frei",
-"url": "https://www.glashaus.org/programm",
-"sources": [
-"Glashaus e.V."
-],
-"house": "Glashaus",
-"id": "91f02aa2f0",
-"termine": [
-{
-"date": "2026-12-22",
-"time": "20:15",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "21:15",
-"hinweis": null
-},
-{
-"date": "2027-01-27",
-"time": "21:15",
-"hinweis": null
-}
-]
-},
-{
-"title": "Sübkültür: Jahresausklang",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": null,
-"time": "20:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e. V. (Sübkültür)",
-"category": "Theater",
-"tags": [
-"Kleinkunst",
-"Jahresrückblick",
-"Neuneinhalb"
-],
-"description": "Die Sübkültür blickt zum Jahresende auf ihre Veranstaltungen zurück und gestaltet den Abend mit Gesang, Texten, Theater, Tanz und Klang. Einlass ab 20:00 Uhr in den neuen Räumen am Gerberplatz.",
-"price": "2 €",
-"url": "https://www.suebklueb.de/2026/11/suebkueltuer-jahresausklang/",
-"termine": null,
-"sources": [
-"Sübkültür (Neuneinhalb e. V.)"
-],
-"house": "Neuneinhalb",
-"id": "367e10d170"
-},
-{
-"title": "Bar der Vorfreu(n)de",
-"subtitle": null,
-"date": "2026-12-22",
-"end_date": null,
-"time": "20:30",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Sübkültür",
-"category": "Club & Party",
-"tags": [
-"Subkultur",
-"Jahresausklang",
-"Bar"
-],
-"description": "Abend des Kollektivs Sübkültür zum Jahresende mit Rückblick auf vergangene Süb-Abende und Einstimmung auf das neue Jahr. Einlass 20 Uhr.",
-"price": "2 € und Spenden",
-"url": "https://www.neuneinhalb.org/veranstaltungen/bar-der-vorfreunde/edate/2026-12-22",
-"termine": null,
-"sources": [
-"Kunst- und Kulturhaus Neuneinhalb"
-],
-"house": "Neuneinhalb",
-"id": "fc05462127"
-},
-{
 "title": "Posaunenchor Hummeltal",
 "subtitle": null,
 "date": "2026-12-23",
@@ -2055,6 +1724,30 @@
 ],
 "house": "Winterdorf",
 "id": "cc5d9751d9"
+},
+{
+"title": "Table Top Spieleabend",
+"subtitle": null,
+"date": "2026-12-23",
+"end_date": null,
+"time": "19:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Tabletop",
+"Spieleabend",
+"Brettspiele"
+],
+"description": "Offener Abend für Tabletop- und Strategiespiele im Haus des Spiels, letzter Spieleabend vor der Winterpause.",
+"price": "Eintritt frei",
+"url": "https://wundersam-anders.de/kalender/",
+"termine": null,
+"sources": [
+"wundersam anders e. V."
+],
+"house": "Weitere Orte",
+"id": "00425eeacb"
 },
 {
 "title": "Blood Bowl im Haus des Spiels",
@@ -2135,6 +1828,44 @@
 "date": "2027-02-10",
 "time": "19:30",
 "hinweis": null
+}
+]
+},
+{
+"title": "Jeeps",
+"subtitle": "Komödie von Nora Abdel-Maksoud",
+"date": "2026-12-23",
+"end_date": "2026-12-28",
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Erbschaft",
+"Gegenwartsdramatik",
+"Studiobühne"
+],
+"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
+"price": null,
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)",
+"Bayreuther Tagblatt / bayreuth4U"
+],
+"house": "Studiobühne",
+"id": "8ac47ac88b",
+"termine": [
+{
+"date": "2026-12-23",
+"time": "20:00",
+"hinweis": "Zusatzvorstellung"
+},
+{
+"date": "2026-12-28",
+"time": "20:00",
+"hinweis": "Letzte Vorstellung"
 }
 ]
 },
@@ -2807,7 +2538,7 @@
 "title": "Die Verwirrungen des Zöglings Törless",
 "subtitle": null,
 "date": "2026-12-27",
-"end_date": "2027-02-18",
+"end_date": "2027-02-23",
 "time": "17:00",
 "venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
 "organizer": "Studiobühne Bayreuth e.V.",
@@ -2871,6 +2602,11 @@
 "date": "2027-02-18",
 "time": "20:00",
 "hinweis": null
+},
+{
+"date": "2027-02-23",
+"time": "20:00",
+"hinweis": "Letzte Vorstellung"
 }
 ]
 },
@@ -3064,6 +2800,30 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "DJ-Abende im Winterdorf",
+"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
+"date": "2026-12-29",
+"end_date": null,
+"time": "18:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Schlager",
+"Charts",
+"Eintritt frei"
+],
+"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts).",
+"price": "Eintritt frei",
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "fc51c722ed"
 },
 {
 "title": "Das Kriminal Dinner: Der Polterabendkiller",
@@ -3591,7 +3351,7 @@
 "title": "Kuratorenführung im Richard Wagner Museum",
 "subtitle": "dienstags 14 Uhr",
 "date": "2027-01-05",
-"end_date": "2027-02-16",
+"end_date": "2027-02-23",
 "time": "14:00",
 "venue": "Richard Wagner Museum, Richard-Wagner-Straße 48",
 "organizer": "Richard Wagner Museum",
@@ -3644,6 +3404,11 @@
 },
 {
 "date": "2027-02-16",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-02-23",
 "time": "14:00",
 "hinweis": null
 }
@@ -3747,6 +3512,30 @@
 ]
 },
 {
+"title": "Kinderzauberflöte",
+"subtitle": "Marionettentheater für Kinder",
+"date": "2027-01-06",
+"end_date": null,
+"time": "17:00",
+"venue": "Marionettentheater Operla, Sophienstraße 32",
+"organizer": "Marionettentheater Operla",
+"category": "Kinder & Familie",
+"tags": [
+"Marionetten",
+"Mozart",
+"ab 6 Jahren"
+],
+"description": "Kindgerechte Fassung von Mozarts Zauberflöte mit Marionetten im Operla-Theater; die Vorstellung am 22.12. ist ausverkauft.",
+"price": "15 €, Kinder bis 16 Jahre 12 € (alle Termine ausverkauft)",
+"url": "https://www.operla.de/produkt/kinderzauberfloete/",
+"sources": [
+"Marionettentheater Operla",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Weitere Orte",
+"id": "7536d94c94"
+},
+{
 "title": "Abenteuer Opernhaus – Führung hinter die Kulissen",
 "subtitle": "Familienführung für Kinder von 6–12 Jahren",
 "date": "2027-01-08",
@@ -3783,6 +3572,30 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Offenes Abendliedersingen",
+"subtitle": "mit Anna Baturina-Ringlein",
+"date": "2027-01-08",
+"end_date": null,
+"time": "19:00",
+"venue": "Ev.-reformierte Kirche, Erlanger Straße 29",
+"organizer": "Ev.-reformierte Gemeinde Bayreuth",
+"category": "Klassik",
+"tags": [
+"Singen",
+"Mitmachen",
+"Abendlieder"
+],
+"description": "Offenes Singen von Abendliedern unter Leitung von Anna Baturina-Ringlein in der reformierten Kirche, etwa eine Stunde.",
+"price": null,
+"url": "https://reformiert-bayreuth.de/termin/offenes-abendliedersingen-2/",
+"termine": null,
+"sources": [
+"Ev.-reformierte Gemeinde Bayreuth"
+],
+"house": "Kirchen",
+"id": "8a870adcf5"
 },
 {
 "title": "The Best Of Pink Floyd – Acoustic Side Of The Moon Tour 2027",
@@ -3931,39 +3744,30 @@
 ]
 },
 {
-"title": "Öffentliche Führungen durch die Ausstellung A. D. Trantenroth",
-"subtitle": "Auch zweisprachig",
+"title": "Öffentliche Führung Russisch/Deutsch: A. D. Trantenroth",
+"subtitle": "mit Natalia Plietsch",
 "date": "2027-01-09",
-"end_date": "2027-01-10",
+"end_date": null,
 "time": "14:00",
 "venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
 "organizer": "Kunstmuseum Bayreuth",
 "category": "Führung",
 "tags": [
-"Kunstmuseum",
+"Kunst",
 "Führung",
+"Russisch",
+"Kunstmuseum",
 "mehrsprachig"
 ],
-"description": "Führungen durch die Nachlass-Ausstellung: 9.1., 14 Uhr auf Russisch mit anschließender Museumswerkstatt; 10.1., 11 Uhr öffentliche Führung mit Dr. Beatrice Trost (5 €).",
-"price": null,
+"description": "Zweisprachige Führung auf Russisch und Deutsch durch die Ausstellung zum künstlerischen Nachlass des Bildhauers A. D. Trantenroth.",
+"price": "5 €",
 "url": "https://www.kunstmuseum-bayreuth.de/fileadmin/2026/Ausstellungen/Trantenroth/10seiter_trantenroth_09_26.pdf",
+"termine": null,
 "sources": [
 "Kunstmuseum Bayreuth"
 ],
 "house": "Kunstmuseum",
-"id": "293e5d7083",
-"termine": [
-{
-"date": "2027-01-09",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "11:00",
-"hinweis": null
-}
-]
+"id": "bbdd1bc77f"
 },
 {
 "title": "Großes Theater! Willkommen im Markgräflichen Opernhaus",
@@ -3999,6 +3803,41 @@
 ],
 "house": "Markgräfliches Opernhaus",
 "id": "85c60aed84"
+},
+{
+"title": "Besuchsoffener Samstag und Museumsführung",
+"subtitle": "Deutsches Schreibmaschinenmuseum",
+"date": "2027-01-09",
+"end_date": "2027-02-13",
+"time": "14:30",
+"venue": "Deutsches Schreibmaschinenmuseum, Oberthiergärtner Straße 36a",
+"organizer": "Deutsches Schreibmaschinenmuseum",
+"category": "Führung",
+"tags": [
+"Schreibmaschinen",
+"Technikgeschichte",
+"Museum"
+],
+"description": "Am zweiten Samstag im Monat ist das Museum von 14 bis 16 Uhr geöffnet; um 14:30 Uhr gibt es eine Führung durch die Sammlung historischer Schreibmaschinen.",
+"price": null,
+"url": "https://www.deutsches-schreibmaschinenmuseum.de/startseite.html",
+"termine": [
+{
+"date": "2027-01-09",
+"time": "14:30",
+"hinweis": null
+},
+{
+"date": "2027-02-13",
+"time": "14:30",
+"hinweis": null
+}
+],
+"sources": [
+"Deutsches Schreibmaschinenmuseum"
+],
+"house": "Weitere Orte",
+"id": "8091ab30c3"
 },
 {
 "title": "Kurzbesuch zum Kennenlernen",
@@ -4421,6 +4260,66 @@
 "id": "09e60fbd30"
 },
 {
+"title": "Spielecafé im Haus des Spiels",
+"subtitle": null,
+"date": "2027-01-12",
+"end_date": "2027-02-23",
+"time": "15:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "Wundersam Anders e.V.",
+"category": "Games",
+"tags": [
+"Brettspiele",
+"offener Treff",
+"Spielecafé"
+],
+"description": "Wöchentliches Brettspielcafé am Dienstagnachmittag (15–18 Uhr) mit einer Sammlung von über 1.300 Spielen und Heißgetränken; offen für alle. Winterpause des Hauses vom 24.12. bis 10.01.",
+"price": null,
+"url": "https://wundersam-anders.de/2026/11/03/spielecafe/",
+"termine": [
+{
+"date": "2027-01-12",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-19",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-26",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-02-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-02-09",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-02-16",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-02-23",
+"time": "15:00",
+"hinweis": null
+}
+],
+"sources": [
+"Wundersam Anders e.V."
+],
+"house": "Weitere Orte",
+"id": "8cb1b9c281"
+},
+{
 "title": "Bildbetrachtungen",
 "subtitle": "In der Ausstellung A. D. Trantenroth",
 "date": "2027-01-12",
@@ -4599,6 +4498,30 @@
 ],
 "house": "Weitere Orte",
 "id": "a6ba0e9025"
+},
+{
+"title": "Öffentliche Sternwartenführung: Ein Blick in die Sterne",
+"subtitle": null,
+"date": "2027-01-12",
+"end_date": null,
+"time": "20:00",
+"venue": "Sternwarte der Alexander-von-Humboldt-Realschule, An der Bürgerreuth 14 (Treffpunkt Haupteingang)",
+"organizer": "Volkshochschule Bayreuth",
+"category": "Führung",
+"tags": [
+"Astronomie",
+"Sternwarte",
+"Wissenschaft"
+],
+"description": "Führung durch die Schulsternwarte mit Himmelsbeobachtung, sofern das Wetter es zulässt. Höchstens 15 Personen, Anmeldung über die VHS erforderlich.",
+"price": "5 € (vor Ort)",
+"url": "https://www.vhs-bayreuth.de/programm/politik-gesellschaft/kurs/OEffentliche-Sternwartenfuehrung/I1101E#inhalt",
+"termine": null,
+"sources": [
+"Volkshochschule Bayreuth"
+],
+"house": "Stadtführungen",
+"id": "314a035d51"
 },
 {
 "title": "UniKino der Fachschaft MPI",
@@ -4840,6 +4763,46 @@
 ],
 "house": "Oberfrankenhalle",
 "id": "15daa9f55b"
+},
+{
+"title": "Salsa-Abend",
+"subtitle": null,
+"date": "2027-01-13",
+"end_date": "2027-01-27",
+"time": "21:15",
+"venue": "Glashaus",
+"organizer": "Glashaus e.V.",
+"category": "Club & Party",
+"tags": [
+"Salsa",
+"Tanz",
+"Campus"
+],
+"description": "Offener Salsa-Tanzabend im studentischen Kulturcafé Glashaus am Campus.",
+"price": "Eintritt frei",
+"url": "https://www.glashaus.org/programm",
+"sources": [
+"Glashaus e.V."
+],
+"house": "Glashaus",
+"id": "b50d295e8d",
+"termine": [
+{
+"date": "2027-01-13",
+"time": "21:15",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "21:15",
+"hinweis": null
+},
+{
+"date": "2027-01-27",
+"time": "21:15",
+"hinweis": null
+}
+]
 },
 {
 "title": "Nachts im Museum",
@@ -5238,12 +5201,12 @@
 ],
 "description": "Ein alternder Regisseur probt mit einer Ersatzschauspielerin und merkt, dass sie ein menschenähnlicher Roboter ist. Regie: Gordian Beck, Dauer etwa 90 Minuten plus Pause.",
 "price": null,
-"url": "https://okticket.de/tickets-actress-4-1-bayreuth-brandenburger-kulturstadl-e62396",
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Actress-4Punkt1.php",
 "termine": [
 {
 "date": "2027-01-16",
 "time": "20:00",
-"hinweis": null
+"hinweis": "Premiere"
 },
 {
 "date": "2027-01-22",
@@ -8231,6 +8194,30 @@
 ],
 "house": "Kunstmuseum",
 "id": "e317c40526"
+},
+{
+"title": "Masterkonzert Johanna Heunisch",
+"subtitle": "Orgelmusik von Buxtehude, Brahms, Bach u. a.",
+"date": "2027-02-19",
+"end_date": null,
+"time": "19:00",
+"venue": "Hochschule für evangelische Kirchenmusik, Wilhelminenstraße 9",
+"organizer": "Hochschule für evangelische Kirchenmusik Bayreuth",
+"category": "Klassik",
+"tags": [
+"Orgel",
+"Masterkonzert",
+"Kirchenmusik"
+],
+"description": "Die Masterstudentin Johanna Heunisch spielt Orgelwerke unter anderem von Buxtehude, Brahms und Bach.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://www.hfk-bayreuth.de/veranstaltungen/?etID=8378244&until=yes&no_cache=1",
+"termine": null,
+"sources": [
+"Hochschule für evangelische Kirchenmusik Bayreuth"
+],
+"house": "Kirchen",
+"id": "67d938f979"
 },
 {
 "title": "Mamaladnamala – Die Impro-Show",
