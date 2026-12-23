@@ -1121,7 +1121,7 @@
 "url": "https://www.deutsches-schreibmaschinenmuseum.de/startseite.html"
 }
 ],
-"updated": "2026-12-23T00:51+01:00",
+"updated": "2026-12-24T00:52+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1492,433 +1492,6 @@
 "id": "8948594328"
 },
 {
-"title": "Weihnachtlicher Stadtrundgang",
-"subtitle": "Tägliche Adventsführung",
-"date": "2026-12-23",
-"end_date": "2027-01-06",
-"time": "10:30",
-"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
-"organizer": "Bayreuth Marketing & Tourismus GmbH",
-"category": "Führung",
-"tags": [
-"Stadtführung",
-"Advent",
-"Altstadt",
-"Weihnachten",
-"Stadtrundgang"
-],
-"description": "Zweistündiger Rundgang zu den Sehenswürdigkeiten der Innenstadt in der Advents- und Weihnachtszeit, täglich um 10:30 Uhr ab der Tourist-Information (nicht am 24. und 25.12.). Höchstens 25 Teilnehmende.",
-"price": "12 €, Schüler/Studierende 6 €",
-"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/weihnachtlicher-stadtrundgang/",
-"sources": [
-"Bayreuth Tourismus",
-"Bayreuth Marketing & Tourismus",
-"Stadt, Land, Leben (region-bayreuth.de)",
-"Bayreuth Tourismus, Führungsprogramm 2026"
-],
-"house": "Stadtführungen",
-"id": "85df4436b4",
-"termine": [
-{
-"date": "2026-12-23",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-04",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-05",
-"time": "10:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "10:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": "2027-01-03",
-"time": "16:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "fa8a11b5b6",
-"termine": [
-{
-"date": "2026-12-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Posaunenchor Hummeltal",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": null,
-"time": "17:00",
-"venue": "Stadtparkett – Aktionsbühne Christkindlesmarkt, Maximilianstraße",
-"organizer": "Stadt Bayreuth",
-"category": "Klassik",
-"tags": [
-"Bläser",
-"Advent",
-"Christkindlesmarkt"
-],
-"description": "Der Posaunenchor Hummeltal spielt adventliche Bläsermusik auf der Aktionsbühne des Christkindlesmarkts.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/posaunenchor-hummeltal-bayreuth-95444-d9ay92",
-"termine": null,
-"sources": [
-"Stadt Bayreuth, Christkindlesmarkt-Aktionsbühne (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "1c11a80830"
-},
-{
-"title": "Homecoming – Zurück in Bayreuth. Zurück ins Dorf",
-"subtitle": "mit Jonas Taubmann",
-"date": "2026-12-23",
-"end_date": null,
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Musik",
-"Winterdorf",
-"Homecoming"
-],
-"description": "Abend für alle, die über die Feiertage nach Bayreuth zurückkehren; Jonas Taubmann gestaltet das Programm musikalisch. Von 18 bis 23 Uhr.",
-"price": null,
-"url": "https://winterdorf-bayreuth.de/events/jonas-taubmann-824-732-826-963-545/",
-"termine": null,
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "cc5d9751d9"
-},
-{
-"title": "Table Top Spieleabend",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": null,
-"time": "19:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Tabletop",
-"Spieleabend",
-"Brettspiele"
-],
-"description": "Offener Abend für Tabletop- und Strategiespiele im Haus des Spiels, letzter Spieleabend vor der Winterpause.",
-"price": "Eintritt frei",
-"url": "https://wundersam-anders.de/kalender/",
-"termine": null,
-"sources": [
-"wundersam anders e. V."
-],
-"house": "Weitere Orte",
-"id": "00425eeacb"
-},
-{
-"title": "Blood Bowl im Haus des Spiels",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": "2027-01-20",
-"time": "19:00",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e. V.",
-"category": "Games",
-"tags": [
-"Tabletop",
-"Fantasy-Football",
-"Spieleabend",
-"Spieltreff"
-],
-"description": "Offener Spielabend und Ligabetrieb für das Tabletop-Spiel Blood Bowl, jeden Mittwoch ab 19 Uhr; Neulinge willkommen.",
-"price": null,
-"url": "https://wundersam-anders.de/blood-bowl-mittwoch/",
-"sources": [
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "ccaf0d95d5",
-"termine": [
-{
-"date": "2026-12-23",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "19:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Labortheater",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": "2027-02-10",
-"time": "19:30",
-"venue": "Haus des Spiels, Bernecker Straße 15",
-"organizer": "wundersam anders e.V.",
-"category": "Theater",
-"tags": [
-"Theatergruppe",
-"Mitmachen",
-"offen"
-],
-"description": "Offene Theatergruppe mit Forumtheater, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen jeden zweiten Mittwoch ab 19:30 Uhr auf der Bühne im Haus des Spiels; vom 24.12. bis 10.01. ist Winterpause, Januartermine sind noch nicht veröffentlicht.",
-"price": "frei, Spenden willkommen",
-"url": "https://wundersam-anders.de/kalender/",
-"sources": [
-"wundersam anders e.V.",
-"Haus des Spiels (wundersam anders e.V.)"
-],
-"house": "Weitere Orte",
-"id": "df150aa094",
-"termine": [
-{
-"date": "2026-12-23",
-"time": "19:30",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "19:30",
-"hinweis": null
-},
-{
-"date": "2027-02-10",
-"time": "19:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Jeeps",
-"subtitle": "Komödie von Nora Abdel-Maksoud",
-"date": "2026-12-23",
-"end_date": "2026-12-28",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Erbschaft",
-"Gegenwartsdramatik",
-"Studiobühne"
-],
-"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
-"price": null,
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)",
-"Bayreuther Tagblatt / bayreuth4U"
-],
-"house": "Studiobühne",
-"id": "8ac47ac88b",
-"termine": [
-{
-"date": "2026-12-23",
-"time": "20:00",
-"hinweis": "Zusatzvorstellung"
-},
-{
-"date": "2026-12-28",
-"time": "20:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Homecoming Party",
-"subtitle": null,
-"date": "2026-12-23",
-"end_date": null,
-"time": "21:00",
-"venue": "FABRIK Bayreuth, Erlanger Straße 2",
-"organizer": "FABRIK Bayreuth",
-"category": "Club & Party",
-"tags": [
-"Club",
-"Rap",
-"House",
-"Techno"
-],
-"description": "Party am Abend vor Heiligabend mit Rap, House, Disco, Techno und Party-Klassikern; Einlass ab 21 Uhr.",
-"price": null,
-"url": "https://fabrik-bayreuth.com/events",
-"termine": null,
-"sources": [
-"FABRIK Bayreuth"
-],
-"house": "Clubs",
-"id": "a56b109610"
-},
-{
-"title": "Tongranulat Klubnacht: Homecoming!",
-"subtitle": "House und Techno mit Residents und Gästen",
-"date": "2026-12-23",
-"end_date": null,
-"time": "22:00",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": "Neuneinhalb e. V.",
-"category": "Club & Party",
-"tags": [
-"House",
-"Techno",
-"Homecoming"
-],
-"description": "Klubnacht des Bayreuther Kollektivs Tongranulat am Abend vor Heiligabend mit House und Techno bis 5 Uhr. Angekündigt sind unter anderem Al Dente und MAD IGEL.",
-"price": "5 € (Abendkasse)",
-"url": "https://www.neuneinhalb.org/veranstaltungen/tongranulat-klubnacht-2/edate/2026-12-23",
-"termine": null,
-"sources": [
-"Neuneinhalb e. V."
-],
-"house": "Neuneinhalb",
-"id": "1e2340ece2"
-},
-{
 "title": "Die Bremer Stadtmusikanten",
 "subtitle": "Märchen nach den Brüdern Grimm",
 "date": "2026-12-24",
@@ -1984,6 +1557,92 @@
 {
 "date": "2027-01-06",
 "time": "15:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-25",
+"end_date": "2027-01-03",
+"time": "16:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "d9443958be",
+"termine": [
+{
+"date": "2026-12-25",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
 "hinweis": "Letzte Vorstellung"
 }
 ]
@@ -2233,6 +1892,96 @@
 ],
 "house": "Friedrichsforum",
 "id": "2de6ba4e78"
+},
+{
+"title": "Weihnachtlicher Stadtrundgang",
+"subtitle": "Tägliche Adventsführung",
+"date": "2026-12-26",
+"end_date": "2027-01-06",
+"time": "10:30",
+"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
+"organizer": "Bayreuth Marketing & Tourismus GmbH",
+"category": "Führung",
+"tags": [
+"Stadtführung",
+"Advent",
+"Altstadt",
+"Weihnachten",
+"Stadtrundgang"
+],
+"description": "Zweistündiger Rundgang zu den Sehenswürdigkeiten der Innenstadt in der Advents- und Weihnachtszeit, täglich um 10:30 Uhr ab der Tourist-Information (nicht am 24. und 25.12.). Höchstens 25 Teilnehmende.",
+"price": "12 €, Schüler/Studierende 6 €",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/weihnachtlicher-stadtrundgang/",
+"sources": [
+"Bayreuth Tourismus",
+"Bayreuth Marketing & Tourismus",
+"Stadt, Land, Leben (region-bayreuth.de)",
+"Bayreuth Tourismus, Führungsprogramm 2026"
+],
+"house": "Stadtführungen",
+"id": "fa63a4b6b0",
+"termine": [
+{
+"date": "2026-12-26",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-04",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-05",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "10:30",
+"hinweis": null
+}
+]
 },
 {
 "title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
@@ -2674,7 +2423,7 @@
 "Premiere"
 ],
 "description": "Eine Regisseurin soll mit zwei eitlen, wenig begabten Schauspielern bei knappem Budget den Silvesterklassiker „Dinner for One“ einstudieren; die berühmte Szene mit Miss Sophie und Butler James ist Teil des Stücks. Regie: Gordian Beck.",
-"price": null,
+"price": "ausverkauft (laut okticket, Ticketshop des Kulturstadls)",
 "url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Dinner_for_one_2026.php",
 "sources": [
 "Brandenburger Kulturstadl"
@@ -2734,6 +2483,33 @@
 ],
 "house": "Markgräfliches Opernhaus",
 "id": "f4967b8738"
+},
+{
+"title": "Jeeps",
+"subtitle": "Komödie von Nora Abdel-Maksoud",
+"date": "2026-12-28",
+"end_date": null,
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Studio, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Erbschaft",
+"Gegenwartsdramatik",
+"Studiobühne"
+],
+"description": "Komödie von Nora Abdel-Maksoud über eine Erbschaftslotterie, inszeniert von der Studiobühne im Studio in der Röntgenstraße.",
+"price": null,
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2158",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)",
+"Bayreuther Tagblatt / bayreuth4U"
+],
+"house": "Studiobühne",
+"id": "492b4800b2",
+"hinweis": "Letzte Vorstellung"
 },
 {
 "title": "Tom Gaebel & His Orchestra: A Swinging Christmas",
@@ -3254,7 +3030,7 @@
 "Museum",
 "ab 5 Jahren"
 ],
-"description": "Führung für Kinder ab fünf Jahren über die Geschichte von Silvester, Feuerwerk und Jahreswechsel. Das Museum ist laut Stadt vom 22. Dezember bis 6. Januar geschlossen; ob die Führung stattfindet, bitte beim Museum erfragen.",
+"description": "Führung für Kinder ab fünf Jahren über die Geschichte von Silvester, Feuerwerk und Jahreswechsel. Laut Museumsseite ist das Haus nur am 24. und 25. Dezember geschlossen, eine Meldung der Stadt nannte dagegen 22. Dezember bis 6. Januar – bitte vorab beim Museum nachfragen.",
 "price": "2–3 €",
 "url": "https://region-bayreuth.de/veranstaltung/kinderfuehrung-zeitreise-silvester-neujahr-bayreuth-95444-gyiqli",
 "termine": null,
@@ -4606,6 +4382,42 @@
 "id": "4abe40764b"
 },
 {
+"title": "Blood Bowl im Haus des Spiels",
+"subtitle": null,
+"date": "2027-01-13",
+"end_date": "2027-01-20",
+"time": "19:00",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e. V.",
+"category": "Games",
+"tags": [
+"Tabletop",
+"Fantasy-Football",
+"Spieleabend",
+"Spieltreff"
+],
+"description": "Offener Spielabend und Ligabetrieb für das Tabletop-Spiel Blood Bowl, jeden Mittwoch ab 19 Uhr; Neulinge willkommen.",
+"price": null,
+"url": "https://wundersam-anders.de/blood-bowl-mittwoch/",
+"sources": [
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "a34e6cf611",
+"termine": [
+{
+"date": "2027-01-13",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "19:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Frauen reden über Frauen",
 "subtitle": "Vortragsreihe mit Dr. Irene Mildenberger",
 "date": "2027-01-13",
@@ -4627,6 +4439,47 @@
 ],
 "house": "Weitere Orte",
 "id": "034f1164fd"
+},
+{
+"title": "Labortheater",
+"subtitle": null,
+"date": "2027-01-13",
+"end_date": "2027-02-24",
+"time": "19:30",
+"venue": "Haus des Spiels, Bernecker Straße 15",
+"organizer": "wundersam anders e.V.",
+"category": "Theater",
+"tags": [
+"Theatergruppe",
+"Mitmachen",
+"offen"
+],
+"description": "Offene Theatergruppe mit Forumtheater, bei dem das Publikum mitspielen kann; Mitmachen ohne Vorkenntnisse möglich. Treffen jeden zweiten Mittwoch von 19:30 bis 21 Uhr auf der Bühne im Haus des Spiels (Winterpause 24.12.–10.01.).",
+"price": "frei, Spenden willkommen",
+"url": "https://wundersam-anders.de/kalender/",
+"sources": [
+"wundersam anders e.V.",
+"Haus des Spiels (wundersam anders e.V.)"
+],
+"house": "Weitere Orte",
+"id": "68d50f8401",
+"termine": [
+{
+"date": "2027-01-13",
+"time": "19:30",
+"hinweis": null
+},
+{
+"date": "2027-02-10",
+"time": "19:30",
+"hinweis": null
+},
+{
+"date": "2027-02-24",
+"time": "19:30",
+"hinweis": null
+}
+]
 },
 {
 "title": "Filmgespräch: Frau Winkler verlässt das Haus",
@@ -8424,6 +8277,80 @@
 ],
 "house": "Studiobühne",
 "id": "aae638bfc2"
+},
+{
+"title": "Concertgebouw Kammerorchester Amsterdam",
+"subtitle": "mit Andreas Ottensamer (Klarinette)",
+"date": "2027-02-24",
+"end_date": null,
+"time": "19:30",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Friedrichsforum",
+"category": "Klassik",
+"tags": [
+"Kammerorchester",
+"Klarinette",
+"Beethoven",
+"Piazzolla"
+],
+"description": "Das Amsterdamer Kammerorchester unter Konzertmeister Alessandro Di Giacomo spielt mit dem Klarinettisten Andreas Ottensamer Werke von Kilar, Mendelssohn, Beethoven (Streichquartette in Orchesterfassung) und Piazzollas „Histoire du Tango“. Einlass ins Haus 18:30 Uhr.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20270224-concertgebouw-kammerorchester-amsterdam/",
+"termine": null,
+"sources": [
+"Friedrichsforum"
+],
+"house": "Friedrichsforum",
+"id": "34080c9d99"
+},
+{
+"title": "Filmgespräch: Future Council",
+"subtitle": null,
+"date": "2027-02-24",
+"end_date": null,
+"time": "19:30",
+"venue": "Cineplex Bayreuth",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Film",
+"tags": [
+"Filmgespräch",
+"EBW",
+"Kino"
+],
+"description": "Vorführung des Films „Future Council“ in der Filmgesprächsreihe des Evangelischen Bildungswerks; anschließend Gespräch mit Fachleuten aus der Region oder dem Regieteam.",
+"price": "regulärer Kinoeintritt",
+"url": "https://ebw-oberfranken-mitte.de/wp-content/uploads/2026/09/EBW_Programmheft_HW_2026_2027_aktualisiert_Homepage.pdf",
+"termine": null,
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Kino",
+"id": "a669e85d23"
+},
+{
+"title": "dicht & ergreifend – Zweiländerdreieck",
+"subtitle": null,
+"date": "2027-02-24",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Hip-Hop",
+"Mundart",
+"Bayern",
+"Clubtour"
+],
+"description": "Das bayerische Rap-Duo dicht & ergreifend stellt im kleinen Bandformat sein Konzeptalbum „Das Zweiländerdreieck“ vor, halb im Dialekt, halb auf Hochdeutsch. Einlass 19:00 Uhr.",
+"price": "44 €",
+"url": "https://www.das-zentrum.de/veranstaltung/dicht-ergreifend-zweilaenderdreieck/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM"
+],
+"house": "Das Zentrum",
+"id": "df487349bb"
 }
 ]
 }
