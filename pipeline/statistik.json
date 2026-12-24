@@ -1,87 +1,72 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-23T11:28+01:00",
+ "abgerufen": "2026-12-24T11:41+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 2,
+ "heute_bis_abruf": 0,
  "gestern": {
-  "von": "2026-12-22",
-  "bis": "2026-12-22",
-  "besucher": 16,
+  "von": "2026-12-23",
+  "bis": "2026-12-23",
+  "besucher": 8,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 7
+    "besucher": 4
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 3
-   },
-   {
-    "pfad": "/sparte/klassik.html",
-    "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
     "besucher": 2
    },
    {
-    "pfad": "/ort/oberfrankenhalle.html",
-    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/sparte/club-party.html",
+    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
-    "pfad": "/ort/rw21.html",
-    "titel": "RW21: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/ort/markgraefliches-opernhaus.html",
-    "titel": "Markgräfliches Opernhaus: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/sparte/kinder-familie.html",
-    "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 9
-   },
-   {
-    "name": "(direkt)",
     "besucher": 4
    },
    {
-    "name": "chatgpt.com",
+    "name": "(direkt)",
     "besucher": 2
    },
    {
-    "name": "kulturzettel-bayreuth.de/ort/oberfrankenhalle.html",
+    "name": "chatgpt.com",
+    "besucher": 1
+   },
+   {
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-16",
-  "bis": "2026-12-22",
-  "besucher": 100,
+  "von": "2026-12-17",
+  "bis": "2026-12-23",
+  "besucher": 91,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 48
+    "besucher": 46
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 28
+    "besucher": 23
    },
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 6
+    "besucher": 5
    },
    {
     "pfad": "/kino.html",
@@ -99,6 +84,11 @@
     "besucher": 2
    },
    {
+    "pfad": "/sparte/club-party.html",
+    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
+    "besucher": 2
+   },
+   {
     "pfad": "/ort/oberfrankenhalle.html",
     "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
@@ -106,11 +96,6 @@
    {
     "pfad": "/ort/becher-braeu.html",
     "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/sparte/literatur.html",
-    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
@@ -127,45 +112,27 @@
     "pfad": "/ort/brandenburger-kulturstadl.html",
     "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
-   },
-   {
-    "pfad": "/sparte/club-party.html",
-    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/ueber.html",
-    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
-    "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 57
+    "besucher": 52
    },
    {
     "name": "(direkt)",
-    "besucher": 15
+    "besucher": 16
    },
    {
     "name": "chatgpt.com",
-    "besucher": 14
+    "besucher": 12
    },
    {
     "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 5
+    "besucher": 4
    },
    {
     "name": "www.ecosia.org",
-    "besucher": 2
-   },
-   {
-    "name": "kulturzettel-bayreuth.de",
-    "besucher": 2
-   },
-   {
-    "name": "kulturtoepfe.de",
     "besucher": 2
    },
    {
@@ -177,25 +144,33 @@
     "besucher": 1
    },
    {
+    "name": "kulturzettel-bayreuth.de",
+    "besucher": 1
+   },
+   {
+    "name": "kulturtoepfe.de",
+    "besucher": 1
+   },
+   {
     "name": "kulturzettel-bayreuth.de/ort/oberfrankenhalle.html",
     "besucher": 1
    }
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-11-25",
-  "bis": "2026-12-22",
-  "besucher": 370,
+  "von": "2026-11-26",
+  "bis": "2026-12-23",
+  "besucher": 371,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 137
+    "besucher": 141
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 120
+    "besucher": 119
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -205,7 +180,7 @@
    {
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
-    "besucher": 14
+    "besucher": 15
    },
    {
     "pfad": "/sparte/klassik.html",
@@ -218,18 +193,8 @@
     "besucher": 8
    },
    {
-    "pfad": "/sparte/literatur.html",
-    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
-    "besucher": 5
-   },
-   {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 5
-   },
-   {
-    "pfad": "/sparte/games.html",
-    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
     "besucher": 5
    },
    {
@@ -243,8 +208,18 @@
     "besucher": 4
    },
    {
+    "pfad": "/sparte/games.html",
+    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
+    "besucher": 4
+   },
+   {
     "pfad": "/ort/brandenburger-kulturstadl.html",
     "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 4
+   },
+   {
+    "pfad": "/sparte/club-party.html",
+    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
     "besucher": 4
    },
    {
@@ -253,28 +228,32 @@
     "besucher": 3
    },
    {
-    "pfad": "/ort/glashaus.html",
-    "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/sparte/literatur.html",
+    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
     "besucher": 3
    },
    {
-    "pfad": "/sparte/club-party.html",
-    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
+    "pfad": "/ort/glashaus.html",
+    "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 3
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 180
+    "besucher": 182
    },
    {
     "name": "chatgpt.com",
-    "besucher": 67
+    "besucher": 66
    },
    {
     "name": "(direkt)",
     "besucher": 61
+   },
+   {
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
+    "besucher": 9
    },
    {
     "name": "duckduckgo.com",
@@ -286,10 +265,6 @@
    },
    {
     "name": "kulturzettel-bayreuth.de",
-    "besucher": 8
-   },
-   {
-    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
     "besucher": 8
    },
    {
@@ -308,33 +283,33 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 195
+    "besucher": 196
    },
    {
     "name": "Safari",
-    "besucher": 156
+    "besucher": 155
    },
    {
     "name": "Firefox",
-    "besucher": 21
+    "besucher": 20
    }
   ],
   "systeme": [
    {
     "name": "Android",
-    "besucher": 149
+    "besucher": 150
    },
    {
     "name": "iOS",
-    "besucher": 143
+    "besucher": 140
    },
    {
     "name": "Windows",
-    "besucher": 57
+    "besucher": 56
    },
    {
     "name": "macOS",
-    "besucher": 17
+    "besucher": 19
    },
    {
     "name": "Linux",
@@ -344,15 +319,15 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 288
+    "besucher": 286
    },
    {
     "name": "",
-    "besucher": 15
+    "besucher": 17
    },
    {
     "name": "",
-    "besucher": 55
+    "besucher": 54
    },
    {
     "name": "",
@@ -385,24 +360,20 @@
     "besucher": 1
    },
    {
-    "name": "Czechia",
-    "besucher": 1
-   },
-   {
     "name": "Croatia",
     "besucher": 1
    },
    {
     "name": "Italy",
     "besucher": 1
+   },
+   {
+    "name": "Kazakhstan",
+    "besucher": 1
    }
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-09-24",
-   "besucher": 0
-  },
   {
    "tag": "2026-09-25",
    "besucher": 0
@@ -761,6 +732,10 @@
   },
   {
    "tag": "2026-12-23",
+   "besucher": 8
+  },
+  {
+   "tag": "2026-12-24",
    "besucher": 0
   }
  ]
