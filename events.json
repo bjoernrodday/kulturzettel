@@ -1119,9 +1119,13 @@
 {
 "name": "Deutsches Schreibmaschinenmuseum",
 "url": "https://www.deutsches-schreibmaschinenmuseum.de/startseite.html"
+},
+{
+"name": "Ev.-Luth. Kirchengemeinde Lutherkirche – Konzerte",
+"url": "https://www.lutherkirche-bayreuth.de/gottesdienste/konzerte"
 }
 ],
-"updated": "2026-12-24T00:52+01:00",
+"updated": "2026-12-25T01:02+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1236,7 +1240,7 @@
 "Kunstvermittlung",
 "Inklusion"
 ],
-"description": "Erste umfassende Schau aus dem Nachlass des oberfränkischen Bildhauers Artur Dieter Trantenroth (1940–2019): Skulpturen, Objekte, Zeichnungen, Fotoserien und Archivmaterial in sieben Räumen. Eröffnung am So 25.10. um 11 Uhr mit Grußwort von Bürgermeister Stefan Schuh und Einführung von Alexandra Kuhnke; danach geöffnet Di–So 10–17 Uhr.",
+"description": "Erste umfassende Schau aus dem Nachlass des oberfränkischen Bildhauers Artur Dieter Trantenroth (1940–2019): Skulpturen, Objekte, Zeichnungen, Fotoserien und Archivmaterial in sieben Räumen. Eröffnung am So 25.10. um 11 Uhr mit Grußwort von Bürgermeister Stefan Schuh und Einführung von Alexandra Kuhnke; danach geöffnet Di–So 10–17 Uhr. Über die Feiertage: 24. und 25.12. geschlossen, 31.12. 10–14 Uhr, 01.01. 13–17 Uhr.",
 "price": "frei bis 5 €",
 "url": "https://www.kunstmuseum-bayreuth.de/aktuelles/aktuelle-ausstellung",
 "sources": [
@@ -1285,7 +1289,7 @@
 "Malerei",
 "Zeichnung"
 ],
-"description": "Ausstellung von Karin E. Pollak im Ausstellungsraum des ÖBG; Eröffnung am 1. November um 11:30 Uhr.",
+"description": "Ausstellung von Karin E. Pollak im Ausstellungsraum des ÖBG; Eröffnung am 1. November um 11:30 Uhr. Zu sehen bis 28. Februar, Mo–Fr 10–15 Uhr, sonn- und feiertags 10–16 Uhr.",
 "price": null,
 "url": "https://www.obg.uni-bayreuth.de/de/veranstaltungen/20261101-Eroeffnung-KarinEPollak/index.html",
 "sources": [
@@ -1385,7 +1389,7 @@
 "Gegenwartskunst",
 "Kabinett"
 ],
-"description": "128. Kabinettausstellung des Kunstvereins; Eröffnung am Sonntag, 29. November, um 11 Uhr.",
+"description": "128. Kabinettausstellung des Kunstvereins; Eröffnung am Sonntag, 29. November, um 11 Uhr. Zu sehen im Kunstkabinett des Kunstmuseums (Di–So 10–17 Uhr). Über die Feiertage: 24. und 25.12. geschlossen, 31.12. 10–14 Uhr, 01.01. 13–17 Uhr.",
 "price": null,
 "url": "https://kunstverein-bayreuth.de/johannes-schreiber/",
 "sources": [
@@ -1490,76 +1494,6 @@
 ],
 "house": "Weitere Orte",
 "id": "8948594328"
-},
-{
-"title": "Die Bremer Stadtmusikanten",
-"subtitle": "Märchen nach den Brüdern Grimm",
-"date": "2026-12-24",
-"end_date": "2027-01-06",
-"time": "15:00",
-"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
-"organizer": "Brandenburger Kulturstadl",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Kindertheater",
-"Grimm"
-],
-"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
-"price": null,
-"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
-"sources": [
-"Brandenburger Kulturstadl"
-],
-"house": "Brandenburger Kulturstadl",
-"id": "7b2f8115a0",
-"termine": [
-{
-"date": "2026-12-24",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
 },
 {
 "title": "Bayreuther Weihnachtscircus 2026/27",
@@ -2024,6 +1958,94 @@
 "id": "4d5bfb5a81"
 },
 {
+"title": "Die Bremer Stadtmusikanten",
+"subtitle": "Märchen nach den Brüdern Grimm",
+"date": "2026-12-26",
+"end_date": "2027-01-06",
+"time": "14:00",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Kindertheater",
+"Grimm"
+],
+"description": "Märchen nach den Brüdern Grimm, inszeniert von Gordian Beck.",
+"price": null,
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Die-Bremer-Stadtmusikanten.php",
+"sources": [
+"Brandenburger Kulturstadl"
+],
+"house": "Brandenburger Kulturstadl",
+"id": "49865c840c",
+"termine": [
+{
+"date": "2026-12-26",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:30",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "One Night in Moscow – Russian Music Night",
+"subtitle": null,
+"date": "2026-12-26",
+"end_date": null,
+"time": "22:30",
+"venue": "Club Frisco, Bamberger Straße 27",
+"organizer": null,
+"category": "Club & Party",
+"tags": [
+"Party",
+"Russische Musik"
+],
+"description": "Partynacht mit russischer Musik im Club Frisco.",
+"price": null,
+"url": "https://www.regioactive.de/events/14170/bayreuth/veranstaltungen-party-konzerte",
+"termine": null,
+"sources": [
+"Hinweis: regioactive"
+],
+"house": "Clubs",
+"id": "548c5dc965"
+},
+{
 "title": "Drei Nüsse für Aschenbrödel",
 "subtitle": null,
 "date": "2026-12-27",
@@ -2458,6 +2480,30 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Themenführung: Warum kommen und gehen Arten?",
+"subtitle": "Evolution – Wandel in der Geschichte des Lebens",
+"date": "2026-12-27",
+"end_date": null,
+"time": null,
+"venue": "Urwelt-Museum Oberfranken, Kanzleistraße 1",
+"organizer": "Urwelt-Museum Oberfranken (SNSB)",
+"category": "Führung",
+"tags": [
+"Evolution",
+"Erdgeschichte",
+"Themenführung"
+],
+"description": "Erste Ausgabe der neuen Themenführungen, die das Urwelt-Museum künftig an jedem letzten Sonntag im Monat anbietet; es geht um Entstehen und Aussterben von Arten im Lauf der Erdgeschichte. Höchstens 15 Teilnehmende, Uhrzeit laut Museum noch nicht veröffentlicht.",
+"price": "im Museumseintritt enthalten",
+"url": "https://urwelt-museum.snsb.de/",
+"termine": null,
+"sources": [
+"Urwelt-Museum Oberfranken"
+],
+"house": "Urwelt-Museum",
+"id": "aa8e089e29"
 },
 {
 "title": "Vom Alten Fritz bis Checker Tobi – Berühmte Gäste im Opernhaus",
@@ -3030,7 +3076,7 @@
 "Museum",
 "ab 5 Jahren"
 ],
-"description": "Führung für Kinder ab fünf Jahren über die Geschichte von Silvester, Feuerwerk und Jahreswechsel. Laut Museumsseite ist das Haus nur am 24. und 25. Dezember geschlossen, eine Meldung der Stadt nannte dagegen 22. Dezember bis 6. Januar – bitte vorab beim Museum nachfragen.",
+"description": "Führung für Kinder ab fünf Jahren über die Geschichte von Silvester, Feuerwerk und Jahreswechsel. Laut Meldung der Stadt Bayreuth vom 15.12. ist das Historische Museum vom 22. Dezember bis einschließlich 6. Januar für Besucher geschlossen, gebuchte Führungen finden statt – ob die offene Kinderführung stattfindet, bitte vorab beim Museum erfragen.",
 "price": "2–3 €",
 "url": "https://region-bayreuth.de/veranstaltung/kinderfuehrung-zeitreise-silvester-neujahr-bayreuth-95444-gyiqli",
 "termine": null,
@@ -3978,7 +4024,7 @@
 ],
 "description": "Der kleine Galerieraum gegenüber der Bar des Neuneinhalb, in dem seit 2022 monatlich wechselnde Beiträge zu sehen sind, stellt sich im Januar selbst vor. Einlass 19 Uhr.",
 "price": "Eintritt frei",
-"url": "https://www.neuneinhalb.org/veranstaltungen/",
+"url": "https://www.neuneinhalb.org/veranstaltungen/die-nische-ueber-die-nische/edate/2027-01-11",
 "termine": null,
 "sources": [
 "Neuneinhalb"
@@ -4521,7 +4567,7 @@
 ],
 "description": "Die Filmreihe Kino Jenseits zeigt wenig bekannte Filme des Blaxploitation-Kinos der frühen 1970er-Jahre in englischer Originalfassung; die Titel werden vorab nicht genannt.",
 "price": "Eintritt frei, Spenden willkommen",
-"url": "https://www.neuneinhalb.org/veranstaltungen/",
+"url": "https://www.neuneinhalb.org/veranstaltungen/kino-jenseits-blaxploitation/edate/2027-01-13",
 "termine": null,
 "sources": [
 "Neuneinhalb"
@@ -6919,30 +6965,6 @@
 "id": "aa582f1afb"
 },
 {
-"title": "scheitern.dreitausend",
-"subtitle": "Unentschieden für immer Tour 2027",
-"date": "2027-02-03",
-"end_date": null,
-"time": "20:00",
-"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
-"organizer": null,
-"category": "Pop, Rock & Jazz",
-"tags": [
-"Indie",
-"Punk",
-"Live-Konzert"
-],
-"description": "Die Band scheitern.dreitausend spielt auf ihrer Tour zum Album „Unentschieden für immer“ im Neuneinhalb. Angaben nur aus Veranstaltungsportalen, eine Ankündigung des Hauses lag nicht vor.",
-"price": null,
-"url": "https://www.eventfinder.de/bayreuth/veranstaltungen/februar/",
-"termine": null,
-"sources": [
-"Hinweis: eventfinder"
-],
-"house": "Neuneinhalb",
-"id": "4c2bbe9ade"
-},
-{
 "title": "Maxi Gstettenbauer – Komplett absurd",
 "subtitle": null,
 "date": "2027-02-03",
@@ -7580,7 +7602,7 @@
 "Holst"
 ],
 "description": "Orchester und Chor der Universität unternehmen eine musikalische Reise durch Raum und Zeit, u. a. mit Auszügen aus Haydns „Schöpfung“, Holsts „Planeten“ (Jupiter), Chatschaturjans Adagio aus „Gayaneh“ und Nic Schillings „Farewell to a Dying Star“. Leitung: Felix Brendel, Albert Hubert und Johannes Sell; Einlass 19 Uhr.",
-"price": "9–18,50 €",
+"price": "ab 14,50 €, ermäßigt 10 €",
 "url": "https://uniorchester-bayreuth.de/konzerte/2027-2/zwischen-himmel-und-unendlichkeit/",
 "termine": null,
 "sources": [
@@ -8255,6 +8277,29 @@
 "id": "43e56740c2"
 },
 {
+"title": "KARISMA",
+"subtitle": null,
+"date": "2027-02-21",
+"end_date": null,
+"time": "17:00",
+"venue": "Katharina-von-Bora-Kirche, Meyernberg",
+"organizer": "Förderverein Evangelisches Gemeindezentrum Meyernberg e.V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Kirchenkonzert",
+"Meyernberg"
+],
+"description": "Konzert mit KARISMA in der Katharina-von-Bora-Kirche, veranstaltet vom Förderverein des Gemeindezentrums Meyernberg. Nähere Angaben zum Programm nennt die Gemeinde bisher nicht.",
+"price": null,
+"url": "https://www.lutherkirche-bayreuth.de/gottesdienste/konzerte",
+"termine": null,
+"sources": [
+"Ev.-Luth. Kirchengemeinde Bayreuth-Lutherkirche"
+],
+"house": "Kirchen",
+"id": "6961117496"
+},
+{
 "title": "Lesung: Indien",
 "subtitle": "von Josef Hader und Alfred Dorfer",
 "date": "2027-02-21",
@@ -8351,6 +8396,55 @@
 ],
 "house": "Das Zentrum",
 "id": "df487349bb"
+},
+{
+"title": "HEISSMANN!",
+"subtitle": "Entertainment vom Feinsten mit der Thilo Wolf Big Band",
+"date": "2027-02-25",
+"end_date": null,
+"time": "19:30",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Veranstaltungsservice Bamberg GmbH",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Volker Heißmann",
+"Big Band",
+"Entertainment"
+],
+"description": "Volker Heißmann singt mit der Thilo Wolf Big Band Klassiker von Udo Jürgens, Peter Alexander, Harald Juhnke und Frank Sinatra in neuen Big-Band-Arrangements; als Gast ist Musicaldarsteller André Sultan-Sade dabei.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20270225-heissmann",
+"termine": null,
+"sources": [
+"Friedrichsforum"
+],
+"house": "Friedrichsforum",
+"id": "50d981c98a"
+},
+{
+"title": "Er war 16 und ich 31",
+"subtitle": "Was heißt eigentlich „HOSSA!“?",
+"date": "2027-02-25",
+"end_date": null,
+"time": "19:30",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "Andreas Pietsch Hitgeschichten",
+"category": "Kabarett & Comedy",
+"tags": [
+"Kabarett",
+"Schlager",
+"70er Jahre",
+"Mitsingen"
+],
+"description": "Andreas Pietsch geht mit Musiker Marco Pfennig den Rätseln der Schlagertexte der 70er Jahre nach, mit Mitsingteil. Einlass 18:30 Uhr.",
+"price": "25,40 €",
+"url": "https://www.das-zentrum.de/veranstaltung/er-war-16-und-ich-31-schlagersaenger-fussballnationalmannschaft/",
+"termine": null,
+"sources": [
+"Das Zentrum"
+],
+"house": "Das Zentrum",
+"id": "ce5e46dcc8"
 }
 ]
 }
