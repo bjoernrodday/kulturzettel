@@ -1125,7 +1125,7 @@
 "url": "https://www.lutherkirche-bayreuth.de/gottesdienste/konzerte"
 }
 ],
-"updated": "2026-12-25T01:02+01:00",
+"updated": "2026-12-26T00:58+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1496,338 +1496,6 @@
 "id": "8948594328"
 },
 {
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-25",
-"end_date": "2027-01-03",
-"time": "16:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "d9443958be",
-"termine": [
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-12-25",
-"end_date": "2027-02-21",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-24",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-21",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "945fb11179"
-},
-{
-"title": "Lichterglanz und Sternenklang",
-"subtitle": "Klanginstallation von Michael Lippert",
-"date": "2026-12-25",
-"end_date": "2026-12-31",
-"time": "16:00",
-"venue": "Ordenskirche St. Georgen, St. Georgen 50",
-"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
-"category": "Klassik",
-"tags": [
-"Klanginstallation",
-"Orgel",
-"Lesung",
-"Weihnachten"
-],
-"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
-"termine": [
-{
-"date": "2026-12-25",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "60d3c23254"
-},
-{
-"title": "A Musical Christmas",
-"subtitle": "Musical-Hits und Weihnachtslieder",
-"date": "2026-12-25",
-"end_date": null,
-"time": "20:00",
-"venue": "Friedrichsforum – Großer Saal",
-"organizer": null,
-"category": "Oper & Musiktheater",
-"tags": [
-"Musical",
-"Weihnachten",
-"Show"
-],
-"description": "Weihnachtliche Gala, die bekannte Musicalnummern mit klassischen Weihnachtsliedern verbindet; ein Ensemble singt live in Kostüm und Bühnenbild.",
-"price": null,
-"url": "https://www.friedrichsforum.de/veranstaltung/20261225-a-musical-christmas",
-"termine": null,
-"sources": [
-"Friedrichsforum"
-],
-"house": "Friedrichsforum",
-"id": "2de6ba4e78"
-},
-{
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
 "date": "2026-12-26",
@@ -2021,6 +1689,299 @@
 "hinweis": "Letzte Vorstellung"
 }
 ]
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-26",
+"end_date": "2027-01-03",
+"time": "15:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "db18379420",
+"termine": [
+{
+"date": "2026-12-26",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2026-12-26",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-12-26",
+"end_date": "2027-02-21",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-21",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "35588eb1b8"
+},
+{
+"title": "Lichterglanz und Sternenklang",
+"subtitle": "Klanginstallation von Michael Lippert",
+"date": "2026-12-26",
+"end_date": "2026-12-31",
+"time": "16:00",
+"venue": "Ordenskirche St. Georgen, St. Georgen 50",
+"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
+"category": "Klassik",
+"tags": [
+"Klanginstallation",
+"Orgel",
+"Lesung",
+"Weihnachten"
+],
+"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
+"termine": [
+{
+"date": "2026-12-26",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": null
+}
+],
+"sources": [
+"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
+],
+"house": "Kirchen",
+"id": "5695385637"
 },
 {
 "title": "One Night in Moscow – Russian Music Night",
@@ -3824,8 +3785,8 @@
 ]
 },
 {
-"title": "Lieder auf Kanz: Neujahrskonzert",
-"subtitle": null,
+"title": "Wölfel und Haußners „Songs & Stories“",
+"subtitle": "Neujahrskonzert der Meyernberger Konzerte",
 "date": "2027-01-10",
 "end_date": null,
 "time": "17:00",
@@ -3837,15 +3798,15 @@
 "Neujahr",
 "Kirchengemeinde"
 ],
-"description": "Neujahrskonzert der Reihe „Lieder auf Kanz“ mit Hannes Wölfel und Stefan Haußner in der Katharina-von-Bora-Kirche.",
+"description": "Hannes Wölfel und Stefan Haußner spielen mit Gitarren, Klavier und mehrstimmigem Gesang Pop-Songs, eigene Stücke und Klassiker und erzählen dazu Geschichten.",
 "price": "Eintritt frei, Spenden erbeten",
-"url": "https://www.evangelisch-am-buchstein.de/alle-veranstaltungen-der-region/konzerte",
+"url": "https://www.lutherkirche-bayreuth.de/woelfel-und-haussners-songs-stories",
 "termine": null,
 "sources": [
 "Evang.-Luth. Kirchengemeinde St. Johannis (Termin laut Sonntagsblatt)"
 ],
 "house": "Kirchen",
-"id": "490d960727"
+"id": "90b66ce395"
 },
 {
 "title": "Lieder zur Nacht in St. Benedikt",
@@ -5088,7 +5049,7 @@
 "title": "Actress 4.1",
 "subtitle": "Komödie von Rainer Dohlus",
 "date": "2027-01-16",
-"end_date": "2027-02-21",
+"end_date": "2027-02-26",
 "time": "20:00",
 "venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
 "organizer": "Brandenburger Kulturstadl e.V.",
@@ -5150,6 +5111,11 @@
 {
 "date": "2027-02-21",
 "time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-26",
+"time": "20:00",
 "hinweis": null
 }
 ],
@@ -6531,7 +6497,7 @@
 "Malerei",
 "Mexiko"
 ],
-"description": "Vortrag der Volkshochschule über Leben und Werk der mexikanischen Malerin Frida Kahlo; Anmeldung über die vhs.",
+"description": "Vortrag der Volkshochschule über Leben und Werk der mexikanischen Malerin Frida Kahlo; laut vhs fast ausgebucht, Anmeldung erforderlich.",
 "price": null,
 "url": "https://www.vhs-bayreuth.de/vortraege/kurs/Frida-Kahlo-Die-mexikanische-Legende/I6019#inhalt",
 "termine": null,
@@ -7504,7 +7470,7 @@
 "Frauen",
 "Vortrag"
 ],
-"description": "Vortrag der Volkshochschule über Frauen, deren Beitrag zur Geschichte oft übersehen wird, im Historischen Sitzungssaal des Alten Barockrathauses. Laut vhs fast ausgebucht, Anmeldung erforderlich.",
+"description": "Vortrag der Volkshochschule über Frauen, deren Beitrag zur Geschichte oft übersehen wird, im Historischen Sitzungssaal des Alten Barockrathauses. Laut vhs ausgebucht, Anmeldung nur noch auf die Warteliste.",
 "price": null,
 "url": "https://www.vhs-bayreuth.de/vortraege/kurs/Unsichtbare-Heldinnen-Frauen-die-Geschichte-machten/I6023#inhalt",
 "termine": null,
@@ -8445,6 +8411,55 @@
 ],
 "house": "Das Zentrum",
 "id": "ce5e46dcc8"
+},
+{
+"title": "Rüdiger Baldaufs Trumpet Night feat. Max Mutzke",
+"subtitle": null,
+"date": "2027-02-26",
+"end_date": null,
+"time": "20:00",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Trompete",
+"Jazz",
+"Soul",
+"Funk"
+],
+"description": "Der Trompeter Rüdiger Baldauf spielt mit neunköpfiger Band neu arrangierte Eigenkompositionen und weitere Stücke zwischen Jazz, Funk, Soul und Pop; Sänger Max Mutzke ist Gast des Abends. Einlass ins Haus 19 Uhr, in den Saal 19:30 Uhr.",
+"price": "VVK ab 39,25 € zzgl. Gebühren",
+"url": "https://www.friedrichsforum.de/veranstaltung/20270226-ruediger-baldaufs-trumpet-night-feat-max-mutzke/",
+"termine": null,
+"sources": [
+"Friedrichsforum Bayreuth"
+],
+"house": "Friedrichsforum",
+"id": "d8f8957296"
+},
+{
+"title": "2STEIN – die Band",
+"subtitle": "Hit-Geschichten NEU erzählt!",
+"date": "2027-02-26",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "2STEIN",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Coverband",
+"Popklassiker",
+"Akustik"
+],
+"description": "Die Band 2STEIN spielt bekannte Hits der Musikgeschichte in eigenen Neuarrangements und erzählt die Geschichten dahinter. Einlass 19:30 Uhr.",
+"price": "20 €, Abendkasse 25 €; bis 17 Jahre 5 € günstiger",
+"url": "https://www.das-zentrum.de/veranstaltung/2stein-die-band-hit-geschichten-neu-erzaehlt/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM Bayreuth"
+],
+"house": "Das Zentrum",
+"id": "4b1e869fa2"
 }
 ]
 }
