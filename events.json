@@ -1123,9 +1123,17 @@
 {
 "name": "Ev.-Luth. Kirchengemeinde Lutherkirche – Konzerte",
 "url": "https://www.lutherkirche-bayreuth.de/gottesdienste/konzerte"
+},
+{
+"name": "Bayreuth Tourismus – Historischer Stadtrundgang",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/historischer-stadtrundgang/"
+},
+{
+"name": "Kunst- und Kulturhaus Neuneinhalb (Startseite)",
+"url": "https://www.neuneinhalb.org/"
 }
 ],
-"updated": "2026-12-26T00:58+01:00",
+"updated": "2026-12-27T00:53+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1471,34 +1479,55 @@
 "id": "836bf0b874"
 },
 {
-"title": "Frau Stemmler's wundersame Weihnachtswelt",
-"subtitle": "DIY-Ausstellung von Gabriele Stemmler",
-"date": "2026-12-17",
-"end_date": "2026-12-26",
-"time": "19:00",
-"venue": "Jean Paul Artspace, Friedrichstraße 5",
-"organizer": "Jean Paul Kulturverein Bayreuth",
-"category": "Ausstellung",
+"title": "Drei Nüsse für Aschenbrödel",
+"subtitle": null,
+"date": "2026-12-27",
+"end_date": "2027-01-09",
+"time": "10:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Kinder & Familie",
 "tags": [
-"Handarbeit",
-"Puppen",
-"Weihnachten",
-"Familie"
+"Märchen",
+"Familienstück",
+"Wintermärchen"
 ],
-"description": "Gabriele Stemmler aus der Bayreuther Spielwarenhändler-Familie zeigt Puppen, Filz-, Strick- und Stickarbeiten aus rund 80 Jahren; zu den Stücken gibt es per QR-Code abrufbare Geschichten. Vernissage am 17.12. um 19 Uhr, danach 18.–23.12. und 26.12. täglich 14–18 Uhr, Mittwoch bis Freitag zusätzlich 18–22 Uhr.",
-"price": null,
-"url": "https://jean-paul-kulturverein.de/portfolio-items/die-wundersame-weihnachtswelt-im-jean-paul-artspace/",
-"termine": null,
+"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
+"price": "10–15 €",
+"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
 "sources": [
-"Jean Paul Kulturverein Bayreuth"
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
 ],
-"house": "Weitere Orte",
-"id": "8948594328"
+"house": "Kulturbühne Reichshof",
+"id": "8524113081",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "10:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-26",
+"date": "2026-12-27",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1521,13 +1550,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "fa63a4b6b0",
+"id": "e20e20c3ca",
 "termine": [
-{
-"date": "2026-12-26",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-27",
 "time": "10:30",
@@ -1586,49 +1610,9 @@
 ]
 },
 {
-"title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
-"subtitle": null,
-"date": "2026-12-26",
-"end_date": "2027-01-09",
-"time": "11:00",
-"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
-"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Weltliteratur",
-"Matinee"
-],
-"description": "Samstägliche Lesestunde, in der Dr. Dieter Putz und Rolf Geilenkirchen ausgewählte Texte der klassischen Weltliteratur vortragen. Vorkenntnisse sind nicht nötig.",
-"price": "Eintritt frei, Spenden erbeten",
-"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/literarische-matinee-bayreuth-meisterstuecke-der-weltliteratur-7/",
-"termine": [
-{
-"date": "2026-12-26",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "11:00",
-"hinweis": null
-}
-],
-"sources": [
-"Evangelisches Bildungswerk Oberfranken-Mitte"
-],
-"house": "Weitere Orte",
-"id": "4d5bfb5a81"
-},
-{
 "title": "Die Bremer Stadtmusikanten",
 "subtitle": "Märchen nach den Brüdern Grimm",
-"date": "2026-12-26",
+"date": "2026-12-27",
 "end_date": "2027-01-06",
 "time": "14:00",
 "venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
@@ -1646,18 +1630,8 @@
 "Brandenburger Kulturstadl"
 ],
 "house": "Brandenburger Kulturstadl",
-"id": "49865c840c",
+"id": "f508841a92",
 "termine": [
-{
-"date": "2026-12-26",
-"time": "14:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "16:30",
-"hinweis": null
-},
 {
 "date": "2026-12-27",
 "time": "14:00",
@@ -1687,368 +1661,6 @@
 "date": "2027-01-06",
 "time": "15:00",
 "hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-26",
-"end_date": "2027-01-03",
-"time": "15:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "db18379420",
-"termine": [
-{
-"date": "2026-12-26",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2026-12-26",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Bayreuther Katakomben – Führung",
-"subtitle": "Die Stadt unter der Stadt",
-"date": "2026-12-26",
-"end_date": "2027-02-21",
-"time": "16:00",
-"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
-"organizer": "Maisel & Friends",
-"category": "Führung",
-"tags": [
-"Felsenkeller",
-"Stadtgeschichte",
-"Biergeschichte",
-"Untergrund"
-],
-"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
-"price": null,
-"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
-"termine": [
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-08",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-10",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-22",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-24",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-05",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-06",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-07",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-12",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-14",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-19",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-02-21",
-"time": "16:00",
-"hinweis": null
-}
-],
-"sources": [
-"Maisel & Friends"
-],
-"house": "Liebesbier",
-"id": "35588eb1b8"
-},
-{
-"title": "Lichterglanz und Sternenklang",
-"subtitle": "Klanginstallation von Michael Lippert",
-"date": "2026-12-26",
-"end_date": "2026-12-31",
-"time": "16:00",
-"venue": "Ordenskirche St. Georgen, St. Georgen 50",
-"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
-"category": "Klassik",
-"tags": [
-"Klanginstallation",
-"Orgel",
-"Lesung",
-"Weihnachten"
-],
-"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
-"termine": [
-{
-"date": "2026-12-26",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "5695385637"
-},
-{
-"title": "One Night in Moscow – Russian Music Night",
-"subtitle": null,
-"date": "2026-12-26",
-"end_date": null,
-"time": "22:30",
-"venue": "Club Frisco, Bamberger Straße 27",
-"organizer": null,
-"category": "Club & Party",
-"tags": [
-"Party",
-"Russische Musik"
-],
-"description": "Partynacht mit russischer Musik im Club Frisco.",
-"price": null,
-"url": "https://www.regioactive.de/events/14170/bayreuth/veranstaltungen-party-konzerte",
-"termine": null,
-"sources": [
-"Hinweis: regioactive"
-],
-"house": "Clubs",
-"id": "548c5dc965"
-},
-{
-"title": "Drei Nüsse für Aschenbrödel",
-"subtitle": null,
-"date": "2026-12-27",
-"end_date": "2027-01-09",
-"time": "10:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Familienstück",
-"Wintermärchen"
-],
-"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
-"price": "10–15 €",
-"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "8524113081",
-"termine": [
-{
-"date": "2026-12-27",
-"time": "10:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "15:00",
-"hinweis": null
 }
 ]
 },
@@ -2199,6 +1811,284 @@
 ],
 "house": "Becher Bräu",
 "id": "97bfd550d3"
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-27",
+"end_date": "2027-01-03",
+"time": "16:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "ee36ecca1c",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Bayreuther Katakomben – Führung",
+"subtitle": "Die Stadt unter der Stadt",
+"date": "2026-12-27",
+"end_date": "2027-02-26",
+"time": "16:00",
+"venue": "Maisel & Friends, Andreas-Maisel-Weg 1",
+"organizer": "Maisel & Friends",
+"category": "Führung",
+"tags": [
+"Felsenkeller",
+"Stadtgeschichte",
+"Biergeschichte",
+"Untergrund"
+],
+"description": "Rundgang durch die in den Sandstein gegrabenen Felsenkeller unter Bayreuth, die über Jahrhunderte als Bergwerk, Bierlager und im Zweiten Weltkrieg als Luftschutzraum dienten. Die öffentlichen Führungen finden freitags bis sonntags statt; Tickets gibt es online.",
+"price": null,
+"url": "https://www.maiselandfriends.com/en/appointments-and-events/appointments/bayreuther-katakomben-fuehrung-1899/",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-10",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-06",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-12",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-14",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-19",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-21",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-02-26",
+"time": "16:00",
+"hinweis": null
+}
+],
+"sources": [
+"Maisel & Friends"
+],
+"house": "Liebesbier",
+"id": "b2fedad16f"
+},
+{
+"title": "Lichterglanz und Sternenklang",
+"subtitle": "Klanginstallation von Michael Lippert",
+"date": "2026-12-27",
+"end_date": "2026-12-31",
+"time": "16:00",
+"venue": "Ordenskirche St. Georgen, St. Georgen 50",
+"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
+"category": "Klassik",
+"tags": [
+"Klanginstallation",
+"Orgel",
+"Lesung",
+"Weihnachten"
+],
+"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
+"termine": [
+{
+"date": "2026-12-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": null
+}
+],
+"sources": [
+"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
+],
+"house": "Kirchen",
+"id": "380659e359"
 },
 {
 "title": "Spanische Weihnacht in St. Benedikt",
@@ -2941,6 +2831,41 @@
 "id": "98a0026a54"
 },
 {
+"title": "Literarische Matinee Bayreuth – Meisterstücke der Weltliteratur",
+"subtitle": null,
+"date": "2027-01-02",
+"end_date": "2027-01-09",
+"time": "11:00",
+"venue": "Evangelisches Zentrum – Seminarraum im Hof, Richard-Wagner-Straße 24",
+"organizer": "Evangelisches Bildungswerk Oberfranken-Mitte",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Weltliteratur",
+"Matinee"
+],
+"description": "Samstägliche Lesestunde, in der Dr. Dieter Putz und Rolf Geilenkirchen ausgewählte Texte der klassischen Weltliteratur vortragen. Vorkenntnisse sind nicht nötig.",
+"price": "Eintritt frei, Spenden erbeten",
+"url": "https://ebw-oberfranken-mitte.de/veranstaltungen/literarische-matinee-bayreuth-meisterstuecke-der-weltliteratur-7/",
+"termine": [
+{
+"date": "2027-01-02",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"hinweis": null
+}
+],
+"sources": [
+"Evangelisches Bildungswerk Oberfranken-Mitte"
+],
+"house": "Weitere Orte",
+"id": "54681544fe"
+},
+{
 "title": "Nachtwächterführung Innenstadt",
 "subtitle": null,
 "date": "2027-01-02",
@@ -3409,7 +3334,7 @@
 "title": "Historischer Stadtrundgang",
 "subtitle": null,
 "date": "2027-01-09",
-"end_date": "2027-02-20",
+"end_date": "2027-02-27",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22",
 "organizer": "Bayreuth Marketing & Tourismus",
@@ -3461,6 +3386,11 @@
 },
 {
 "date": "2027-02-20",
+"time": "10:30",
+"hinweis": null
+},
+{
+"date": "2027-02-27",
 "time": "10:30",
 "hinweis": null
 }
@@ -3714,6 +3644,46 @@
 ],
 "house": "Das Zentrum",
 "id": "470358548b"
+},
+{
+"title": "Öffentliche Führung: A. D. Trantenroth – Objekte und Gedanken aus dem Künstlernachlass",
+"subtitle": "mit Dr. Beatrice Trost",
+"date": "2027-01-10",
+"end_date": "2027-02-27",
+"time": "11:00",
+"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "Kunstmuseum Bayreuth",
+"category": "Führung",
+"tags": [
+"Kunstmuseum",
+"Trantenroth",
+"Skulptur"
+],
+"description": "Dr. Beatrice Trost führt durch die Ausstellung zum künstlerischen Nachlass des Bildhauers Artur Dieter Trantenroth im Alten Barockrathaus.",
+"price": "5 €",
+"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-oeffentliche-fuehrung-20270227-1500",
+"termine": [
+{
+"date": "2027-01-10",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-02-10",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-27",
+"time": "15:00",
+"hinweis": null
+}
+],
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "dbb52f74a4"
 },
 {
 "title": "Rückblick: Das war 2026 im Kunstmuseum",
@@ -5049,7 +5019,7 @@
 "title": "Actress 4.1",
 "subtitle": "Komödie von Rainer Dohlus",
 "date": "2027-01-16",
-"end_date": "2027-02-26",
+"end_date": "2027-02-27",
 "time": "20:00",
 "venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
 "organizer": "Brandenburger Kulturstadl e.V.",
@@ -5115,6 +5085,11 @@
 },
 {
 "date": "2027-02-26",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-02-27",
 "time": "20:00",
 "hinweis": null
 }
@@ -7408,30 +7383,6 @@
 "id": "bdaed5796e"
 },
 {
-"title": "Öffentliche Führung: A. D. Trantenroth – Objekte und Gedanken aus dem Künstlernachlass",
-"subtitle": "Mit Dr. Beatrice Trost",
-"date": "2027-02-10",
-"end_date": null,
-"time": "17:00",
-"venue": "Neues Rathaus – Ausstellungshalle, Luitpoldplatz 13",
-"organizer": "Kunstmuseum Bayreuth",
-"category": "Führung",
-"tags": [
-"Kunstmuseum",
-"Führung",
-"Künstlernachlass"
-],
-"description": "Die Kunsthistorikerin Beatrice Trost führt durch die Ausstellung mit Objekten und Gedanken aus dem Nachlass von A. D. Trantenroth.",
-"price": "5 €",
-"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-oeffentliche-fuehrung-20270210-1700",
-"termine": null,
-"sources": [
-"Kunstmuseum Bayreuth"
-],
-"house": "Kunstmuseum",
-"id": "6dea224e52"
-},
-{
 "title": "Bayreuther Stadtgespräch mit Prof. Dr. Christian Laforsch",
 "subtitle": "Mikroplastik – Einblicke in die Arbeit des Sonderforschungsbereichs",
 "date": "2027-02-10",
@@ -7696,6 +7647,31 @@
 ],
 "house": "Kirchen",
 "id": "f2f354ac36"
+},
+{
+"title": "Nicolas Floc’h: WATER SCAPE",
+"subtitle": "Ausstellung zum Wassermonat März",
+"date": "2027-02-14",
+"end_date": "2027-03-31",
+"time": "19:00",
+"venue": "Friedrichsforum",
+"organizer": "Region Bayreuth",
+"category": "Ausstellung",
+"tags": [
+"Fotografie",
+"Unterwasserwelten",
+"Ökologie",
+"Wassermonat"
+],
+"description": "Der französische Künstler Nicolas Floc’h zeigt fotografische Arbeiten zu Unterwasserlandschaften von Meeren und Flüssen zwischen Kunst, Meeresforschung und Ökologie. Eröffnung am 14.02. um 19 Uhr im Beisein des Künstlers; Teil des fünfjährigen Jubiläums des Wassermonats März der Region Bayreuth.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/ausstellungseroeffnung-nicolas-floch-water-scape-bayreuth-95444-uc372c",
+"termine": null,
+"sources": [
+"Stadt, Land, Leben"
+],
+"house": "Friedrichsforum",
+"id": "2f856aea7e"
 },
 {
 "title": "hubris. + Fogdriver",
@@ -8460,6 +8436,202 @@
 ],
 "house": "Das Zentrum",
 "id": "4b1e869fa2"
+},
+{
+"title": "Standesgemäß zechen und schmausen – Bayreuther Fayence",
+"subtitle": "Mehr als nur Porzellan-Ersatz",
+"date": "2027-02-27",
+"end_date": null,
+"time": "11:00",
+"venue": "Neues Schloss Bayreuth",
+"organizer": "Schloss- und Gartenverwaltung Bayreuth-Eremitage",
+"category": "Führung",
+"tags": [
+"Fayence",
+"Schloss",
+"Kunsthandwerk"
+],
+"description": "Themenführung im Neuen Schloss über die Bayreuther Fayence, die mehr war als ein Ersatz für Porzellan.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp?PN=3&optArt=999999&optOrt=14&optMonat=999999",
+"termine": null,
+"sources": [
+"Bayerische Schlösserverwaltung – Bayreuth-Wilhelmine (Führungen)"
+],
+"house": "Schlösser & Eremitage",
+"id": "7b2f573a81"
+},
+{
+"title": "Öffentliche Führung Englisch/Deutsch: A. D. Trantenroth",
+"subtitle": "mit Alexandra Blum und Dr. Beatrice Trost",
+"date": "2027-02-27",
+"end_date": null,
+"time": "13:00",
+"venue": "Kunstmuseum Bayreuth, Altes Barockrathaus, Maximilianstraße 33",
+"organizer": "Kunstmuseum Bayreuth",
+"category": "Führung",
+"tags": [
+"Kunstmuseum",
+"Trantenroth",
+"Englisch"
+],
+"description": "Zweisprachige Führung auf Englisch und Deutsch durch die Trantenroth-Ausstellung, geleitet von Alexandra Blum und Dr. Beatrice Trost.",
+"price": "Eintritt und Führung frei",
+"url": "https://www.kunstmuseum-bayreuth.de/aktuelles/detailansicht/trantenroth-fuehrung-englisch-20270227-1300",
+"termine": null,
+"sources": [
+"Kunstmuseum Bayreuth"
+],
+"house": "Kunstmuseum",
+"id": "1d65da89d2"
+},
+{
+"title": "Heinz Erhardt Dinner mit Andreas Neumann",
+"subtitle": null,
+"date": "2027-02-27",
+"end_date": null,
+"time": "18:30",
+"venue": "Brauereigasthof Becher Bräu, St.-Nikolaus-Straße 25",
+"organizer": null,
+"category": "Kabarett & Comedy",
+"tags": [
+"Dinnershow",
+"Heinz Erhardt",
+"Humor"
+],
+"description": "Dinnershow mit Andreas Neumann rund um den Humor von Heinz Erhardt im Brauereigasthof Becher Bräu.",
+"price": null,
+"url": "https://www.regioactive.de/show/heinz-erhardt-dinner-mit-andreas-neumann-bayreuth-brauereigasthof-becher-braeu-2027-02-27-tickets-RLsbw16b4n",
+"termine": null,
+"sources": [
+"Hinweis: regioactive"
+],
+"house": "Becher Bräu",
+"id": "2fd1a1d5c9"
+},
+{
+"title": "Staatskapelle Weimar & Claire Huangci",
+"subtitle": "Leitung: Ivan Repušić",
+"date": "2027-02-27",
+"end_date": null,
+"time": "19:30",
+"venue": "Friedrichsforum – Großer Saal",
+"organizer": "Gesellschaft der Kulturfreunde Bayreuth e.V.",
+"category": "Klassik",
+"tags": [
+"Sinfoniekonzert",
+"Rachmaninow",
+"Klavierkonzert",
+"Kulturfreunde"
+],
+"description": "Die Staatskapelle Weimar unter Ivan Repušić spielt Dora Pejačevićs Ouvertüre, Rachmaninows 2. Klavierkonzert mit Claire Huangci als Solistin und Rimski-Korsakows „Scheherazade“. Konzert 6 der Kulturfreunde-Saison 2026/27.",
+"price": null,
+"url": "https://www.friedrichsforum.de/veranstaltung/20270227-staatskapelle-weimar-claire-huangci",
+"termine": null,
+"sources": [
+"Friedrichsforum; Kulturfreunde Bayreuth"
+],
+"house": "Friedrichsforum",
+"id": "aa2b52b5dc"
+},
+{
+"title": "Ralph Ruthe – Shit Happens!",
+"subtitle": "Die (neue) Show",
+"date": "2027-02-27",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Europasaal, Äußere Badstraße 7a",
+"organizer": "Motion Kommunikationsgesellschaft mbH",
+"category": "Kabarett & Comedy",
+"tags": [
+"Cartoon",
+"Comedy",
+"Animation",
+"Leselust"
+],
+"description": "Der Cartoonist Ralph Ruthe verbindet in seiner Live-Show Witzbilder, Animationsfilme, Lesung und Musik und zeigt dabei auch neue Folgen seiner Serien. Einlass 19 Uhr.",
+"price": "36,90 €",
+"url": "https://www.das-zentrum.de/veranstaltung/ralph-ruthe-shit-happens/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM; motion Kommunikation (Leselust 2027)"
+],
+"house": "Das Zentrum",
+"id": "f87889d6d8"
+},
+{
+"title": "Tears on Fire – Warm Up",
+"subtitle": "Vigljos, Sidus, Nessel",
+"date": "2027-02-27",
+"end_date": null,
+"time": "20:00",
+"venue": "DAS ZENTRUM – Kleinkunstbühne, Äußere Badstraße 7a",
+"organizer": "Teardropsbooking",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Black Metal",
+"Post-Metal",
+"Blackgaze",
+"Konzert"
+],
+"description": "Einstimmung auf das Tears-on-Fire-Festival im Mai mit drei Bands: Vigljos (Black Metal, Schweiz), Sidus (Post-Metal) und Nessel (Blackgaze). Einlass 19:30 Uhr.",
+"price": "23 €",
+"url": "https://www.das-zentrum.de/veranstaltung/tears-on-fire-warm-up/",
+"termine": null,
+"sources": [
+"DAS ZENTRUM"
+],
+"house": "Das Zentrum",
+"id": "f942aa6744"
+},
+{
+"title": "Don Tristano und Donna Isotta",
+"subtitle": "Komödie von Herbert Rosendorfer",
+"date": "2027-02-27",
+"end_date": null,
+"time": "20:00",
+"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße 2",
+"organizer": "Studiobühne Bayreuth e. V.",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Rosendorfer",
+"Premiere",
+"Studiobühne"
+],
+"description": "Die Studiobühne zeigt Herbert Rosendorfers Komödie auf der Hauptbühne; nach der Premiere Ende Februar folgen Vorstellungen bis Anfang April.",
+"price": null,
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2236",
+"sources": [
+"Studiobühne Bayreuth"
+],
+"hinweis": "Premiere",
+"house": "Studiobühne",
+"id": "107e991c96"
+},
+{
+"title": "Bülent Ceylan – Diktatürk",
+"subtitle": null,
+"date": "2027-02-27",
+"end_date": null,
+"time": "20:00",
+"venue": "Oberfrankenhalle, Am Sportpark 3",
+"organizer": "Konzertbüro Augsburg GmbH",
+"category": "Kabarett & Comedy",
+"tags": [
+"Comedy",
+"Stand-up",
+"Tour"
+],
+"description": "Der Mannheimer Comedian Bülent Ceylan gastiert mit seinem Programm „Diktatürk“ in der Oberfrankenhalle. Einlass 19 Uhr.",
+"price": null,
+"url": "https://buelent-ceylan.de/events/diktatuerk-bayreuth/",
+"termine": null,
+"sources": [
+"Bülent Ceylan (buelent-ceylan.de)"
+],
+"house": "Oberfrankenhalle",
+"id": "c5acddbbe8"
 }
 ]
 }
