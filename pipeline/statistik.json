@@ -1,59 +1,81 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-25T11:49+01:00",
+ "abgerufen": "2026-12-26T11:19+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 5,
+ "heute_bis_abruf": 7,
  "gestern": {
-  "von": "2026-12-24",
-  "bis": "2026-12-24",
-  "besucher": 2,
+  "von": "2026-12-25",
+  "bis": "2026-12-25",
+  "besucher": 22,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
+    "besucher": 12
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
+    "besucher": 8
+   },
+   {
+    "pfad": "/ort/liebesbier.html",
+    "titel": "Liebesbier: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/sparte/kinder-familie.html",
+    "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 1
+    "besucher": 12
    },
    {
-    "name": "duckduckgo.com",
+    "name": "(direkt)",
+    "besucher": 4
+   },
+   {
+    "name": "www.facebook.com",
+    "besucher": 3
+   },
+   {
+    "name": "chatgpt.com",
+    "besucher": 2
+   },
+   {
+    "name": "kulturtoepfe.de",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-18",
-  "bis": "2026-12-24",
-  "besucher": 84,
+  "von": "2026-12-19",
+  "bis": "2026-12-25",
+  "besucher": 96,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 45
+    "besucher": 51
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 20
+    "besucher": 25
    },
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 5
+    "besucher": 6
    },
    {
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
-    "besucher": 5
+    "besucher": 4
    },
    {
     "pfad": "/sparte/klassik.html",
@@ -86,6 +108,11 @@
     "besucher": 1
    },
    {
+    "pfad": "/ort/liebesbier.html",
+    "titel": "Liebesbier: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
     "pfad": "/ort/brandenburger-kulturstadl.html",
     "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
@@ -99,19 +126,23 @@
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 47
+    "besucher": 54
    },
    {
     "name": "(direkt)",
-    "besucher": 15
+    "besucher": 17
    },
    {
     "name": "chatgpt.com",
-    "besucher": 12
+    "besucher": 13
+   },
+   {
+    "name": "www.facebook.com",
+    "besucher": 3
    },
    {
     "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 4
+    "besucher": 3
    },
    {
     "name": "duckduckgo.com",
@@ -119,10 +150,14 @@
    },
    {
     "name": "www.ecosia.org",
-    "besucher": 2
+    "besucher": 1
    },
    {
     "name": "kulturzettel-bayreuth.de",
+    "besucher": 1
+   },
+   {
+    "name": "kulturtoepfe.de",
     "besucher": 1
    },
    {
@@ -132,14 +167,14 @@
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-11-27",
-  "bis": "2026-12-24",
-  "besucher": 355,
+  "von": "2026-11-28",
+  "bis": "2026-12-25",
+  "besucher": 363,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 140
+    "besucher": 149
    },
    {
     "pfad": "/",
@@ -149,7 +184,7 @@
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 20
+    "besucher": 21
    },
    {
     "pfad": "/kino.html",
@@ -177,18 +212,8 @@
     "besucher": 4
    },
    {
-    "pfad": "/sparte/games.html",
-    "titel": "Games, LAN und E-Sport in Bayreuth – Kulturzettel",
-    "besucher": 4
-   },
-   {
     "pfad": "/ort/brandenburger-kulturstadl.html",
     "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 4
-   },
-   {
-    "pfad": "/sparte/club-party.html",
-    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
     "besucher": 4
    },
    {
@@ -207,19 +232,29 @@
     "besucher": 3
    },
    {
+    "pfad": "/sparte/club-party.html",
+    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
+    "besucher": 3
+   },
+   {
     "pfad": "/ort/becher-braeu.html",
     "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 2
+   },
+   {
+    "pfad": "/ort/neuneinhalb.html",
+    "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 2
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 176
+    "besucher": 184
    },
    {
     "name": "chatgpt.com",
-    "besucher": 63
+    "besucher": 61
    },
    {
     "name": "(direkt)",
@@ -238,44 +273,44 @@
     "besucher": 8
    },
    {
+    "name": "www.facebook.com",
+    "besucher": 7
+   },
+   {
     "name": "kulturzettel-bayreuth.de",
     "besucher": 6
    },
    {
-    "name": "www.bing.com",
+    "name": "kulturtoepfe.de",
     "besucher": 5
    },
    {
-    "name": "www.facebook.com",
-    "besucher": 4
-   },
-   {
-    "name": "kulturtoepfe.de",
+    "name": "www.bing.com",
     "besucher": 4
    }
   ],
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 189
+    "besucher": 197
    },
    {
     "name": "Safari",
-    "besucher": 154
+    "besucher": 157
    },
    {
     "name": "Firefox",
-    "besucher": 17
+    "besucher": 16
    }
   ],
   "systeme": [
    {
     "name": "Android",
-    "besucher": 144
+    "besucher": 151
    },
    {
     "name": "iOS",
-    "besucher": 139
+    "besucher": 141
    },
    {
     "name": "Windows",
@@ -283,7 +318,7 @@
    },
    {
     "name": "macOS",
-    "besucher": 20
+    "besucher": 21
    },
    {
     "name": "Linux",
@@ -293,15 +328,15 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 279
+    "besucher": 287
    },
    {
     "name": "",
-    "besucher": 17
+    "besucher": 18
    },
    {
     "name": "",
-    "besucher": 52
+    "besucher": 53
    },
    {
     "name": "",
@@ -315,7 +350,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 341
+    "besucher": 351
    },
    {
     "name": "United States",
@@ -348,10 +383,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-09-26",
-   "besucher": 0
-  },
   {
    "tag": "2026-09-27",
    "besucher": 0
@@ -710,6 +741,10 @@
   },
   {
    "tag": "2026-12-25",
+   "besucher": 22
+  },
+  {
+   "tag": "2026-12-26",
    "besucher": 0
   }
  ]
