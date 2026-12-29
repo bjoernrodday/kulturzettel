@@ -1137,7 +1137,7 @@
 "url": "https://www.kunstmuseum-bayreuth.de/aktuelles/vermittlung/begleitprogramm/fuehrungen/oeffentliche-fuehrungen/altes-barockrathaus"
 }
 ],
-"updated": "2026-12-29T00:55+01:00",
+"updated": "2026-12-30T00:51+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1485,7 +1485,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-29",
+"date": "2026-12-30",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1508,13 +1508,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "e6efa745bc",
+"id": "d77275a7e5",
 "termine": [
-{
-"date": "2026-12-29",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-30",
 "time": "10:30",
@@ -1556,355 +1551,6 @@
 "hinweis": null
 }
 ]
-},
-{
-"title": "Verborgene Schätze des Italienischen Schlösschens",
-"subtitle": null,
-"date": "2026-12-29",
-"end_date": "2027-02-13",
-"time": "14:15",
-"venue": "Neues Schloss Bayreuth",
-"organizer": "Schloss- und Gartenverwaltung Bayreuth-Eremitage",
-"category": "Führung",
-"tags": [
-"Rokoko",
-"Schloss",
-"Italienisches Schlösschen"
-],
-"description": "Führung durch das ab 1759 für Markgraf Friedrichs zweite Frau errichtete Italienische Schlösschen samt Rosenholzzimmer.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
-"sources": [
-"Schlösserverwaltung Bayreuth",
-"Bayerische Schlösserverwaltung – Bayreuth-Wilhelmine (Führungen)",
-"Bayerische Schlösserverwaltung (Bayreuth-Eremitage)"
-],
-"house": "Schlösser & Eremitage",
-"id": "5b578dd626",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "14:15",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-02-13",
-"time": "11:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Kinderführung",
-"subtitle": "Stadtgeschichte für Kinder",
-"date": "2026-12-29",
-"end_date": "2027-02-11",
-"time": "14:30",
-"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
-"organizer": "Bayreuth Marketing & Tourismus",
-"category": "Kinder & Familie",
-"tags": [
-"Kinderführung",
-"Stadtgeschichte",
-"Familie"
-],
-"description": "Kindgerechte Stadtführung für Kinder im Vorschul- und Grundschulalter mit Begleitung, mit Anekdoten und Geschichten aus Bayreuths Vergangenheit. Treffpunkt Tourist-Information.",
-"price": "10 € / Kinder 4 €",
-"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/kinderfuehrung/",
-"sources": [
-"Bayreuth Tourismus",
-"Bayreuth Marketing & Tourismus",
-"Bayreuth Marketing & Tourismus (Führungsprogramm 2026)"
-],
-"house": "Stadtführungen",
-"id": "9a8f4dc383",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "14:30",
-"hinweis": null
-},
-{
-"date": "2027-02-11",
-"time": "14:30",
-"hinweis": null
-}
-]
-},
-{
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-29",
-"end_date": "2027-01-03",
-"time": "16:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "ee07baf2b2",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Lichterglanz und Sternenklang",
-"subtitle": "Klanginstallation von Michael Lippert",
-"date": "2026-12-29",
-"end_date": "2026-12-31",
-"time": "16:00",
-"venue": "Ordenskirche St. Georgen, St. Georgen 50",
-"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
-"category": "Klassik",
-"tags": [
-"Klanginstallation",
-"Orgel",
-"Lesung",
-"Weihnachten"
-],
-"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "c2069b86be"
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-12-29",
-"end_date": "2026-12-30",
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts); am 30.12. Dorf-Mittwoch mit Jonas Taubmann (Hits und Klassiker, 18–23 Uhr).",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "fc51c722ed",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "18:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Das Kriminal Dinner: Der Polterabendkiller",
-"subtitle": null,
-"date": "2026-12-29",
-"end_date": "2026-12-30",
-"time": "19:00",
-"venue": "Hotel & Restaurant Lohmühle, Badstraße 37",
-"organizer": "Das Kriminal Dinner",
-"category": "Theater",
-"tags": [
-"Krimidinner",
-"Krimi",
-"Menü"
-],
-"description": "Krimitheater mit Menü: Auf einer Verlobungsfeier wird ein Gast ermordet, und der Brautvater, ein Polizist, ermittelt mit seiner Freundin von der Kripo.",
-"price": "99,90 €",
-"url": "https://www.das-kriminal-dinner.de/krimidinner-tatorte/bayreuth/hotel-restaurant-lohmuehle",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Das Kriminal Dinner"
-],
-"house": "Weitere Orte",
-"id": "c8ee59314f"
-},
-{
-"title": "Cabaret",
-"subtitle": null,
-"date": "2026-12-29",
-"end_date": "2027-01-15",
-"time": "20:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Oper & Musiktheater",
-"tags": [
-"Musical",
-"Kander/Ebb",
-"Berlin 1930er"
-],
-"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
-"price": "15–45 €",
-"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "bc9cad1b11",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "So wunderweiße Nächte",
-"subtitle": "Lesung mit Texten von Rainer Maria Rilke zum 100. Todestag",
-"date": "2026-12-29",
-"end_date": "2027-02-07",
-"time": "20:00",
-"venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
-"organizer": "Studiobühne Bayreuth e.V.",
-"category": "Literatur",
-"tags": [
-"Lesung",
-"Rilke",
-"Lyrik"
-],
-"description": "Ein Ensemble der Studiobühne liest am 100. Todestag Rainer Maria Rilkes aus seinen Gedichten, Briefen und Aufsätzen; der Abend dauert rund eine Stunde unter der Leitung von Marieluise Müller.",
-"price": "frei (Platzreservierung erforderlich)",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2163&collection_code=produktionen",
-"termine": [
-{
-"date": "2026-12-29",
-"time": "20:00",
-"hinweis": "Premiere"
-},
-{
-"date": "2027-01-10",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-02-07",
-"time": "17:00",
-"hinweis": "Letzte Vorstellung"
-}
-],
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne Bayreuth (nur Stadt, Land, Leben)"
-],
-"house": "Studiobühne",
-"id": "1e9a399268"
 },
 {
 "title": "Barocke Theaterillusion und moderne Formensprache",
@@ -1973,6 +1619,145 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-30",
+"end_date": "2027-01-03",
+"time": "16:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "e61db53e9b",
+"termine": [
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Lichterglanz und Sternenklang",
+"subtitle": "Klanginstallation von Michael Lippert",
+"date": "2026-12-30",
+"end_date": "2026-12-31",
+"time": "16:00",
+"venue": "Ordenskirche St. Georgen, St. Georgen 50",
+"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
+"category": "Klassik",
+"tags": [
+"Klanginstallation",
+"Orgel",
+"Lesung",
+"Weihnachten"
+],
+"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
+"termine": [
+{
+"date": "2026-12-30",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": null
+}
+],
+"sources": [
+"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
+],
+"house": "Kirchen",
+"id": "ee8c3ba460"
+},
+{
+"title": "DJ-Abende im Winterdorf",
+"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
+"date": "2026-12-30",
+"end_date": null,
+"time": "18:00",
+"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
+"organizer": "Bayreuther Winterdorf",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Schlager",
+"Charts",
+"Eintritt frei"
+],
+"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts); am 30.12. Dorf-Mittwoch mit Jonas Taubmann (Hits und Klassiker, 18–23 Uhr).",
+"price": "Eintritt frei",
+"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
+"sources": [
+"Bayreuther Winterdorf"
+],
+"house": "Winterdorf",
+"id": "2029475a85"
+},
+{
+"title": "Das Kriminal Dinner: Der Polterabendkiller",
+"subtitle": null,
+"date": "2026-12-30",
+"end_date": null,
+"time": "19:00",
+"venue": "Hotel & Restaurant Lohmühle, Badstraße 37",
+"organizer": "Das Kriminal Dinner",
+"category": "Theater",
+"tags": [
+"Krimidinner",
+"Krimi",
+"Menü"
+],
+"description": "Krimitheater mit Menü: Auf einer Verlobungsfeier wird ein Gast ermordet, und der Brautvater, ein Polizist, ermittelt mit seiner Freundin von der Kripo.",
+"price": "99,90 €",
+"url": "https://www.das-kriminal-dinner.de/krimidinner-tatorte/bayreuth/hotel-restaurant-lohmuehle",
+"sources": [
+"Das Kriminal Dinner"
+],
+"house": "Weitere Orte",
+"id": "345288f2c6"
 },
 {
 "title": "Dinner for one – Wie alles begann",
@@ -2125,6 +1910,52 @@
 ],
 "house": "Weitere Orte",
 "id": "8635157396"
+},
+{
+"title": "Cabaret",
+"subtitle": null,
+"date": "2026-12-31",
+"end_date": "2027-01-15",
+"time": "18:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Oper & Musiktheater",
+"tags": [
+"Musical",
+"Kander/Ebb",
+"Berlin 1930er"
+],
+"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
+"price": "15–45 €",
+"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "996e972574",
+"termine": [
+{
+"date": "2026-12-31",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Orgelkonzert zur Silvesternacht",
@@ -2493,6 +2324,43 @@
 ],
 "house": "Botanischer Garten",
 "id": "019c130d0c"
+},
+{
+"title": "Verborgene Schätze des Italienischen Schlösschens",
+"subtitle": null,
+"date": "2027-01-03",
+"end_date": "2027-02-13",
+"time": "11:00",
+"venue": "Neues Schloss Bayreuth",
+"organizer": "Schloss- und Gartenverwaltung Bayreuth-Eremitage",
+"category": "Führung",
+"tags": [
+"Rokoko",
+"Schloss",
+"Italienisches Schlösschen"
+],
+"description": "Führung durch das ab 1759 für Markgraf Friedrichs zweite Frau errichtete Italienische Schlösschen samt Rosenholzzimmer.",
+"price": "3 € zzgl. Eintritt",
+"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
+"sources": [
+"Schlösserverwaltung Bayreuth",
+"Bayerische Schlösserverwaltung – Bayreuth-Wilhelmine (Führungen)",
+"Bayerische Schlösserverwaltung (Bayreuth-Eremitage)"
+],
+"house": "Schlösser & Eremitage",
+"id": "d60cab5cbd",
+"termine": [
+{
+"date": "2027-01-03",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-02-13",
+"time": "11:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Museumsführung im Richard Wagner Museum",
@@ -2869,6 +2737,43 @@
 ]
 },
 {
+"title": "Kinderführung",
+"subtitle": "Stadtgeschichte für Kinder",
+"date": "2027-01-06",
+"end_date": "2027-02-11",
+"time": "14:30",
+"venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
+"organizer": "Bayreuth Marketing & Tourismus",
+"category": "Kinder & Familie",
+"tags": [
+"Kinderführung",
+"Stadtgeschichte",
+"Familie"
+],
+"description": "Kindgerechte Stadtführung für Kinder im Vorschul- und Grundschulalter mit Begleitung, mit Anekdoten und Geschichten aus Bayreuths Vergangenheit. Treffpunkt Tourist-Information.",
+"price": "10 € / Kinder 4 €",
+"url": "https://www.bayreuth-tourismus.de/entdecken/fuehrungen/kinderfuehrung/",
+"sources": [
+"Bayreuth Tourismus",
+"Bayreuth Marketing & Tourismus",
+"Bayreuth Marketing & Tourismus (Führungsprogramm 2026)"
+],
+"house": "Stadtführungen",
+"id": "4fb4e45aa4",
+"termine": [
+{
+"date": "2027-01-06",
+"time": "14:30",
+"hinweis": null
+},
+{
+"date": "2027-02-11",
+"time": "14:30",
+"hinweis": null
+}
+]
+},
+{
 "title": "Kinderzauberflöte",
 "subtitle": "Marionettentheater für Kinder",
 "date": "2027-01-06",
@@ -3153,66 +3058,6 @@
 ]
 },
 {
-"title": "Vorlesestunden für Kinder ab 4 Jahren",
-"subtitle": null,
-"date": "2027-01-09",
-"end_date": "2027-01-30",
-"time": "11:00",
-"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
-"organizer": "RW21 Stadtbibliothek",
-"category": "Kinder & Familie",
-"tags": [
-"Vorlesen",
-"Kinder ab 4",
-"Bibliothek"
-],
-"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
-"price": "frei",
-"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
-"sources": [
-"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
-],
-"house": "RW21",
-"id": "07073bf149",
-"termine": [
-{
-"date": "2027-01-09",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-13",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-16",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-20",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "11:00",
-"hinweis": null
-},
-{
-"date": "2027-01-27",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "11:00",
-"hinweis": null
-}
-]
-},
-{
 "title": "Öffentliche Führung Russisch/Deutsch: A. D. Trantenroth",
 "subtitle": "mit Natalia Plietsch",
 "date": "2027-01-09",
@@ -3307,6 +3152,66 @@
 ],
 "house": "Weitere Orte",
 "id": "8091ab30c3"
+},
+{
+"title": "Vorlesestunden für Kinder ab 4 Jahren",
+"subtitle": null,
+"date": "2027-01-09",
+"end_date": "2027-01-30",
+"time": "16:00",
+"venue": "RW21 Stadtbibliothek – Kinderbibliothek, Richard-Wagner-Straße 21",
+"organizer": "RW21 Stadtbibliothek",
+"category": "Kinder & Familie",
+"tags": [
+"Vorlesen",
+"Kinder ab 4",
+"Bibliothek"
+],
+"description": "Halbstündige Vorlesestunden mit ehrenamtlichen Lesepatinnen und -paten, jeden Mittwoch und Samstag, für Kinder ab 4 Jahren; Eintritt frei, ohne Anmeldung. Uhrzeiten wechseln laut Bibliothekskalender zwischen 11 und 16 Uhr.",
+"price": "frei",
+"url": "https://stadtbibliothek.bayreuth.de/aktuelles/veranstaltungen/",
+"sources": [
+"RW21 Stadtbibliothek (nur Stadt, Land, Leben)"
+],
+"house": "RW21",
+"id": "07073bf149",
+"termine": [
+{
+"date": "2027-01-09",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-13",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-20",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "11:00",
+"hinweis": null
+},
+{
+"date": "2027-01-27",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "11:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Kurzbesuch zum Kennenlernen",
@@ -3509,6 +3414,42 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "So wunderweiße Nächte",
+"subtitle": "Lesung mit Texten von Rainer Maria Rilke zum 100. Todestag",
+"date": "2027-01-10",
+"end_date": "2027-02-07",
+"time": "17:00",
+"venue": "Studiobühne Bayreuth – Saal, Röntgenstraße 2",
+"organizer": "Studiobühne Bayreuth e.V.",
+"category": "Literatur",
+"tags": [
+"Lesung",
+"Rilke",
+"Lyrik"
+],
+"description": "Ein Ensemble der Studiobühne liest am 100. Todestag Rainer Maria Rilkes aus seinen Gedichten, Briefen und Aufsätzen; der Abend dauert rund eine Stunde unter der Leitung von Marieluise Müller.",
+"price": "frei (Platzreservierung erforderlich)",
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2163&collection_code=produktionen",
+"termine": [
+{
+"date": "2027-01-10",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-02-07",
+"time": "17:00",
+"hinweis": "Letzte Vorstellung"
+}
+],
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne Bayreuth (nur Stadt, Land, Leben)"
+],
+"house": "Studiobühne",
+"id": "3a1bfa2bef"
 },
 {
 "title": "Wölfel und Haußners „Songs & Stories“",
@@ -6421,6 +6362,30 @@
 "id": "e7f7131925"
 },
 {
+"title": "Klangtherapienacht",
+"subtitle": "KlangKollektiv im Neuneinhalb",
+"date": "2027-01-30",
+"end_date": null,
+"time": "22:00",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e.V.",
+"category": "Club & Party",
+"tags": [
+"DJ",
+"Party",
+"Neuneinhalb"
+],
+"description": "Das KlangKollektiv lädt zu einer Clubnacht mit Elli Batiburillo, Chrillux und DJ G-Punkt.",
+"price": "9,50 € (nur Abendkasse)",
+"url": "https://www.neuneinhalb.org/veranstaltungen/",
+"termine": null,
+"sources": [
+"Neuneinhalb e.V."
+],
+"house": "Neuneinhalb",
+"id": "319f5e8876"
+},
+{
 "title": "KlangKlubTour",
 "subtitle": "KlangKollektiv",
 "date": "2027-01-30",
@@ -6660,6 +6625,30 @@
 ],
 "house": "RW21",
 "id": "aa582f1afb"
+},
+{
+"title": "scheitern.dreitausend",
+"subtitle": "Unentschieden für immer – Tour 2027",
+"date": "2027-02-03",
+"end_date": null,
+"time": "20:00",
+"venue": "Kunst- und Kulturhaus Neuneinhalb, Gerberplatz 1",
+"organizer": "Neuneinhalb e.V.",
+"category": "Pop, Rock & Jazz",
+"tags": [
+"Indie-Rock",
+"Konzert",
+"Neuneinhalb"
+],
+"description": "Die Band spielt Indie-Rock in der Tradition der Hamburger Schule und stellt ihr Tourprogramm im Neuneinhalb vor.",
+"price": "VVK 10 € / erm. 8 € zzgl. Gebühr, AK 14 € / erm. 11 €, Unterstützerticket 20 €",
+"url": "https://www.neuneinhalb.org/ticketshop/",
+"termine": null,
+"sources": [
+"Neuneinhalb e.V."
+],
+"house": "Neuneinhalb",
+"id": "4c2bbe9ade"
 },
 {
 "title": "Maxi Gstettenbauer – Komplett absurd",
@@ -7017,6 +7006,31 @@
 ],
 "house": "Botanischer Garten",
 "id": "2b1ee6ea24"
+},
+{
+"title": "Alexander Strohte – Abstrakte Seestücke",
+"subtitle": "129. Kabinettausstellung",
+"date": "2027-02-07",
+"end_date": "2027-04-28",
+"time": "11:00",
+"venue": "Kunstkabinett im Kunstmuseum Bayreuth, Maximilianstraße 33",
+"organizer": "Kunstverein Bayreuth e.V.",
+"category": "Ausstellung",
+"tags": [
+"Kunstverein",
+"Kabinettausstellung",
+"Malerei",
+"Vernissage"
+],
+"description": "Der Kunstverein zeigt in seiner 129. Kabinettausstellung abstrakte Meeresbilder des Berliner Malers, dichte Ölmalerei in Blau- und Grüntönen, angeregt von Küstenregionen wie Normandie, Sardinien oder Sylt. Eröffnung am Sonntag, 7. Februar, um 11 Uhr (Eintritt frei); danach Di–So 10–17 Uhr.",
+"price": null,
+"url": "https://region-bayreuth.de/veranstaltung/ausstellung-alexander-strohte-abstrakte-seestuecke-bayreuth-95444-jn3fxf",
+"termine": null,
+"sources": [
+"Kunstverein Bayreuth (nur Stadt, Land, Leben)"
+],
+"house": "Kunstmuseum",
+"id": "4faac6de1d"
 },
 {
 "title": "Kinderführung: Zeitreise – Fasching",
