@@ -1,9 +1,9 @@
 name: Besucherstatistik apps.rodday.de holen
 on:
   schedule:
-    # GitHub startet geplante Läufe oft Stunden später; zwei frühe Termine, damit die Zahlen vor der Morgenlage (06:45) da sind
-    - cron: "41 22 * * *"
-    - cron: "41 0 * * *"
+    # GitHub startet geplante Läufe oft sechs bis acht Stunden zu spät (Dezember 2026: 03:23 geplant, 09:30 bis 11:50 gelaufen).
+    # Deshalb mehrere Termine in der Nacht (UTC), damit vor der Morgenlage um 06:45 der volle Vortag vorliegt.
+    - cron: "11 0,2,21,22,23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
