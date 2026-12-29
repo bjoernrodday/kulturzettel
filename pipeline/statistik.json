@@ -1,37 +1,27 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-28T12:54+01:00",
+ "abgerufen": "2026-12-29T09:07+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 9,
+ "heute_bis_abruf": 2,
  "gestern": {
-  "von": "2026-12-27",
-  "bis": "2026-12-27",
-  "besucher": 26,
+  "von": "2026-12-28",
+  "bis": "2026-12-28",
+  "besucher": 18,
   "seiten": [
-   {
-    "pfad": "/",
-    "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 10
-   },
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 8
+    "besucher": 7
    },
    {
-    "pfad": "/ort/oberfrankenhalle.html",
-    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/",
+    "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
+    "besucher": 5
+   },
+   {
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 2
-   },
-   {
-    "pfad": "/ort/becher-braeu.html",
-    "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/ort/winterdorf.html",
-    "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
    },
    {
     "pfad": "/ort/rw21.html",
@@ -44,31 +34,39 @@
     "besucher": 1
    },
    {
-    "pfad": "/impressum.html",
-    "titel": "Impressum – Kulturzettel Bayreuth",
+    "pfad": "/sparte/pop-rock-jazz.html",
+    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
-    "pfad": "/ort/schloesser-eremitage.html",
-    "titel": "Schlösser & Eremitage: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/sparte/kinder-familie.html",
+    "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 15
+    "besucher": 7
    },
    {
     "name": "(direkt)",
-    "besucher": 5
-   },
-   {
-    "name": "www.bayreuther-tagblatt.de",
     "besucher": 3
    },
    {
+    "name": "kulturzettel-bayreuth.de",
+    "besucher": 2
+   },
+   {
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
+    "besucher": 2
+   },
+   {
     "name": "Yahoo",
+    "besucher": 1
+   },
+   {
+    "name": "duckduckgo.com",
     "besucher": 1
    },
    {
@@ -76,15 +74,15 @@
     "besucher": 1
    },
    {
-    "name": "kulturzettel-bayreuth.de",
+    "name": "www.bayreuther-tagblatt.de",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-21",
-  "bis": "2026-12-27",
-  "besucher": 114,
+  "von": "2026-12-22",
+  "bis": "2026-12-28",
+  "besucher": 119,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
@@ -99,7 +97,12 @@
    {
     "pfad": "/sparte/kinder-familie.html",
     "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
-    "besucher": 8
+    "besucher": 9
+   },
+   {
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
+    "besucher": 4
    },
    {
     "pfad": "/ort/oberfrankenhalle.html",
@@ -107,23 +110,18 @@
     "besucher": 3
    },
    {
-    "pfad": "/ort/becher-braeu.html",
-    "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 2
-   },
-   {
-    "pfad": "/ort/winterdorf.html",
-    "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 2
-   },
-   {
     "pfad": "/ort/rw21.html",
     "titel": "RW21: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 2
+    "besucher": 3
    },
    {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 3
+   },
+   {
+    "pfad": "/ort/winterdorf.html",
+    "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 2
    },
    {
@@ -137,9 +135,14 @@
     "besucher": 2
    },
    {
-    "pfad": "/kino.html",
-    "titel": "Kinozettel Bayreuth",
-    "besucher": 2
+    "pfad": "/ort/becher-braeu.html",
+    "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/sparte/pop-rock-jazz.html",
+    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
+    "besucher": 1
    },
    {
     "pfad": "/impressum.html",
@@ -155,49 +158,44 @@
     "pfad": "/ort/markgraefliches-opernhaus.html",
     "titel": "Markgräfliches Opernhaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
-   },
-   {
-    "pfad": "/ort/liebesbier.html",
-    "titel": "Liebesbier: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 62
+    "besucher": 60
    },
    {
     "name": "(direkt)",
-    "besucher": 20
+    "besucher": 21
    },
    {
     "name": "chatgpt.com",
-    "besucher": 13
+    "besucher": 12
    },
    {
     "name": "www.bayreuther-tagblatt.de",
-    "besucher": 7
+    "besucher": 8
+   },
+   {
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
+    "besucher": 4
+   },
+   {
+    "name": "duckduckgo.com",
+    "besucher": 3
    },
    {
     "name": "www.facebook.com",
     "besucher": 3
    },
    {
-    "name": "duckduckgo.com",
-    "besucher": 2
-   },
-   {
-    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 2
+    "name": "kulturzettel-bayreuth.de",
+    "besucher": 3
    },
    {
     "name": "Yahoo",
-    "besucher": 1
-   },
-   {
-    "name": "kulturzettel-bayreuth.de",
-    "besucher": 1
+    "besucher": 2
    },
    {
     "name": "kulturtoepfe.de",
@@ -206,19 +204,19 @@
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-11-30",
-  "bis": "2026-12-27",
-  "besucher": 393,
+  "von": "2026-12-01",
+  "bis": "2026-12-28",
+  "besucher": 395,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 158
+    "besucher": 160
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 122
+    "besucher": 123
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -241,13 +239,13 @@
     "besucher": 9
    },
    {
-    "pfad": "/ort/oberfrankenhalle.html",
-    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 6
-   },
-   {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 7
+   },
+   {
+    "pfad": "/ort/oberfrankenhalle.html",
+    "titel": "Oberfrankenhalle: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 6
    },
    {
@@ -266,11 +264,6 @@
     "besucher": 3
    },
    {
-    "pfad": "/ort/brandenburger-kulturstadl.html",
-    "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 3
-   },
-   {
     "pfad": "/ort/glashaus.html",
     "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 3
@@ -284,31 +277,40 @@
     "pfad": "/ort/winterdorf.html",
     "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 2
+   },
+   {
+    "pfad": "/ort/neuneinhalb.html",
+    "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 2
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 201
-   },
-   {
-    "name": "chatgpt.com",
-    "besucher": 62
+    "besucher": 204
    },
    {
     "name": "(direkt)",
-    "besucher": 60
+    "besucher": 61
+   },
+   {
+    "name": "chatgpt.com",
+    "besucher": 58
    },
    {
     "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 10
+    "besucher": 12
    },
    {
     "name": "duckduckgo.com",
-    "besucher": 9
+    "besucher": 10
    },
    {
     "name": "www.ecosia.org",
+    "besucher": 8
+   },
+   {
+    "name": "www.bayreuther-tagblatt.de",
     "besucher": 8
    },
    {
@@ -320,10 +322,6 @@
     "besucher": 7
    },
    {
-    "name": "www.bayreuther-tagblatt.de",
-    "besucher": 7
-   },
-   {
     "name": "kulturtoepfe.de",
     "besucher": 5
    }
@@ -331,33 +329,33 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 219
+    "besucher": 216
    },
    {
     "name": "Safari",
-    "besucher": 164
+    "besucher": 161
    },
    {
     "name": "Firefox",
-    "besucher": 19
+    "besucher": 20
    }
   ],
   "systeme": [
    {
     "name": "Android",
-    "besucher": 174
+    "besucher": 175
    },
    {
     "name": "iOS",
-    "besucher": 146
+    "besucher": 142
    },
    {
     "name": "Windows",
-    "besucher": 51
+    "besucher": 48
    },
    {
     "name": "macOS",
-    "besucher": 23
+    "besucher": 24
    },
    {
     "name": "Linux",
@@ -367,7 +365,7 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 312
+    "besucher": 309
    },
    {
     "name": "",
@@ -375,11 +373,11 @@
    },
    {
     "name": "",
-    "besucher": 56
+    "besucher": 55
    },
    {
     "name": "",
-    "besucher": 12
+    "besucher": 11
    },
    {
     "name": "",
@@ -389,11 +387,15 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 383
+    "besucher": 376
    },
    {
     "name": "United States",
     "besucher": 12
+   },
+   {
+    "name": "Switzerland",
+    "besucher": 2
    },
    {
     "name": "France",
@@ -401,10 +403,6 @@
    },
    {
     "name": "Austria",
-    "besucher": 1
-   },
-   {
-    "name": "Switzerland",
     "besucher": 1
    },
    {
@@ -422,10 +420,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-09-29",
-   "besucher": 0
-  },
   {
    "tag": "2026-09-30",
    "besucher": 0
@@ -784,7 +778,11 @@
   },
   {
    "tag": "2026-12-28",
-   "besucher": 1
+   "besucher": 19
+  },
+  {
+   "tag": "2026-12-29",
+   "besucher": 0
   }
  ]
 }
