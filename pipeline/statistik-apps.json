@@ -1,0 +1,433 @@
+{
+ "quelle": "GoatCounter (rodday-apps.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
+ "abgerufen": "2026-12-29T09:07+01:00",
+ "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
+ "heute_bis_abruf": 1,
+ "gestern": {
+  "von": "2026-12-28",
+  "bis": "2026-12-28",
+  "besucher": 0,
+  "seiten": [],
+  "herkunft": []
+ },
+ "letzte_7_tage": {
+  "von": "2026-12-22",
+  "bis": "2026-12-28",
+  "besucher": 0,
+  "seiten": [],
+  "herkunft": []
+ },
+ "letzte_28_tage": {
+  "von": "2026-12-01",
+  "bis": "2026-12-28",
+  "besucher": 0,
+  "seiten": [],
+  "herkunft": [],
+  "browser": [
+   {
+    "name": "Chrome",
+    "besucher": 1
+   }
+  ],
+  "systeme": [
+   {
+    "name": "macOS",
+    "besucher": 1
+   }
+  ],
+  "bildschirm": [
+   {
+    "name": "",
+    "besucher": 0
+   },
+   {
+    "name": "",
+    "besucher": 0
+   },
+   {
+    "name": "",
+    "besucher": 1
+   },
+   {
+    "name": "",
+    "besucher": 0
+   },
+   {
+    "name": "",
+    "besucher": 0
+   }
+  ],
+  "laender": [
+   {
+    "name": "Greece",
+    "besucher": 1
+   }
+  ]
+ },
+ "verlauf_90_tage": [
+  {
+   "tag": "2026-09-30",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-01",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-02",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-03",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-04",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-05",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-06",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-07",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-08",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-09",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-10",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-11",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-12",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-13",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-14",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-15",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-16",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-17",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-18",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-19",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-20",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-21",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-22",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-23",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-24",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-25",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-26",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-27",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-28",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-29",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-30",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-10-31",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-01",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-02",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-03",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-04",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-05",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-06",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-07",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-08",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-09",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-10",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-11",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-12",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-13",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-14",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-15",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-16",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-17",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-18",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-19",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-20",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-21",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-22",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-23",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-24",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-25",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-26",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-27",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-28",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-29",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-11-30",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-01",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-02",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-03",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-04",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-05",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-06",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-07",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-08",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-09",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-10",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-11",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-12",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-13",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-14",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-15",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-16",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-17",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-18",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-19",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-20",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-21",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-22",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-23",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-24",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-25",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-26",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-27",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-28",
+   "besucher": 0
+  },
+  {
+   "tag": "2026-12-29",
+   "besucher": 0
+  }
+ ]
+}
