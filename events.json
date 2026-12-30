@@ -1135,9 +1135,13 @@
 {
 "name": "Kunstmuseum Bayreuth – Öffentliche Führungen (Sprachführungen)",
 "url": "https://www.kunstmuseum-bayreuth.de/aktuelles/vermittlung/begleitprogramm/fuehrungen/oeffentliche-fuehrungen/altes-barockrathaus"
+},
+{
+"name": "Anthroposophische Gesellschaft Bayreuth – Programm 2027",
+"url": "https://anthroposophie-bayreuth.de/?page_id=4155"
 }
 ],
-"updated": "2026-12-30T00:51+01:00",
+"updated": "2026-12-31T00:49+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1435,30 +1439,6 @@
 "id": "b4774085bb"
 },
 {
-"subtitle": null,
-"end_date": "2026-12-30",
-"time": null,
-"organizer": "Künstlergruppe Art-Schmiede",
-"price": "Eintritt frei",
-"termine": null,
-"title": "Art-Schmiede stellt im Neuen Rathaus aus",
-"date": "2026-12-02",
-"venue": "Neues Rathaus – Ausstellungshalle, Luitpoldplatz 13",
-"category": "Ausstellung",
-"tags": [
-"Malerei",
-"Künstlergruppe",
-"regional"
-],
-"description": "Die seit über 25 Jahren bestehende Bayreuther Künstlergruppe Art-Schmiede zeigt Arbeiten ihrer zwölf Mitglieder. Vernissage am 2. Dezember ab 16 Uhr; geöffnet zu den Rathaus-Öffnungszeiten.",
-"url": "https://region-bayreuth.de/veranstaltung/art-schmiede-stellt-im-neuen-rathaus-bayreuth-95444-4s2tgk",
-"sources": [
-"Art-Schmiede (nur Stadt, Land, Leben)"
-],
-"house": "Weitere Orte",
-"id": "eeb81f9504"
-},
-{
 "title": "Lucie Kazda: Morgen war gestern (Cras heri erat)",
 "subtitle": "Ausstellungsreihe „Regierung und Kunst“",
 "date": "2026-12-11",
@@ -1485,7 +1465,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-30",
+"date": "2026-12-31",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1508,13 +1488,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "d77275a7e5",
+"id": "136925eaaa",
 "termine": [
-{
-"date": "2026-12-30",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2026-12-31",
 "time": "10:30",
@@ -1553,264 +1528,11 @@
 ]
 },
 {
-"title": "Barocke Theaterillusion und moderne Formensprache",
-"subtitle": "Überblicksführung",
-"date": "2026-12-30",
-"end_date": null,
-"time": "10:30",
-"venue": "Markgräfliches Opernhaus, Opernstraße 14",
-"organizer": "Bayerische Schlösserverwaltung",
-"category": "Führung",
-"tags": [
-"Opernhaus",
-"UNESCO-Welterbe",
-"Barock",
-"Überblicksführung"
-],
-"description": "Überblicksführung durch das historische Opernhaus und die Ausstellung im Museum.",
-"price": "3 € zzgl. Eintritt",
-"url": "https://www.bayreuth-wilhelmine.de/deutsch/aktuell/fuehr.asp",
-"sources": [
-"Schlösserverwaltung Bayreuth",
-"Bayerische Schlösserverwaltung – Schloss- und Gartenverwaltung Bayreuth",
-"Bayerische Schlösserverwaltung (Bayreuth-Eremitage)",
-"Bayerische Schlösserverwaltung Bayreuth (Führungskalender Oktober)"
-],
-"house": "Markgräfliches Opernhaus",
-"id": "686ffcecec"
-},
-{
-"title": "Drei Nüsse für Aschenbrödel",
-"subtitle": null,
-"date": "2026-12-30",
-"end_date": "2027-01-09",
-"time": "15:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Kinder & Familie",
-"tags": [
-"Märchen",
-"Familienstück",
-"Wintermärchen"
-],
-"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
-"price": "10–15 €",
-"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "4e0fe91b54",
-"termine": [
-{
-"date": "2026-12-30",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-06",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "15:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Bayreuther Weihnachtscircus 2026/27",
-"subtitle": null,
-"date": "2026-12-30",
-"end_date": "2027-01-03",
-"time": "16:00",
-"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
-"organizer": "Bayreuther Weihnachtscircus",
-"category": "Kinder & Familie",
-"tags": [
-"Zirkus",
-"Artistik",
-"Weihnachten",
-"Familie"
-],
-"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
-"price": "21–43 € (Premiere 15–25 €)",
-"url": "https://bayreuther-weihnachtscircus.de/",
-"sources": [
-"Bayreuther Weihnachtscircus"
-],
-"house": "Weitere Orte",
-"id": "e61db53e9b",
-"termine": [
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "15:00",
-"hinweis": null
-},
-{
-"date": "2027-01-02",
-"time": "19:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "14:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Lichterglanz und Sternenklang",
-"subtitle": "Klanginstallation von Michael Lippert",
-"date": "2026-12-30",
-"end_date": "2026-12-31",
-"time": "16:00",
-"venue": "Ordenskirche St. Georgen, St. Georgen 50",
-"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
-"category": "Klassik",
-"tags": [
-"Klanginstallation",
-"Orgel",
-"Lesung",
-"Weihnachten"
-],
-"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
-"termine": [
-{
-"date": "2026-12-30",
-"time": "16:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": null
-}
-],
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "ee8c3ba460"
-},
-{
-"title": "DJ-Abende im Winterdorf",
-"subtitle": "Dorf-Dienstag, Dorf-Mittwoch, Dorf-Fest und Dorf-Gaudi",
-"date": "2026-12-30",
-"end_date": null,
-"time": "18:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße 12–14",
-"organizer": "Bayreuther Winterdorf",
-"category": "Club & Party",
-"tags": [
-"DJ",
-"Schlager",
-"Charts",
-"Eintritt frei"
-],
-"description": "DJ-Abende zwischen den Hütten bis 23 Uhr, meist mit Dorf-DJ Maze: dienstags „Dorf-Dienstag“ mit gemischter Musik (wöchentlich bis 29.12.), freitags „Dorf-Fest“ mit Schlagern und Hits, samstags „Dorf-Gaudi“ mit Après-Ski-Musik (an Samstagen mit Live-Auftritt ab 19 Uhr); am 16.12. Dorf-Mittwoch mit DJ FabX, am 17.12. „Winter Beats“ mit Robin Stöhr & Izzy (House, Dance, Charts); am 30.12. Dorf-Mittwoch mit Jonas Taubmann (Hits und Klassiker, 18–23 Uhr).",
-"price": "Eintritt frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Bayreuther Winterdorf"
-],
-"house": "Winterdorf",
-"id": "2029475a85"
-},
-{
-"title": "Das Kriminal Dinner: Der Polterabendkiller",
-"subtitle": null,
-"date": "2026-12-30",
-"end_date": null,
-"time": "19:00",
-"venue": "Hotel & Restaurant Lohmühle, Badstraße 37",
-"organizer": "Das Kriminal Dinner",
-"category": "Theater",
-"tags": [
-"Krimidinner",
-"Krimi",
-"Menü"
-],
-"description": "Krimitheater mit Menü: Auf einer Verlobungsfeier wird ein Gast ermordet, und der Brautvater, ein Polizist, ermittelt mit seiner Freundin von der Kripo.",
-"price": "99,90 €",
-"url": "https://www.das-kriminal-dinner.de/krimidinner-tatorte/bayreuth/hotel-restaurant-lohmuehle",
-"sources": [
-"Das Kriminal Dinner"
-],
-"house": "Weitere Orte",
-"id": "345288f2c6"
-},
-{
-"title": "Dinner for one – Wie alles begann",
-"subtitle": "Komödie von Volker Heymann",
-"date": "2026-12-30",
-"end_date": "2027-01-05",
-"time": "20:00",
-"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
-"organizer": "Brandenburger Kulturstadl",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Silvester",
-"Premiere"
-],
-"description": "Eine Regisseurin soll mit zwei eitlen, wenig begabten Schauspielern bei knappem Budget den Silvesterklassiker „Dinner for One“ einstudieren; die berühmte Szene mit Miss Sophie und Butler James ist Teil des Stücks. Regie: Gordian Beck.",
-"price": "ausverkauft (laut okticket, Ticketshop des Kulturstadls)",
-"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Dinner_for_one_2026.php",
-"sources": [
-"Brandenburger Kulturstadl"
-],
-"hinweis": "Premiere",
-"house": "Brandenburger Kulturstadl",
-"id": "bbfdef2c32",
-"termine": [
-{
-"date": "2026-12-30",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "21:30",
-"hinweis": null
-},
-{
-"date": "2027-01-05",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
 "title": "Tannöd – Ein Kriminalfall",
 "subtitle": "nach dem Roman von Andrea Maria Schenkel",
-"date": "2026-12-30",
+"date": "2026-12-31",
 "end_date": "2027-01-31",
-"time": "20:00",
+"time": "17:00",
 "venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
 "organizer": "Studiobühne Bayreuth",
 "category": "Theater",
@@ -1828,13 +1550,8 @@
 "Studiobühne (tickets4arts)"
 ],
 "house": "Studiobühne",
-"id": "f99753cb05",
+"id": "d3c40322dd",
 "termine": [
-{
-"date": "2026-12-30",
-"time": "20:00",
-"hinweis": null
-},
 {
 "date": "2026-12-31",
 "time": "17:00",
@@ -1888,28 +1605,45 @@
 ]
 },
 {
-"title": "Absch(l)ussfest mit Land in Sicht",
-"subtitle": "Abschlussfeier von Festival150",
-"date": "2026-12-30",
-"end_date": null,
-"time": "20:00",
-"venue": "Jean Paul Artspace, Friedrichstraße 5",
-"organizer": "Fest.Spiel|Art.Lab",
-"category": "Pop, Rock & Jazz",
+"title": "Dinner for one – Wie alles begann",
+"subtitle": "Komödie von Volker Heymann",
+"date": "2026-12-31",
+"end_date": "2027-01-05",
+"time": "18:00",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl",
+"category": "Theater",
 "tags": [
-"Tributeband",
-"Ton Steine Scherben",
-"Festival150"
+"Komödie",
+"Silvester",
+"Premiere"
 ],
-"description": "Das Fest.Spiel|Art.Lab feiert den Abschluss von Festival150; es spielt die Nürnberger Ton-Steine-Scherben-Tributeband Land in Sicht.",
-"price": null,
-"url": "https://www.bayreuth4u.de/event/abschlussfest/",
-"termine": null,
+"description": "Eine Regisseurin soll mit zwei eitlen, wenig begabten Schauspielern bei knappem Budget den Silvesterklassiker „Dinner for One“ einstudieren; die berühmte Szene mit Miss Sophie und Butler James ist Teil des Stücks. Regie: Gordian Beck.",
+"price": "ausverkauft (laut okticket, Ticketshop des Kulturstadls)",
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Dinner_for_one_2026.php",
 "sources": [
-"Hinweis: bayreuth4U"
+"Brandenburger Kulturstadl"
 ],
-"house": "Weitere Orte",
-"id": "8635157396"
+"hinweis": "Premiere",
+"house": "Brandenburger Kulturstadl",
+"id": "1eafa64ef5",
+"termine": [
+{
+"date": "2026-12-31",
+"time": "18:00",
+"hinweis": null
+},
+{
+"date": "2026-12-31",
+"time": "21:30",
+"hinweis": null
+},
+{
+"date": "2027-01-05",
+"time": "20:00",
+"hinweis": null
+}
+]
 },
 {
 "title": "Cabaret",
@@ -1956,6 +1690,81 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Bayreuther Weihnachtscircus 2026/27",
+"subtitle": null,
+"date": "2026-12-31",
+"end_date": "2027-01-03",
+"time": "19:00",
+"venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
+"organizer": "Bayreuther Weihnachtscircus",
+"category": "Kinder & Familie",
+"tags": [
+"Zirkus",
+"Artistik",
+"Weihnachten",
+"Familie"
+],
+"description": "Zirkusprogramm im beheizten Zelt auf dem Volksfestplatz von der Galapremiere am 18.12. bis zur Abschlussvorstellung am 3.1.; meist täglich 16 Uhr (nicht am 24.12.), am 26.12. und 2.1. je 15 und 19 Uhr, Silvester-Gala am 31.12. um 19 Uhr.",
+"price": "21–43 € (Premiere 15–25 €)",
+"url": "https://bayreuther-weihnachtscircus.de/",
+"sources": [
+"Bayreuther Weihnachtscircus"
+],
+"house": "Weitere Orte",
+"id": "c523716bf3",
+"termine": [
+{
+"date": "2026-12-31",
+"time": "19:00",
+"hinweis": "Silvester-Gala"
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"hinweis": null
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Lichterglanz und Sternenklang",
+"subtitle": "Klanginstallation von Michael Lippert",
+"date": "2026-12-31",
+"end_date": null,
+"time": "19:00",
+"venue": "Ordenskirche St. Georgen, St. Georgen 50",
+"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
+"category": "Klassik",
+"tags": [
+"Klanginstallation",
+"Orgel",
+"Lesung",
+"Weihnachten"
+],
+"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
+"price": "Eintritt frei",
+"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
+"sources": [
+"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
+],
+"house": "Kirchen",
+"id": "c3ed1d8965"
 },
 {
 "title": "Orgelkonzert zur Silvesternacht",
@@ -2772,6 +2581,66 @@
 "hinweis": null
 }
 ]
+},
+{
+"title": "Drei Nüsse für Aschenbrödel",
+"subtitle": null,
+"date": "2027-01-06",
+"end_date": "2027-01-09",
+"time": "15:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Kinder & Familie",
+"tags": [
+"Märchen",
+"Familienstück",
+"Wintermärchen"
+],
+"description": "Familienstück nach dem bekannten Märchen: Aschenbrödel findet drei Zaubernüsse und nimmt ihr Schicksal selbst in die Hand.",
+"price": "10–15 €",
+"url": "https://dienaturbuehne.de/produkt/drei-nuesse-fuer-aschenbroedel-2026-11-18/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "08c7e27b6e",
+"termine": [
+{
+"date": "2027-01-06",
+"time": "15:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"hinweis": null
+}
+]
+},
+{
+"title": "Das Märchen von der grünen Schlange und der schönen Lilie",
+"subtitle": "Geisteswissenschaftliche Betrachtung zu Goethes Märchen mit Christa Pfannmüller",
+"date": "2027-01-06",
+"end_date": null,
+"time": "16:00",
+"venue": "Rudolf Steiner Haus, Zeppelinstraße 18",
+"organizer": "Anthroposophische Gesellschaft Bayreuth",
+"category": "Vortrag & Diskurs",
+"tags": [
+"Goethe",
+"Literatur",
+"Anthroposophie"
+],
+"description": "Christa Pfannmüller betrachtet Goethes „Märchen von der grünen Schlange und der schönen Lilie“ aus anthroposophischer Sicht; das Seminar dauert bis 19 Uhr und hat eine Kaffeepause. Um Anmeldung unter 0921/5166441 wird gebeten, es wird ein Unkostenbeitrag erhoben.",
+"price": null,
+"url": "https://anthroposophie-bayreuth.de/?page_id=4155",
+"termine": null,
+"sources": [
+"Anthroposophische Gesellschaft Bayreuth"
+],
+"house": "Weitere Orte",
+"id": "d7a19ebd58"
 },
 {
 "title": "Kinderzauberflöte",
