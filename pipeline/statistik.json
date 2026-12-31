@@ -1,61 +1,67 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-30T10:18+01:00",
+ "abgerufen": "2026-12-31T02:42+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 4,
+ "heute_bis_abruf": 1,
  "gestern": {
-  "von": "2026-12-29",
-  "bis": "2026-12-29",
-  "besucher": 18,
+  "von": "2026-12-30",
+  "bis": "2026-12-30",
+  "besucher": 14,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 10
+    "besucher": 9
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 7
+    "besucher": 2
    },
    {
-    "pfad": "/sparte/kinder-familie.html",
-    "titel": "Kultur für Kinder und Familien in Bayreuth – Kulturzettel",
+    "pfad": "/ort/studiobuehne.html",
+    "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/sparte/pop-rock-jazz.html",
+    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
+    "pfad": "/ort/brandenburger-kulturstadl.html",
+    "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 12
+    "besucher": 11
    },
    {
-    "name": "chatgpt.com",
-    "besucher": 2
-   },
-   {
-    "name": "www.bayreuther-tagblatt.de",
-    "besucher": 2
-   },
-   {
-    "name": "(direkt)",
+    "name": "www.bing.com",
     "besucher": 1
    },
    {
-    "name": "www.ecosia.org",
+    "name": "chatgpt.com",
+    "besucher": 1
+   },
+   {
+    "name": "www.bayreuther-tagblatt.de",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-23",
-  "bis": "2026-12-29",
-  "besucher": 121,
+  "von": "2026-12-24",
+  "bis": "2026-12-30",
+  "besucher": 127,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 50
+    "besucher": 55
    },
    {
     "pfad": "/",
@@ -68,13 +74,13 @@
     "besucher": 9
    },
    {
-    "pfad": "/kino.html",
-    "titel": "Kinozettel Bayreuth",
+    "pfad": "/ort/studiobuehne.html",
+    "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 4
    },
    {
-    "pfad": "/ort/studiobuehne.html",
-    "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 3
    },
    {
@@ -93,18 +99,13 @@
     "besucher": 2
    },
    {
-    "pfad": "/sparte/club-party.html",
-    "titel": "Clubs und Partys in Bayreuth – Kulturzettel",
+    "pfad": "/sparte/pop-rock-jazz.html",
+    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
     "besucher": 2
    },
    {
     "pfad": "/ort/becher-braeu.html",
     "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/sparte/pop-rock-jazz.html",
-    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
     "besucher": 1
    },
    {
@@ -123,6 +124,11 @@
     "besucher": 1
    },
    {
+    "pfad": "/ort/brandenburger-kulturstadl.html",
+    "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 1
+   },
+   {
     "pfad": "/ort/glashaus.html",
     "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 1
@@ -131,11 +137,11 @@
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 63
+    "besucher": 70
    },
    {
     "name": "(direkt)",
-    "besucher": 18
+    "besucher": 16
    },
    {
     "name": "chatgpt.com",
@@ -143,11 +149,7 @@
    },
    {
     "name": "www.bayreuther-tagblatt.de",
-    "besucher": 10
-   },
-   {
-    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 4
+    "besucher": 11
    },
    {
     "name": "duckduckgo.com",
@@ -162,29 +164,33 @@
     "besucher": 3
    },
    {
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
+    "besucher": 3
+   },
+   {
     "name": "Yahoo",
     "besucher": 2
    },
    {
-    "name": "www.ecosia.org",
+    "name": "www.bing.com",
     "besucher": 1
    }
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-12-02",
-  "bis": "2026-12-29",
-  "besucher": 402,
+  "von": "2026-12-03",
+  "bis": "2026-12-30",
+  "besucher": 401,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 168
+    "besucher": 173
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 124
+    "besucher": 120
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -192,13 +198,13 @@
     "besucher": 27
    },
    {
-    "pfad": "/kino.html",
-    "titel": "Kinozettel Bayreuth",
-    "besucher": 13
-   },
-   {
     "pfad": "/sparte/klassik.html",
     "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
+    "besucher": 12
+   },
+   {
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 12
    },
    {
@@ -222,13 +228,18 @@
     "besucher": 4
    },
    {
-    "pfad": "/ueber.html",
-    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
-    "besucher": 4
-   },
-   {
     "pfad": "/sparte/literatur.html",
     "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
+    "besucher": 3
+   },
+   {
+    "pfad": "/sparte/pop-rock-jazz.html",
+    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
+    "besucher": 3
+   },
+   {
+    "pfad": "/ort/brandenburger-kulturstadl.html",
+    "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 3
    },
    {
@@ -237,45 +248,40 @@
     "besucher": 3
    },
    {
+    "pfad": "/ueber.html",
+    "titel": "Über den Kulturzettel – Kulturzettel Bayreuth",
+    "besucher": 3
+   },
+   {
     "pfad": "/ort/becher-braeu.html",
     "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 2
-   },
-   {
-    "pfad": "/ort/winterdorf.html",
-    "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 2
-   },
-   {
-    "pfad": "/ort/neuneinhalb.html",
-    "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 2
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 211
-   },
-   {
-    "name": "(direkt)",
-    "besucher": 60
+    "besucher": 217
    },
    {
     "name": "chatgpt.com",
-    "besucher": 59
+    "besucher": 58
+   },
+   {
+    "name": "(direkt)",
+    "besucher": 57
    },
    {
     "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
     "besucher": 12
    },
    {
-    "name": "duckduckgo.com",
-    "besucher": 10
+    "name": "www.bayreuther-tagblatt.de",
+    "besucher": 11
    },
    {
-    "name": "www.bayreuther-tagblatt.de",
-    "besucher": 10
+    "name": "duckduckgo.com",
+    "besucher": 9
    },
    {
     "name": "www.ecosia.org",
@@ -297,11 +303,11 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 222
+    "besucher": 216
    },
    {
     "name": "Safari",
-    "besucher": 162
+    "besucher": 164
    },
    {
     "name": "Firefox",
@@ -311,15 +317,15 @@
   "systeme": [
    {
     "name": "Android",
-    "besucher": 185
+    "besucher": 184
    },
    {
     "name": "iOS",
-    "besucher": 143
+    "besucher": 144
    },
    {
     "name": "Windows",
-    "besucher": 47
+    "besucher": 43
    },
    {
     "name": "macOS",
@@ -333,19 +339,19 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 318
+    "besucher": 319
    },
    {
     "name": "",
-    "besucher": 23
+    "besucher": 22
    },
    {
     "name": "",
-    "besucher": 55
+    "besucher": 53
    },
    {
     "name": "",
-    "besucher": 10
+    "besucher": 8
    },
    {
     "name": "",
@@ -355,7 +361,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 388
+    "besucher": 384
    },
    {
     "name": "United States",
@@ -388,10 +394,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-10-01",
-   "besucher": 0
-  },
   {
    "tag": "2026-10-02",
    "besucher": 0
@@ -750,6 +752,10 @@
   },
   {
    "tag": "2026-12-30",
+   "besucher": 14
+  },
+  {
+   "tag": "2026-12-31",
    "besucher": 0
   }
  ]
