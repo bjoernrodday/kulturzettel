@@ -1141,7 +1141,7 @@
 "url": "https://anthroposophie-bayreuth.de/?page_id=4155"
 }
 ],
-"updated": "2026-12-31T00:49+01:00",
+"updated": "2027-01-01T00:49+01:00",
 "events": [
 {
 "title": "Festspielhaus-Führung",
@@ -1190,32 +1190,6 @@
 ],
 "house": "Weitere Orte",
 "id": "c6e7826f12"
-},
-{
-"title": "Bayreuther Winterdorf 2026",
-"subtitle": null,
-"date": "2026-10-15",
-"end_date": "2026-12-31",
-"time": "11:00",
-"venue": "Bayreuther Winterdorf, Maximilianstraße",
-"organizer": "Bayreuther Winterdorf",
-"category": "Festival",
-"tags": [
-"Hüttendorf",
-"Live-Musik",
-"Innenstadt",
-"Winterdorf"
-],
-"description": "Das Hüttendorf in der Innenstadt hat bis 31. Dezember Mo–Sa 11–23 Uhr und So 12–23 Uhr geöffnet (Heiligabend 11–14 Uhr, Weihnachtsfeiertage 13–23 Uhr, Silvester 11–14 Uhr und ab 20 Uhr); dazu gibt es ein wechselndes Abendprogramm mit DJ-Abenden und Live-Musik. Der Eintritt ist frei.",
-"price": "frei",
-"url": "https://winterdorf-bayreuth.de/veranstaltungen/",
-"sources": [
-"Winterdorf",
-"Bayreuther Winterdorf",
-"winterdorf-bayreuth.de / inFranken"
-],
-"house": "Winterdorf",
-"id": "88214aae74"
 },
 {
 "title": "Fotowettbewerb „Ordentlich schlampig“ – Ausstellung",
@@ -1465,7 +1439,7 @@
 {
 "title": "Weihnachtlicher Stadtrundgang",
 "subtitle": "Tägliche Adventsführung",
-"date": "2026-12-31",
+"date": "2027-01-01",
 "end_date": "2027-01-06",
 "time": "10:30",
 "venue": "Tourist-Information Bayreuth, Opernstraße 22 (Treffpunkt)",
@@ -1488,13 +1462,8 @@
 "Bayreuth Tourismus, Führungsprogramm 2026"
 ],
 "house": "Stadtführungen",
-"id": "136925eaaa",
+"id": "cd5b8ba774",
 "termine": [
-{
-"date": "2026-12-31",
-"time": "10:30",
-"hinweis": null
-},
 {
 "date": "2027-01-01",
 "time": "10:30",
@@ -1528,175 +1497,11 @@
 ]
 },
 {
-"title": "Tannöd – Ein Kriminalfall",
-"subtitle": "nach dem Roman von Andrea Maria Schenkel",
-"date": "2026-12-31",
-"end_date": "2027-01-31",
-"time": "17:00",
-"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
-"organizer": "Studiobühne Bayreuth",
-"category": "Theater",
-"tags": [
-"Krimi",
-"Schauspiel",
-"Romanadaption",
-"Dorfgemeinschaft"
-],
-"description": "Bühnenfassung des Kriminalromans von Andrea Maria Schenkel.",
-"price": "20 €, ermäßigt 13 € (Silvester 22/15 € inkl. Sekt)",
-"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2166&collection_code=produktionen",
-"sources": [
-"Studiobühne Bayreuth",
-"Studiobühne (tickets4arts)"
-],
-"house": "Studiobühne",
-"id": "d3c40322dd",
-"termine": [
-{
-"date": "2026-12-31",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-07",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-17",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-21",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-23",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-30",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-31",
-"time": "17:00",
-"hinweis": "Letzte Vorstellung"
-}
-]
-},
-{
-"title": "Dinner for one – Wie alles begann",
-"subtitle": "Komödie von Volker Heymann",
-"date": "2026-12-31",
-"end_date": "2027-01-05",
-"time": "18:00",
-"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
-"organizer": "Brandenburger Kulturstadl",
-"category": "Theater",
-"tags": [
-"Komödie",
-"Silvester",
-"Premiere"
-],
-"description": "Eine Regisseurin soll mit zwei eitlen, wenig begabten Schauspielern bei knappem Budget den Silvesterklassiker „Dinner for One“ einstudieren; die berühmte Szene mit Miss Sophie und Butler James ist Teil des Stücks. Regie: Gordian Beck.",
-"price": "ausverkauft (laut okticket, Ticketshop des Kulturstadls)",
-"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Dinner_for_one_2026.php",
-"sources": [
-"Brandenburger Kulturstadl"
-],
-"hinweis": "Premiere",
-"house": "Brandenburger Kulturstadl",
-"id": "1eafa64ef5",
-"termine": [
-{
-"date": "2026-12-31",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2026-12-31",
-"time": "21:30",
-"hinweis": null
-},
-{
-"date": "2027-01-05",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
-"title": "Cabaret",
-"subtitle": null,
-"date": "2026-12-31",
-"end_date": "2027-01-15",
-"time": "18:00",
-"venue": "Kulturbühne Reichshof – Großer Saal",
-"organizer": "die naturbühne gGmbH",
-"category": "Oper & Musiktheater",
-"tags": [
-"Musical",
-"Kander/Ebb",
-"Berlin 1930er"
-],
-"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
-"price": "15–45 €",
-"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
-"sources": [
-"die naturbühne",
-"Stadt, Land, Leben (region-bayreuth.de)"
-],
-"house": "Kulturbühne Reichshof",
-"id": "996e972574",
-"termine": [
-{
-"date": "2026-12-31",
-"time": "18:00",
-"hinweis": null
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"hinweis": null
-},
-{
-"date": "2027-01-09",
-"time": "20:00",
-"hinweis": null
-},
-{
-"date": "2027-01-15",
-"time": "20:00",
-"hinweis": null
-}
-]
-},
-{
 "title": "Bayreuther Weihnachtscircus 2026/27",
 "subtitle": null,
-"date": "2026-12-31",
+"date": "2027-01-01",
 "end_date": "2027-01-03",
-"time": "19:00",
+"time": "16:00",
 "venue": "Volksfestplatz Bayreuth, Friedrich-Ebert-Straße (beheiztes Circuszelt)",
 "organizer": "Bayreuther Weihnachtscircus",
 "category": "Kinder & Familie",
@@ -1713,13 +1518,8 @@
 "Bayreuther Weihnachtscircus"
 ],
 "house": "Weitere Orte",
-"id": "c523716bf3",
+"id": "80d0201d6b",
 "termine": [
-{
-"date": "2026-12-31",
-"time": "19:00",
-"hinweis": "Silvester-Gala"
-},
 {
 "date": "2027-01-01",
 "time": "16:00",
@@ -1741,78 +1541,6 @@
 "hinweis": "Letzte Vorstellung"
 }
 ]
-},
-{
-"title": "Lichterglanz und Sternenklang",
-"subtitle": "Klanginstallation von Michael Lippert",
-"date": "2026-12-31",
-"end_date": null,
-"time": "19:00",
-"venue": "Ordenskirche St. Georgen, St. Georgen 50",
-"organizer": "Kirchenmusik an der Ordenskirche St. Georgen",
-"category": "Klassik",
-"tags": [
-"Klanginstallation",
-"Orgel",
-"Lesung",
-"Weihnachten"
-],
-"description": "Klanginstallation von Kirchenmusiker Michael Lippert in der mit Kerzen beleuchteten Ordenskirche, täglich von 16 bis 18 Uhr; um 17 Uhr jeweils eine Kurzlesung mit Livemusik an Orgel und Klavier. An Silvester von 19 bis 21 Uhr.",
-"price": "Eintritt frei",
-"url": "https://region-bayreuth.de/veranstaltung/lichterglanz-sternenklang-bayreuth-95448-n1cbie",
-"sources": [
-"Kirchenmusik an der Ordenskirche St. Georgen (nur Stadt, Land, Leben)"
-],
-"house": "Kirchen",
-"id": "c3ed1d8965"
-},
-{
-"title": "Orgelkonzert zur Silvesternacht",
-"subtitle": null,
-"date": "2026-12-31",
-"end_date": null,
-"time": "22:00",
-"venue": "Stadtkirche Bayreuth, Kirchplatz 1",
-"organizer": "Kirchenmusik an der Stadtkirche Bayreuth",
-"category": "Klassik",
-"tags": [
-"Orgel",
-"Silvester",
-"Kirchenmusik"
-],
-"description": "Einstündiges Orgelkonzert in der Stadtkirche zum Jahresausklang mit lauten und leisen Stücken.",
-"price": null,
-"url": "https://www.stadtkirche-bayreuth.de/musik-kultur-bildung/kirchenmusik/konzerte/",
-"termine": null,
-"sources": [
-"Stadtkirche Bayreuth"
-],
-"house": "Kirchen",
-"id": "b946d46299"
-},
-{
-"title": "The Last Dance – FABRIK Closing",
-"subtitle": "Silvesterparty",
-"date": "2026-12-31",
-"end_date": null,
-"time": null,
-"venue": "FABRIK Bayreuth, Erlanger Straße 2",
-"organizer": "FABRIK Bayreuth",
-"category": "Club & Party",
-"tags": [
-"Silvester",
-"Club",
-"Abschied"
-],
-"description": "Silvesterparty unter dem Motto „One Last Time“, laut Club als Abschluss („Closing“) der FABRIK angekündigt.",
-"price": null,
-"url": "https://fabrik-bayreuth.com/events",
-"termine": null,
-"sources": [
-"FABRIK Bayreuth"
-],
-"house": "Clubs",
-"id": "a6bd76c698"
 },
 {
 "title": "Bayreuther Katakomben – Führung",
@@ -2292,6 +2020,119 @@
 "id": "d5224795e2"
 },
 {
+"title": "Tannöd – Ein Kriminalfall",
+"subtitle": "nach dem Roman von Andrea Maria Schenkel",
+"date": "2027-01-03",
+"end_date": "2027-01-31",
+"time": "17:00",
+"venue": "Studiobühne Bayreuth – Hauptbühne, Röntgenstraße",
+"organizer": "Studiobühne Bayreuth",
+"category": "Theater",
+"tags": [
+"Krimi",
+"Schauspiel",
+"Romanadaption",
+"Dorfgemeinschaft"
+],
+"description": "Bühnenfassung des Kriminalromans von Andrea Maria Schenkel.",
+"price": "20 €, ermäßigt 13 € (Silvester 22/15 € inkl. Sekt)",
+"url": "https://www.studiobuehne-bayreuth.de/theater/de/spielplan/produktion/?collection_id=2166&collection_code=produktionen",
+"sources": [
+"Studiobühne Bayreuth",
+"Studiobühne (tickets4arts)"
+],
+"house": "Studiobühne",
+"id": "a619f737eb",
+"termine": [
+{
+"date": "2027-01-03",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-07",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-17",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-21",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-30",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-31",
+"time": "17:00",
+"hinweis": "Letzte Vorstellung"
+}
+]
+},
+{
+"title": "Cabaret",
+"subtitle": null,
+"date": "2027-01-03",
+"end_date": "2027-01-15",
+"time": "17:00",
+"venue": "Kulturbühne Reichshof – Großer Saal",
+"organizer": "die naturbühne gGmbH",
+"category": "Oper & Musiktheater",
+"tags": [
+"Musical",
+"Kander/Ebb",
+"Berlin 1930er"
+],
+"description": "Die naturbühne spielt das Musical über Sally Bowles und den Kit Kat Klub im Berlin der frühen 1930er Jahre.",
+"price": "15–45 €",
+"url": "https://dienaturbuehne.de/produkt/cabaret-2026-11-06/",
+"sources": [
+"die naturbühne",
+"Stadt, Land, Leben (region-bayreuth.de)"
+],
+"house": "Kulturbühne Reichshof",
+"id": "757c5cefa1",
+"termine": [
+{
+"date": "2027-01-03",
+"time": "17:00",
+"hinweis": null
+},
+{
+"date": "2027-01-09",
+"time": "20:00",
+"hinweis": null
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"hinweis": null
+}
+]
+},
+{
 "title": "Neujahrskonzert – Hofer Symphoniker",
 "subtitle": "Die Goldenen Zwanziger",
 "date": "2027-01-03",
@@ -2508,6 +2349,30 @@
 ],
 "house": "Glashaus",
 "id": "f6468cd16c"
+},
+{
+"title": "Dinner for one – Wie alles begann",
+"subtitle": "Komödie von Volker Heymann",
+"date": "2027-01-05",
+"end_date": null,
+"time": "20:00",
+"venue": "Brandenburger Kulturstadl, Brandenburger Straße 35",
+"organizer": "Brandenburger Kulturstadl",
+"category": "Theater",
+"tags": [
+"Komödie",
+"Silvester",
+"Premiere"
+],
+"description": "Eine Regisseurin soll mit zwei eitlen, wenig begabten Schauspielern bei knappem Budget den Silvesterklassiker „Dinner for One“ einstudieren; die berühmte Szene mit Miss Sophie und Butler James ist Teil des Stücks. Regie: Gordian Beck.",
+"price": "ausverkauft (laut okticket, Ticketshop des Kulturstadls)",
+"url": "https://www.kulturstadl.de/de/theater-stuecke/aktuell/Dinner_for_one_2026.php",
+"sources": [
+"Brandenburger Kulturstadl"
+],
+"hinweis": "Premiere",
+"house": "Brandenburger Kulturstadl",
+"id": "e3ccedd871"
 },
 {
 "title": "Zutritt verboten – ein Blick hinter die Kulissen",
