@@ -257,13 +257,13 @@ def main():
     for cat, sl, head in CATS:
         evs = [e for e in EVENTS if e.get("category") == cat]
         desc = f"{head}: Termine der kommenden zwei Monate mit Uhrzeit, Ort und Link zum Veranstalter. Täglich aktualisiert."
-        lead = "Termine der kommenden zwei Monate mit Uhrzeit, Ort und Link zum Veranstalter. Täglich aktualisiert aus den veröffentlichten Programmen der Bayreuther Häuser."
+        lead = "Termine der kommenden zwei Monate mit Uhrzeit, Ort und Link zum Veranstalter, täglich aktualisiert."
         sub.append((f"sparte/{sl}.html", f"{head} – Kulturzettel", desc, head, {"cats": [cat]}, evs, lead))
     for h in HOUSES:
         evs = [e for e in EVENTS if e.get("house") == h]
         head = HOUSE_HEAD.get(h, f"{h}: Programm und Termine in Bayreuth")
         desc = f"{head} – Veranstaltungen der kommenden zwei Monate mit Uhrzeit und Link zum Veranstalter. Täglich aktualisiert."
-        lead = "Veranstaltungen der kommenden zwei Monate mit Uhrzeit und Link zum Veranstalter. Täglich aktualisiert aus den veröffentlichten Programmen."
+        lead = "Veranstaltungen der kommenden zwei Monate mit Uhrzeit und Link zum Veranstalter, täglich aktualisiert."
         sub.append((f"ort/{slug(h)}.html", HOUSE_TITLE.get(h, f"{head} – Kulturzettel"), desc, head, {"house": h}, evs, lead))
 
     os.makedirs("sparte", exist_ok=True); os.makedirs("ort", exist_ok=True)
@@ -271,7 +271,7 @@ def main():
     heads = {}
     for path, title, desc, head, preset, evs, lead in sub:
         s = put(tmpl, "seo", seo_head(title, desc, path, base=True) +
-                "<script>window.KZ_PRESET=" + json.dumps(preset, ensure_ascii=False) + "</script>")
+                "<script>window.KZ_PRESET=" + json.dumps(preset, ensure_ascii=False) + ";document.documentElement.classList.add(\"sub\")</script>")
         s = put(s, "pagehead", f'<p class="back"><a href="./">← Gesamtes Programm</a></p><h2 class="page-h">{esc(head)}</h2>'
                 f'<p>{esc(lead)}</p>')
         s = put(s, "ld", "")
@@ -298,7 +298,7 @@ def main():
         prog_ready = "document.querySelector('#prog .load')===null"
         # Startseite
         s = put(index_src, "seo", seo_head(home_title, intro_home, ""))
-        s = put(s, "pagehead", "<p>Kultur in Bayreuth: Veranstaltungen der kommenden zwei Monate – auf Bühnen, in Sälen, Museen und Clubs. Täglich aktualisiert aus den veröffentlichten Programmen der Häuser.</p>")
+        s = put(s, "pagehead", "<p>Kultur in Bayreuth: Konzerte, Theater, Ausstellungen und mehr in den kommenden zwei Monaten – täglich aktualisiert aus den Programmen der Häuser.</p>")
         soon = [e for e in EVENTS if e["date"] <= (TODAY + dt.timedelta(days=14)).isoformat()]
         out = render("index.html", s, prog_ready, ld_block(soon, limit=300, extra=[site_ld, home_ld]))
         save("index.html", out, changed, "")
@@ -361,7 +361,7 @@ def main():
 
 def norm(s):
     # Für den Vergleich: Uhrzeit-/Datumsabhängiges ignorieren, das sich bei jedem Lauf ändert
-    return re.sub(r'(id="(issue|upd|kino-t|kino-s)"[^>]*>)[^<]*', r"\1", s)
+    return re.sub(r'(id="(issue|upd|kino-t|kino-s|kino-n)"[^>]*>)[^<]*', r"\1", s)
 
 
 def save(path, out, changed, key):
