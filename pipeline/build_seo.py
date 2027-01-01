@@ -42,6 +42,8 @@ CATS = [  # Sparte, Slug, Überschrift
     ("Games", "games", "Games, LAN und E-Sport in Bayreuth"),
 ]
 HOUSE_HEAD = {"Kino": "Kino-Sonderveranstaltungen in Bayreuth"}
+# Eigener Seitentitel, die sichtbare Überschrift bleibt (Test, Björns Auftrag vom 01.01.2027; Wirkung nach vier Wochen vergleichen)
+HOUSE_TITLE = {"Studiobühne": "Studiobühne Bayreuth: Spielplan und Termine | Kulturzettel"}
 
 
 def slug(s):
@@ -262,7 +264,7 @@ def main():
         head = HOUSE_HEAD.get(h, f"{h}: Programm und Termine in Bayreuth")
         desc = f"{head} – Veranstaltungen der kommenden zwei Monate mit Uhrzeit und Link zum Veranstalter. Täglich aktualisiert."
         lead = "Veranstaltungen der kommenden zwei Monate mit Uhrzeit und Link zum Veranstalter. Täglich aktualisiert aus den veröffentlichten Programmen."
-        sub.append((f"ort/{slug(h)}.html", f"{head} – Kulturzettel", desc, head, {"house": h}, evs, lead))
+        sub.append((f"ort/{slug(h)}.html", HOUSE_TITLE.get(h, f"{head} – Kulturzettel"), desc, head, {"house": h}, evs, lead))
 
     os.makedirs("sparte", exist_ok=True); os.makedirs("ort", exist_ok=True)
     tmpl = index_src
