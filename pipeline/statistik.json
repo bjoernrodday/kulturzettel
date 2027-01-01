@@ -1,67 +1,62 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-31T10:23+01:00",
+ "abgerufen": "2027-01-01T02:54+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 2,
+ "heute_bis_abruf": 1,
  "gestern": {
-  "von": "2026-12-30",
-  "bis": "2026-12-30",
-  "besucher": 14,
+  "von": "2026-12-31",
+  "bis": "2026-12-31",
+  "besucher": 12,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 9
-   },
-   {
-    "pfad": "/",
-    "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 2
+    "besucher": 8
    },
    {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 2
+   },
+   {
+    "pfad": "/kino.html",
+    "titel": "Kinozettel Bayreuth",
     "besucher": 1
    },
    {
-    "pfad": "/sparte/pop-rock-jazz.html",
-    "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
-    "besucher": 1
-   },
-   {
-    "pfad": "/ort/brandenburger-kulturstadl.html",
-    "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
+    "pfad": "/",
+    "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
     "besucher": 1
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 11
+    "besucher": 8
    },
    {
-    "name": "www.bing.com",
+    "name": "(direkt)",
+    "besucher": 2
+   },
+   {
+    "name": "suche.web.de",
     "besucher": 1
    },
    {
-    "name": "chatgpt.com",
-    "besucher": 1
-   },
-   {
-    "name": "www.bayreuther-tagblatt.de",
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
     "besucher": 1
    }
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-24",
-  "bis": "2026-12-30",
-  "besucher": 127,
+  "von": "2026-12-25",
+  "bis": "2026-12-31",
+  "besucher": 137,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 55
+    "besucher": 62
    },
    {
     "pfad": "/",
@@ -76,12 +71,12 @@
    {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 4
+    "besucher": 6
    },
    {
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
-    "besucher": 3
+    "besucher": 4
    },
    {
     "pfad": "/ort/oberfrankenhalle.html",
@@ -137,11 +132,11 @@
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 70
+    "besucher": 77
    },
    {
     "name": "(direkt)",
-    "besucher": 16
+    "besucher": 18
    },
    {
     "name": "chatgpt.com",
@@ -152,8 +147,8 @@
     "besucher": 11
    },
    {
-    "name": "duckduckgo.com",
-    "besucher": 3
+    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
+    "besucher": 4
    },
    {
     "name": "www.facebook.com",
@@ -164,33 +159,33 @@
     "besucher": 3
    },
    {
-    "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 3
-   },
-   {
     "name": "Yahoo",
     "besucher": 2
    },
    {
-    "name": "www.bing.com",
+    "name": "duckduckgo.com",
+    "besucher": 2
+   },
+   {
+    "name": "suche.web.de",
     "besucher": 1
    }
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-12-03",
-  "bis": "2026-12-30",
-  "besucher": 401,
+  "von": "2026-12-04",
+  "bis": "2026-12-31",
+  "besucher": 404,
   "seiten": [
    {
     "pfad": "/ort/kulturbuehne-reichshof.html",
     "titel": "Kulturbühne Reichshof: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 173
+    "besucher": 179
    },
    {
     "pfad": "/",
     "titel": "Kultur in Bayreuth: Veranstaltungen und Termine | Kulturzettel",
-    "besucher": 120
+    "besucher": 118
    },
    {
     "pfad": "/sparte/kinder-familie.html",
@@ -198,14 +193,14 @@
     "besucher": 27
    },
    {
-    "pfad": "/sparte/klassik.html",
-    "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
-    "besucher": 12
-   },
-   {
     "pfad": "/kino.html",
     "titel": "Kinozettel Bayreuth",
-    "besucher": 12
+    "besucher": 13
+   },
+   {
+    "pfad": "/sparte/klassik.html",
+    "titel": "Klassische Konzerte in Bayreuth – Kulturzettel",
+    "besucher": 10
    },
    {
     "pfad": "/ort/rw21.html",
@@ -215,7 +210,7 @@
    {
     "pfad": "/ort/studiobuehne.html",
     "titel": "Studiobühne: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 7
+    "besucher": 9
    },
    {
     "pfad": "/ort/oberfrankenhalle.html",
@@ -228,11 +223,6 @@
     "besucher": 4
    },
    {
-    "pfad": "/sparte/literatur.html",
-    "titel": "Lesungen und Literatur in Bayreuth – Kulturzettel",
-    "besucher": 3
-   },
-   {
     "pfad": "/sparte/pop-rock-jazz.html",
     "titel": "Pop-, Rock- und Jazzkonzerte in Bayreuth – Kulturzettel",
     "besucher": 3
@@ -240,11 +230,6 @@
    {
     "pfad": "/ort/brandenburger-kulturstadl.html",
     "titel": "Brandenburger Kulturstadl: Programm und Termine in Bayreuth – Kulturzettel",
-    "besucher": 3
-   },
-   {
-    "pfad": "/ort/glashaus.html",
-    "titel": "Glashaus: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 3
    },
    {
@@ -256,24 +241,34 @@
     "pfad": "/ort/becher-braeu.html",
     "titel": "Becher Bräu: Programm und Termine in Bayreuth – Kulturzettel",
     "besucher": 2
+   },
+   {
+    "pfad": "/ort/winterdorf.html",
+    "titel": "Winterdorf: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 2
+   },
+   {
+    "pfad": "/ort/neuneinhalb.html",
+    "titel": "Neuneinhalb: Programm und Termine in Bayreuth – Kulturzettel",
+    "besucher": 2
    }
   ],
   "herkunft": [
    {
     "name": "Google",
-    "besucher": 217
-   },
-   {
-    "name": "chatgpt.com",
-    "besucher": 58
+    "besucher": 221
    },
    {
     "name": "(direkt)",
-    "besucher": 57
+    "besucher": 58
+   },
+   {
+    "name": "chatgpt.com",
+    "besucher": 55
    },
    {
     "name": "kulturzettel-bayreuth.de/ort/kulturbuehne-reichshof.html",
-    "besucher": 12
+    "besucher": 13
    },
    {
     "name": "www.bayreuther-tagblatt.de",
@@ -303,11 +298,11 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 216
+    "besucher": 217
    },
    {
     "name": "Safari",
-    "besucher": 164
+    "besucher": 165
    },
    {
     "name": "Firefox",
@@ -317,11 +312,11 @@
   "systeme": [
    {
     "name": "Android",
-    "besucher": 184
+    "besucher": 185
    },
    {
     "name": "iOS",
-    "besucher": 144
+    "besucher": 146
    },
    {
     "name": "Windows",
@@ -329,7 +324,7 @@
    },
    {
     "name": "macOS",
-    "besucher": 23
+    "besucher": 22
    },
    {
     "name": "Linux",
@@ -339,7 +334,7 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 319
+    "besucher": 322
    },
    {
     "name": "",
@@ -347,7 +342,7 @@
    },
    {
     "name": "",
-    "besucher": 54
+    "besucher": 53
    },
    {
     "name": "",
@@ -361,7 +356,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 385
+    "besucher": 387
    },
    {
     "name": "United States",
@@ -394,10 +389,6 @@
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-10-02",
-   "besucher": 0
-  },
   {
    "tag": "2026-10-03",
    "besucher": 0
@@ -756,7 +747,11 @@
   },
   {
    "tag": "2026-12-31",
-   "besucher": 0
+   "besucher": 11
+  },
+  {
+   "tag": "2027-01-01",
+   "besucher": 1
   }
  ]
 }
