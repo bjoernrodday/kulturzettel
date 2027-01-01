@@ -1,11 +1,11 @@
 {
  "quelle": "GoatCounter (rodday-apps.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2026-12-31T10:18+01:00",
+ "abgerufen": "2027-01-01T02:52+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
  "heute_bis_abruf": 0,
  "gestern": {
-  "von": "2026-12-30",
-  "bis": "2026-12-30",
+  "von": "2026-12-31",
+  "bis": "2026-12-31",
   "besucher": 1,
   "seiten": [
    {
@@ -22,44 +22,44 @@
   ]
  },
  "letzte_7_tage": {
-  "von": "2026-12-24",
-  "bis": "2026-12-30",
-  "besucher": 3,
+  "von": "2026-12-25",
+  "bis": "2026-12-31",
+  "besucher": 4,
   "seiten": [
    {
     "pfad": "/",
     "titel": "Apps von Björn Rodday – Firmamentum, Morgenwärts, Kulturtöpfe und Naturtöpfe",
-    "besucher": 3
+    "besucher": 4
    }
   ],
   "herkunft": [
    {
     "name": "(direkt)",
-    "besucher": 3
+    "besucher": 4
    }
   ]
  },
  "letzte_28_tage": {
-  "von": "2026-12-03",
-  "bis": "2026-12-30",
-  "besucher": 3,
+  "von": "2026-12-04",
+  "bis": "2026-12-31",
+  "besucher": 4,
   "seiten": [
    {
     "pfad": "/",
     "titel": "Apps von Björn Rodday – Firmamentum, Morgenwärts, Kulturtöpfe und Naturtöpfe",
-    "besucher": 3
+    "besucher": 4
    }
   ],
   "herkunft": [
    {
     "name": "(direkt)",
-    "besucher": 3
+    "besucher": 4
    }
   ],
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 3
+    "besucher": 4
    }
   ],
   "systeme": [
@@ -69,6 +69,10 @@
    },
    {
     "name": "Windows",
+    "besucher": 1
+   },
+   {
+    "name": "Linux",
     "besucher": 1
    }
   ],
@@ -83,7 +87,7 @@
    },
    {
     "name": "",
-    "besucher": 3
+    "besucher": 4
    },
    {
     "name": "",
@@ -102,14 +106,14 @@
    {
     "name": "Germany",
     "besucher": 1
+   },
+   {
+    "name": "Poland",
+    "besucher": 1
    }
   ]
  },
  "verlauf_90_tage": [
-  {
-   "tag": "2026-10-02",
-   "besucher": 0
-  },
   {
    "tag": "2026-10-03",
    "besucher": 0
@@ -468,6 +472,10 @@
   },
   {
    "tag": "2026-12-31",
+   "besucher": 1
+  },
+  {
+   "tag": "2027-01-01",
    "besucher": 0
   }
  ]
