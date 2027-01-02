@@ -1,8 +1,8 @@
 {
  "quelle": "GoatCounter (brodday.goatcounter.com). Zahlen = Seitenaufrufe ohne Wiederholungen: jede Seite zählt einmal pro Person und 8 Stunden, wer fünf verschiedene Seiten öffnet, zählt fünfmal; Neuladen derselben Seite zählt nicht. Die Schlüssel heißen aus Kompatibilität weiter besucher.",
- "abgerufen": "2027-01-02T02:59+01:00",
+ "abgerufen": "2027-01-02T10:06+01:00",
  "hinweis": "browser/systeme/bildschirm/laender nur bei letzte_28_tage; diese GoatCounter-Endpunkte halten den Zeitraum nicht exakt ein, daher nur als grobe Verteilung lesen",
- "heute_bis_abruf": 0,
+ "heute_bis_abruf": 2,
  "gestern": {
   "von": "2027-01-01",
   "bis": "2027-01-01",
@@ -316,7 +316,7 @@
   "browser": [
    {
     "name": "Chrome",
-    "besucher": 221
+    "besucher": 223
    },
    {
     "name": "Safari",
@@ -330,7 +330,7 @@
   "systeme": [
    {
     "name": "Android",
-    "besucher": 189
+    "besucher": 191
    },
    {
     "name": "iOS",
@@ -352,7 +352,7 @@
   "bildschirm": [
    {
     "name": "",
-    "besucher": 332
+    "besucher": 334
    },
    {
     "name": "",
@@ -374,7 +374,7 @@
   "laender": [
    {
     "name": "Germany",
-    "besucher": 403
+    "besucher": 405
    },
    {
     "name": "United States",
